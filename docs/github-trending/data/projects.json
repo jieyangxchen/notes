@@ -1,29 +1,42 @@
 {
-  "generatedAt": "2026-11-28T08:04:18.463075+08:00",
+  "generatedAt": "2026-11-29T08:00:42.539053+08:00",
   "projects": [
     {
       "repo": "elementalsouls/Claude-BugHunter",
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "latestDate": "2026-11-28",
+      "latestDate": "2026-11-29",
       "latestRank": 1,
       "tagsCn": [
         "Security",
         "AI Agent",
         "Red Team"
       ],
-      "lastTagline": "把 85 个红队技能装进 Claude Code，按授权范围取用"
+      "lastTagline": "85 个技能的 Claude Code 授权红队与赏金测试包"
+    },
+    {
+      "repo": "mjmirza/app-store-compliance",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "latestDate": "2026-11-29",
+      "latestRank": 2,
+      "tagsCn": [
+        "AI Agent",
+        "Compliance",
+        "Mobile",
+        "Dev Tool"
+      ],
+      "lastTagline": "提交前扫描 App Store 与 Google Play 拒审风险"
     },
     {
       "repo": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
-      "latestDate": "2026-11-28",
-      "latestRank": 2,
+      "latestDate": "2026-11-29",
+      "latestRank": 3,
       "tagsCn": [
         "AI Agent",
         "Dev Tool",
         "SDLC"
       ],
-      "lastTagline": "把需求澄清到 TDD 交付固化成代理技能链，关键节点需人签核"
+      "lastTagline": "把需求澄清到 TDD 交付固化成代理技能链"
     },
     {
       "repo": "XiaoYouChR/Ghost-Downloader-3",
