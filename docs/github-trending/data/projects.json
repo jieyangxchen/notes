@@ -1,29 +1,43 @@
 {
-  "generatedAt": "2026-11-30T08:00:44.976782+08:00",
+  "generatedAt": "2026-12-01T08:01:17.316274+08:00",
   "projects": [
     {
       "repo": "elementalsouls/Claude-BugHunter",
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "latestDate": "2026-11-30",
+      "latestDate": "2026-12-01",
       "latestRank": 1,
       "tagsCn": [
         "Security",
         "AI Agent",
+        "Claude Code",
         "Bug Bounty"
       ],
-      "lastTagline": "把 85 个漏洞狩猎技能与 681 条披露报告模式装进 Claude Code"
+      "lastTagline": "把 681 条披露报告模式装进 Claude Code 技能包"
     },
     {
       "repo": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
-      "latestDate": "2026-11-30",
+      "latestDate": "2026-12-01",
       "latestRank": 2,
       "tagsCn": [
         "AI Agent",
         "Dev Tool",
+        "SDLC",
         "Methodology"
       ],
-      "lastTagline": "把需求澄清到子代理 TDD 的研发方法论打包成可组合技能链"
+      "lastTagline": "把规格、计划、TDD 串成代理可执行的研发技能链"
+    },
+    {
+      "repo": "XiaoYouChR/Ghost-Downloader-3",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "latestDate": "2026-12-01",
+      "latestRank": 3,
+      "tagsCn": [
+        "浏览器",
+        "Dev Tool",
+        "多协议下载"
+      ],
+      "lastTagline": "把 HTTP、磁力、BT、FTP 收进一个桌面下载器"
     },
     {
       "repo": "mjmirza/app-store-compliance",
@@ -36,18 +50,6 @@
         "Mobile"
       ],
       "lastTagline": "128 类商店拒审案例与合规截止日，做成提审前守卫"
-    },
-    {
-      "repo": "XiaoYouChR/Ghost-Downloader-3",
-      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-      "latestDate": "2026-11-28",
-      "latestRank": 3,
-      "tagsCn": [
-        "Downloader",
-        "浏览器",
-        "桌面端"
-      ],
-      "lastTagline": "多协议桌面下载器，v4.6.1 发布，扩展可嗅探页面媒体"
     },
     {
       "repo": "firecrawl/firecrawl",

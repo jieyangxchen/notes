@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T08:00:44.976782+08:00",
-  "window": "2026-11-24..2026-11-30",
+  "generatedAt": "2026-12-01T08:01:17.316274+08:00",
+  "window": "2026-11-25..2026-12-01",
   "topProjects": [
     {
       "repo": "elementalsouls/Claude-BugHunter",
@@ -8,38 +8,13 @@
       "tagsCn": [
         "Security",
         "AI Agent",
+        "Claude Code",
         "Bug Bounty"
       ],
       "appearances": 7,
       "bestRank": 1,
-      "latestDate": "2026-11-30",
+      "latestDate": "2026-12-01",
       "judgement": "近 7 次记录中出现 7 次，最佳排名第 1，适合优先复盘详情。"
-    },
-    {
-      "repo": "XiaoYouChR/Ghost-Downloader-3",
-      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-      "tagsCn": [
-        "Downloader",
-        "浏览器",
-        "桌面端"
-      ],
-      "appearances": 3,
-      "bestRank": 2,
-      "latestDate": "2026-11-28",
-      "judgement": "近 7 次记录中出现 3 次，最佳排名第 2，适合优先复盘详情。"
-    },
-    {
-      "repo": "firecrawl/firecrawl",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "tagsCn": [
-        "浏览器",
-        "AI Agent",
-        "Dev Tool"
-      ],
-      "appearances": 3,
-      "bestRank": 2,
-      "latestDate": "2026-11-27",
-      "judgement": "近 7 次记录中出现 3 次，最佳排名第 2，适合优先复盘详情。"
     },
     {
       "repo": "obra/superpowers",
@@ -47,11 +22,25 @@
       "tagsCn": [
         "AI Agent",
         "Dev Tool",
+        "SDLC",
         "Methodology"
+      ],
+      "appearances": 4,
+      "bestRank": 2,
+      "latestDate": "2026-12-01",
+      "judgement": "近 7 次记录中出现 4 次，最佳排名第 2，适合优先复盘详情。"
+    },
+    {
+      "repo": "XiaoYouChR/Ghost-Downloader-3",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "tagsCn": [
+        "浏览器",
+        "Dev Tool",
+        "多协议下载"
       ],
       "appearances": 3,
       "bestRank": 2,
-      "latestDate": "2026-11-30",
+      "latestDate": "2026-12-01",
       "judgement": "近 7 次记录中出现 3 次，最佳排名第 2，适合优先复盘详情。"
     },
     {
@@ -66,18 +55,31 @@
       "bestRank": 2,
       "latestDate": "2026-11-27",
       "judgement": "近 7 次记录中出现 2 次，最佳排名第 2，适合优先复盘详情。"
+    },
+    {
+      "repo": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "tagsCn": [
+        "浏览器",
+        "AI Agent",
+        "Dev Tool"
+      ],
+      "appearances": 2,
+      "bestRank": 2,
+      "latestDate": "2026-11-27",
+      "judgement": "近 7 次记录中出现 2 次，最佳排名第 2，适合优先复盘详情。"
     }
   ],
   "streaks": [
     {
       "repo": "elementalsouls/Claude-BugHunter",
       "days": 7,
-      "track": "11-24#1 -> 11-25#1 -> 11-26#1 -> 11-27#1 -> 11-28#1 -> 11-29#1 -> 11-30#1"
+      "track": "11-25#1 -> 11-26#1 -> 11-27#1 -> 11-28#1 -> 11-29#1 -> 11-30#1 -> 12-01#1"
     },
     {
       "repo": "obra/superpowers",
-      "days": 3,
-      "track": "11-28#2 -> 11-29#3 -> 11-30#2"
+      "days": 4,
+      "track": "11-28#2 -> 11-29#3 -> 11-30#2 -> 12-01#2"
     },
     {
       "repo": "cathrynlavery/diagram-design",
