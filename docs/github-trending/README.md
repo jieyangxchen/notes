@@ -28,6 +28,7 @@
 
 ## 最近记录
 
+- [2026-12-02](/github-trending/2026-12-02.md)
 - [2026-12-01](/github-trending/2026-12-01.md)
 - [2026-11-30](/github-trending/2026-11-30.md)
 - [2026-11-29](/github-trending/2026-11-29.md)
@@ -47,7 +48,6 @@
 - [2026-11-15](/github-trending/2026-11-15.md)
 - [2026-11-14](/github-trending/2026-11-14.md)
 - [2026-11-13](/github-trending/2026-11-13.md)
-- [2026-11-12](/github-trending/2026-11-12.md)
 
 ## 阅读建议
 

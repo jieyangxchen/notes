@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T08:01:17.316274+08:00",
-  "window": "2026-11-25..2026-12-01",
+  "generatedAt": "2026-12-02T08:01:02.586794+08:00",
+  "window": "2026-11-26..2026-12-02",
   "topProjects": [
     {
       "repo": "elementalsouls/Claude-BugHunter",
@@ -8,12 +8,12 @@
       "tagsCn": [
         "Security",
         "AI Agent",
-        "Claude Code",
-        "Bug Bounty"
+        "Pentest",
+        "学术研究"
       ],
       "appearances": 7,
       "bestRank": 1,
-      "latestDate": "2026-12-01",
+      "latestDate": "2026-12-02",
       "judgement": "近 7 次记录中出现 7 次，最佳排名第 1，适合优先复盘详情。"
     },
     {
@@ -22,39 +22,25 @@
       "tagsCn": [
         "AI Agent",
         "Dev Tool",
-        "SDLC",
-        "Methodology"
+        "SDLC"
       ],
-      "appearances": 4,
+      "appearances": 5,
       "bestRank": 2,
-      "latestDate": "2026-12-01",
-      "judgement": "近 7 次记录中出现 4 次，最佳排名第 2，适合优先复盘详情。"
-    },
-    {
-      "repo": "XiaoYouChR/Ghost-Downloader-3",
-      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-      "tagsCn": [
-        "浏览器",
-        "Dev Tool",
-        "多协议下载"
-      ],
-      "appearances": 3,
-      "bestRank": 2,
-      "latestDate": "2026-12-01",
-      "judgement": "近 7 次记录中出现 3 次，最佳排名第 2，适合优先复盘详情。"
+      "latestDate": "2026-12-02",
+      "judgement": "近 7 次记录中出现 5 次，最佳排名第 2，适合优先复盘详情。"
     },
     {
       "repo": "cathrynlavery/diagram-design",
       "url": "https://github.com/cathrynlavery/diagram-design",
       "tagsCn": [
         "AI Agent",
-        "Dev Tool",
-        "Visualization"
+        "Visualization",
+        "Dev Tool"
       ],
-      "appearances": 2,
+      "appearances": 3,
       "bestRank": 2,
-      "latestDate": "2026-11-27",
-      "judgement": "近 7 次记录中出现 2 次，最佳排名第 2，适合优先复盘详情。"
+      "latestDate": "2026-12-02",
+      "judgement": "近 7 次记录中出现 3 次，最佳排名第 2，适合优先复盘详情。"
     },
     {
       "repo": "firecrawl/firecrawl",
@@ -68,23 +54,31 @@
       "bestRank": 2,
       "latestDate": "2026-11-27",
       "judgement": "近 7 次记录中出现 2 次，最佳排名第 2，适合优先复盘详情。"
+    },
+    {
+      "repo": "mjmirza/app-store-compliance",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "tagsCn": [
+        "AI Agent",
+        "Compliance",
+        "Mobile"
+      ],
+      "appearances": 2,
+      "bestRank": 2,
+      "latestDate": "2026-11-30",
+      "judgement": "近 7 次记录中出现 2 次，最佳排名第 2，适合优先复盘详情。"
     }
   ],
   "streaks": [
     {
       "repo": "elementalsouls/Claude-BugHunter",
       "days": 7,
-      "track": "11-25#1 -> 11-26#1 -> 11-27#1 -> 11-28#1 -> 11-29#1 -> 11-30#1 -> 12-01#1"
+      "track": "11-26#1 -> 11-27#1 -> 11-28#1 -> 11-29#1 -> 11-30#1 -> 12-01#1 -> 12-02#1"
     },
     {
       "repo": "obra/superpowers",
-      "days": 4,
-      "track": "11-28#2 -> 11-29#3 -> 11-30#2 -> 12-01#2"
-    },
-    {
-      "repo": "cathrynlavery/diagram-design",
-      "days": 2,
-      "track": "11-26#2 -> 11-27#3"
+      "days": 5,
+      "track": "11-28#2 -> 11-29#3 -> 11-30#2 -> 12-01#2 -> 12-02#2"
     },
     {
       "repo": "firecrawl/firecrawl",

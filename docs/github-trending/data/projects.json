@@ -1,31 +1,42 @@
 {
-  "generatedAt": "2026-12-01T08:01:17.316274+08:00",
+  "generatedAt": "2026-12-02T08:01:02.586794+08:00",
   "projects": [
     {
       "repo": "elementalsouls/Claude-BugHunter",
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "latestDate": "2026-12-01",
+      "latestDate": "2026-12-02",
       "latestRank": 1,
       "tagsCn": [
         "Security",
         "AI Agent",
-        "Claude Code",
-        "Bug Bounty"
+        "Pentest",
+        "学术研究"
       ],
-      "lastTagline": "把 681 条披露报告模式装进 Claude Code 技能包"
+      "lastTagline": "85 个技能拆解 24 类漏洞与 681 条披露报告模式"
     },
     {
       "repo": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
-      "latestDate": "2026-12-01",
+      "latestDate": "2026-12-02",
       "latestRank": 2,
       "tagsCn": [
         "AI Agent",
         "Dev Tool",
-        "SDLC",
-        "Methodology"
+        "SDLC"
       ],
-      "lastTagline": "把规格、计划、TDD 串成代理可执行的研发技能链"
+      "lastTagline": "把澄清规格、子代理 TDD、人工签核串成技能链"
+    },
+    {
+      "repo": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "latestDate": "2026-12-02",
+      "latestRank": 3,
+      "tagsCn": [
+        "AI Agent",
+        "Visualization",
+        "Dev Tool"
+      ],
+      "lastTagline": "54 类编辑级图表，直接产出自包含 HTML+SVG"
     },
     {
       "repo": "XiaoYouChR/Ghost-Downloader-3",
@@ -62,18 +73,6 @@
         "Dev Tool"
       ],
       "lastTagline": "单个二进制把网页转成Markdown，并通过MCP接入编码Agent"
-    },
-    {
-      "repo": "cathrynlavery/diagram-design",
-      "url": "https://github.com/cathrynlavery/diagram-design",
-      "latestDate": "2026-11-27",
-      "latestRank": 3,
-      "tagsCn": [
-        "AI Agent",
-        "Dev Tool",
-        "Visualization"
-      ],
-      "lastTagline": "让编码Agent按编辑级规范输出52类自包含图表"
     },
     {
       "repo": "HKUDS/CLI-Anything",
