@@ -1,30 +1,41 @@
 {
-  "generatedAt": "2026-12-02T08:01:02.586794+08:00",
+  "generatedAt": "2026-12-03T08:00:56.228960+08:00",
   "projects": [
     {
       "repo": "elementalsouls/Claude-BugHunter",
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "latestDate": "2026-12-02",
+      "latestDate": "2026-12-03",
       "latestRank": 1,
       "tagsCn": [
         "Security",
         "AI Agent",
-        "Pentest",
-        "学术研究"
+        "Claude Code"
       ],
-      "lastTagline": "85 个技能拆解 24 类漏洞与 681 条披露报告模式"
+      "lastTagline": "把 85 个漏洞狩猎技能装进 Claude Code，附报告模板与授权登记"
     },
     {
       "repo": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
-      "latestDate": "2026-12-02",
+      "latestDate": "2026-12-03",
       "latestRank": 2,
       "tagsCn": [
         "AI Agent",
         "Dev Tool",
         "SDLC"
       ],
-      "lastTagline": "把澄清规格、子代理 TDD、人工签核串成技能链"
+      "lastTagline": "把需求澄清到子代理 TDD 固化成技能链的开发方法论"
+    },
+    {
+      "repo": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "latestDate": "2026-12-03",
+      "latestRank": 3,
+      "tagsCn": [
+        "学术研究",
+        "Dev Tool",
+        "Web Scraping"
+      ],
+      "lastTagline": "把网页与外部数据源抓成 Markdown，喂给 Agent 与 RAG"
     },
     {
       "repo": "cathrynlavery/diagram-design",
@@ -61,18 +72,6 @@
         "Mobile"
       ],
       "lastTagline": "128 类商店拒审案例与合规截止日，做成提审前守卫"
-    },
-    {
-      "repo": "firecrawl/firecrawl",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "latestDate": "2026-11-27",
-      "latestRank": 2,
-      "tagsCn": [
-        "浏览器",
-        "AI Agent",
-        "Dev Tool"
-      ],
-      "lastTagline": "单个二进制把网页转成Markdown，并通过MCP接入编码Agent"
     },
     {
       "repo": "HKUDS/CLI-Anything",
