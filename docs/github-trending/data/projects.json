@@ -1,41 +1,41 @@
 {
-  "generatedAt": "2026-12-03T08:00:56.228960+08:00",
+  "generatedAt": "2026-12-04T08:00:48.156200+08:00",
   "projects": [
     {
       "repo": "elementalsouls/Claude-BugHunter",
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "latestDate": "2026-12-03",
+      "latestDate": "2026-12-04",
       "latestRank": 1,
       "tagsCn": [
         "Security",
         "AI Agent",
-        "Claude Code"
+        "学术研究"
       ],
-      "lastTagline": "把 85 个漏洞狩猎技能装进 Claude Code，附报告模板与授权登记"
+      "lastTagline": "把 85 个漏洞狩猎技能注入 Claude Code 的授权测试包"
+    },
+    {
+      "repo": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "latestDate": "2026-12-04",
+      "latestRank": 2,
+      "tagsCn": [
+        "Dev Tool",
+        "AI Agent",
+        "学术研究"
+      ],
+      "lastTagline": "给 Agent 补网页知识的抓取与 Markdown 化基础设施"
     },
     {
       "repo": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
-      "latestDate": "2026-12-03",
-      "latestRank": 2,
+      "latestDate": "2026-12-04",
+      "latestRank": 3,
       "tagsCn": [
         "AI Agent",
         "Dev Tool",
         "SDLC"
       ],
-      "lastTagline": "把需求澄清到子代理 TDD 固化成技能链的开发方法论"
-    },
-    {
-      "repo": "firecrawl/firecrawl",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "latestDate": "2026-12-03",
-      "latestRank": 3,
-      "tagsCn": [
-        "学术研究",
-        "Dev Tool",
-        "Web Scraping"
-      ],
-      "lastTagline": "把网页与外部数据源抓成 Markdown，喂给 Agent 与 RAG"
+      "lastTagline": "把澄清需求到 TDD 交付固化成技能链的编码方法论"
     },
     {
       "repo": "cathrynlavery/diagram-design",
