@@ -1,149 +1,150 @@
 {
-  "date": "2026-12-04",
-  "generatedAt": "2026-12-04T08:00:48.156200+08:00",
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T08:01:03.234000+08:00",
   "source": "https://github.com/trending?since=daily",
   "tags": [
-    "Security",
     "AI Agent",
-    "Research",
     "Dev Tool",
-    "SDLC"
+    "Skill 规范",
+    "Desktop App",
+    "Harness SDK",
+    "Plugin 规范"
   ],
-  "observation": "今日 TOP3 都是给代理补能力的外挂层，而非模型本身。Claude-BugHunter 与 superpowers 都把方法论固化成技能包注入编码代理，前者专注授权渗透测试，体量小但日增占比 4.13% 最高；后者是通用研发流程，33 万星存量回热，占比仅 0.27%。firecrawl 属基础设施侧，为 Agent 与 RAG 抓取网页并转 Markdown。差异在于：安全技能包热度最陡，流程框架与抓取基础设施更接近存量缓慢升温，且三者近期维护信号均出现边际走弱。",
+  "observation": "今日 TOP3 都围绕 agent 工作流的外围层而非模型本身：mattpocock/skills 提供可改写的提示词技能，openworker 把 agent 循环与审批做成桌面应用加 Harness SDK，cursor/plugins 由平台方定义插件清单并聚拢第三方作者。共同点是强调权限、审批与可回滚，差异在交付形态与成熟度：前者是纯文本资产且热度明显回落，中者为 beta 且 Windows 包未签名，后者 PR 极活跃却无 release、未声明 license。选型应先看治理与许可，而非 star 增速。",
   "projects": [
     {
       "rank": 1,
-      "repo": "elementalsouls/Claude-BugHunter",
-      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
       "tags": [
-        "Security",
         "AI Agent",
-        "Research"
+        "Dev Tool",
+        "Skill 规范"
       ],
       "tagsCn": [
-        "Security",
         "AI Agent",
-        "学术研究"
+        "Dev Tool",
+        "Skill 规范"
       ],
-      "tagline": "把 85 个漏洞狩猎技能注入 Claude Code 的授权测试包",
-      "starsToday": 1422,
-      "totalStars": 34427,
-      "starTodayRatio": 4.13,
-      "rankingStatus": "连续 15 次日报 TOP3",
-      "rankingTrack": "11-20#2 -> 11-21#1 -> 11-22#1 -> 11-23#1 -> 11-24#1 -> 11-25#1 -> 11-26#1 -> 11-27#1 -> 11-28#1 -> 11-29#1 -> 11-30#1 -> 12-01#1 -> 12-02#1 -> 12-03#1 -> 12-04#1",
+      "tagline": "面向 Claude Code/Codex 的可改写技能集",
+      "starsToday": 694,
+      "totalStars": 339510,
+      "starTodayRatio": 0.2,
+      "rankingStatus": "非连续；上次 11-07 第2",
+      "rankingTrack": "11-07#2 -> 12-05#1",
       "activity": "1 天前有提交",
       "license": "MIT",
-      "maintainer": "个人项目；有主页/组织资料，可进一步核实官方性",
-      "positioning": "面向持有书面授权、熟悉 HackerOne/Bugcrowd 流程的赏金猎人与外部红队：把 24 类漏洞检测模式、企业身份与边界设备攻击链、证据脱敏与报告模板按需加载进 Claude Code。边界是只提供思路与提示词，不含扫描器、不自动利用，授权确认与真伪复现仍由人完成。",
-      "whyWatch": "今日新增 1422 星、占总 Star 4.13%，仍是三者中唯一高占比项目，但较昨日 4.82% 已回落。1 天前有提交，近 30 天 PR 更新 211、issue 更新 47，open issues 由 27 降至 15，积压继续收敛，是当前最扎实的维护信号；release 仍停在 v2.1（2026-06-05），与高频提交脱节，版本可追溯性依旧偏弱。",
-      "changedSinceLast": "上次记录为第 1 名：日增 1595→1422、占比 4.82%→4.13%，热度小幅回落；总量 33125→34427 继续扩大。最值得注意的是 open issues 27→15 再度下降，为连续第二次收敛，PR 更新 206→211 仍活跃；release 仍为 v2.1（2026-06-05），技能与命令规模未见变化，README 现标注 681 条模式中 633 条已逐条引用可审计。",
-      "suitableFor": "适合已有书面授权、熟悉赏金平台提交流程的猎人与外部红队；适合想用一套技能链统一测试方法、证据脱敏与报告模板的安全服务团队；也适合在 DVWA、OWASP Juice Shop 等公开靶场做教学演练的讲师。",
-      "notSuitableFor": "不适合没有授权就想验证真实目标的人，技能包解决不了合法性问题；不适合把模型输出直接当漏洞结论提交的新手；不适合禁止把目标资产、凭据与 PII 交给第三方模型的环境；也不适合指望靠它补齐安全基础的自学者。",
-      "risk": "越界使用是首要风险：用于未授权目标即涉违法，须逐目标确认 scope 与 OOS 并留存授权凭证。模式取自公开披露报告，可能过时或误报，须人工复现后才能对外提交；release 停在 v2.1 而提交频繁，版本可追溯性弱；目标信息、令牌与证据须脱敏后再交给模型，报告定稿前保留人工复核与合规审批记录。",
-      "bestPractice": "在自有或明确授权的靶场走完整链路：先用 engagement 脚手架建立目录、登记 scope 与时间线，再按侦察—枚举—验证阶段调用技能取检测模式与链模板，由人工复现判定真伪，最后用内置 triage 与脱敏生成报告，把授权凭证、复现步骤与结论一并归档备查。",
+      "maintainer": "个人项目（维护者资料公司：AI Hero）；有主页/组织资料，可进一步核实官方性",
+      "positioning": "写给已在 Claude Code、Codex、Copilot 里工作、想把需求澄清与任务拆分沉淀为团队可审阅资产的工程组；解决重型流程框架夺走控制权的问题，提供小而可组合的提示词文件。边界：技能本身不含强制流程与执行引擎，效果取决于模型指令遵循与人工评审，不支持 skill/plugin 的代理无法使用。",
+      "whyWatch": "今日 +694、占总星 0.20%（上次 0.65%），总星 33.95 万；1 天前有提交，README 14,718 字符含安装说明、示例与文档入口，版本仍为 v1.3.2。需留意 open issues 由 217 升至 248，30 天 issue 更新 175→142 回落、PR 更新 34→50 变活跃，提交侧更热而积压未见清理。",
+      "changedSinceLast": "日增约 2070→694、占比 0.65%→0.20%，总星 31.67 万→33.95 万；open issues 217→248 积压上升，30 天 PR 更新 34→50 更活跃而 issue 更新 175→142 回落；最近提交回到 1 天前，版本仍停在 v1.3.2，定位与上次记录一致，主要是热度回落与积压增加。",
+      "suitableFor": "已有 Claude Code/Codex/Copilot 工作流、用 git 管理规范并设有 code review 的团队；愿意逐条审计提示词、只想用 2–3 个轻量文件替代重型流程的工程组；能自行承担权限配置与版本回滚的组织。",
+      "notSuitableFor": "期待开箱即用、无人审阅的个人开发者；所用代理不支持 skill/plugin 的环境；涉密或强合规场景直接外发提示词风险偏高；把个人维护仓库当关键路径依赖、对其响应时效有硬要求的团队。",
+      "risk": "技能本质是提示词，仓库被污染或版本未锁定可能诱导代理执行越权命令，须固定 commit 并从官方渠道获取；维护者为个人账号，长期演进不确定；技能可能引导代理访问外部 API 与数据库，权限需使用方自理，并保留人工复核与版本回滚。",
+      "bestPractice": "把评审通过的 2–3 个技能复制进自有 git 仓库并锁定 commit：在非关键迭代先用需求澄清技能产出结论，再让代理拆任务，最后按团队检查清单复核改动，并记录哪些技能真正减少了返工，淘汰无效项。",
       "trialPlan": {
-        "install": "按 README 安装说明把技能包放入 Claude Code 的 skills 目录，先只启用 bb-methodology 与 1-2 个 hunt-* 技能，确认命令能正确加载。",
-        "pilot": "在 DVWA 或 OWASP Juice Shop 本地靶场选 2 类漏洞，走侦察—验证—报告全流程，全程人工复现并留存操作日志与授权凭证。",
-        "evaluation": "统计技能触发准确率、误报率、从侦察到成稿的耗时，以及报告脱敏是否完整；与团队原有手工流程对比。",
-        "exit": "若误报率高于手工基线、技能无法加载，或需要把真实客户资产与凭据交给模型，则停止扩围并回退到手工流程。"
+        "install": "只选一条安装路径（插件自更新或 npx skills 复制可编辑文件二选一，同时安装会出现重复技能），安装后核对技能清单，并把选定版本固定到自有仓库的 commit。",
+        "pilot": "在一个非关键迭代或内部小工具上启用需求澄清与任务拆分两个技能，保留完整对话与 diff，每次代理改动都走人工复核，不接入生产部署权限。",
+        "evaluation": "记录三项：人工复核前返工次数、按技能拆分后的任务返工率、复核发现的问题数；两周内未降低返工或复核耗时上升即视为不达标。",
+        "exit": "出现技能诱导越权命令、与团队规范冲突且改写无法解决、或维护者长期停更导致版本无法锁定，则移除技能并回退到原有流程。"
       },
       "signals": {
-        "recentCommit": "2026-12-03",
-        "issuesUpdated30d": 47,
-        "prsUpdated30d": 211,
-        "latestRelease": "v2.1（2026-06-05）",
+        "recentCommit": "2026-12-04",
+        "issuesUpdated30d": 142,
+        "prsUpdated30d": 50,
+        "latestRelease": "v1.3.2（2026-10-29）",
         "readmeMaturity": "成熟",
-        "readmeSignals": "20,855 字符 / 22 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
+        "readmeSignals": "14,718 字符 / 14 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
       }
     },
     {
       "rank": 2,
-      "repo": "firecrawl/firecrawl",
-      "url": "https://github.com/firecrawl/firecrawl",
+      "repo": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
       "tags": [
-        "Dev Tool",
         "AI Agent",
-        "Research"
+        "Desktop App",
+        "Harness SDK"
       ],
       "tagsCn": [
-        "Dev Tool",
         "AI Agent",
-        "学术研究"
+        "Desktop App",
+        "Harness SDK"
       ],
-      "tagline": "给 Agent 补网页知识的抓取与 Markdown 化基础设施",
-      "starsToday": 966,
-      "totalStars": 216234,
-      "starTodayRatio": 0.45,
-      "rankingStatus": "连续 2 次日报 TOP3",
-      "rankingTrack": "12-03#3 -> 12-04#2",
+      "tagline": "本机运行的桌面 AI 同事，附 agent Harness SDK",
+      "starsToday": 297,
+      "totalStars": 20400,
+      "starTodayRatio": 1.46,
+      "rankingStatus": "新进 TOP3",
+      "rankingTrack": "新上榜",
       "activity": "1 天前有提交",
-      "license": "AGPL-3.0",
-      "maintainer": "组织/公司/社区项目（Firecrawl）；有主页/组织资料，可进一步核实官方性",
-      "positioning": "面向需要给 Agent 与 RAG 补充外部知识的开发者：本地版单个二进制即可完成 scrape、crawl、map 与转 Markdown，并通过 MCP 接入 Claude Code、Cursor；云端再补搜索与 Alexandria 数据源。边界是本地版不含队列与数据库，规模化调度与结构化抽取需自托管或走云端，不承诺突破登录墙与反爬。",
-      "whyWatch": "今日新增 966 星、占总 Star 0.45%，21 万星量级属下老项目回热，不宜读作质量跃升。1 天前有提交，近 30 天 PR 更新 745、issue 更新 70，合并节奏维持高位；README 11,723 字符、31 个标题，用能力表区分本地、云端、自托管三条路径并说明 Alexandria 与 Interact。需注意 open issues 由 869 回升至 879。",
-      "changedSinceLast": "上次记录为第 3 名：日增 839→966、占比 0.39%→0.45%，热度回升；但 open issues 869→879 由降转升，是本次最需留意的反向信号。近 30 天 issue 更新 66→70、PR 更新 752→745 基本持平，release 仍为 v2.11.0（2026-06-19），本地/云端/自托管三路径框架与 Alexandria 说明未见改动。",
-      "suitableFor": "适合需要统一接口给 RAG 或 Agent 补网页知识的开发者；适合想用单个二进制在本机完成抓取、再通过 MCP 接入 Claude Code 与 Cursor 的个人和小团队；也适合有运维能力、对数据出境敏感的组织做自托管知识库。",
-      "notSuitableFor": "不适合无视近九百个 open issues 就接入生产关键链路的团队；不适合没有运维能力却要自托管队列与数据库的组织；不适合需要绕过登录墙、验证码或违反站点条款的抓取需求；对 AGPL-3.0 传染性敏感的商业闭源分发也需先评估。",
-      "risk": "AGPL-3.0 对网络服务与再分发有传染性，商业闭源集成前须经法务确认。抓取须遵守目标站点 robots、服务条款与频率限制，不得绕过登录与反爬；涉及个人信息与版权内容须做合规评估与人工确认。open issues 仍在 879 高位且出现回升，与高频 PR 并存有回归风险，自托管暴露公网前须复核鉴权与限流。",
-      "bestPractice": "在内部知识库试点：用本地版在 localhost 起服务，先抓自家文档站与公开技术博客转 Markdown 入库，SDK 端做去重与来源标注，把抓取域名列入白名单并记录合规审批，稳定后再评估是否需要自托管队列或云端搜索。",
+      "license": "MIT",
+      "maintainer": "个人项目；有主页/组织资料，可进一步核实官方性",
+      "positioning": "面向想把研究、写文档、审代码与重复任务放在本机执行的个人和团队：提供桌面应用（可接自有模型 key 或 Ollama）与 TypeScript/Rust Harness SDK，把 agent 循环、工具调用、审批与会话持久化交给框架。边界：仍为 open beta，Windows 构建未签名，能力取决于已接入的工具与所选模型。",
+      "whyWatch": "今日 +297、占总星 1.46%，总星 2.04 万，属稳定升温而非爆量；1 天前有提交，README 11,296 字符含安装、示例与文档入口，release 停在 v0.3.1（2026-10-05）。但 open issues 459 相对 2 万星偏高，30 天 issue 更新仅 27、PR 更新 172，积压能否消化是关键观察点。",
+      "changedSinceLast": "今日新进 TOP3，暂无昨日同榜对比",
+      "suitableFor": "想把 agent 跑在本机、用自有模型 key 或 Ollama、并需要审批与沙箱边界的开发者；要基于 Harness SDK 快速做桌面或 Web agent 原型的团队；已用 GitHub、Slack 等工具、想自动化晨报周报的人。",
+      "notSuitableFor": "需要签名安装包与稳定 SLA 的企业 IT 环境；不允许本地 agent 访问文件与内网系统的强合规场景；只想用云端托管、不接受手动配置模型与权限的用户；对 459 个 open issues 敏感、要求生产级稳定性的团队。",
+      "risk": "处于 open beta，Windows 构建未代码签名会触发 SmartScreen 警告；agent 在本机执行命令并读写文件，须开启沙箱并逐项确认审批；仓库以个人账号发布，官网与官方性需自行核实；安全扫描类输出必须保留人工复核，不得直接作为合规结论。",
+      "bestPractice": "用桌面应用做只读的周报生成：仅授权读取指定仓库与日历，产出草稿到本地文件夹，禁用直接推送与发信；所有写操作设为需人工审批，审批通过后再由人手动发送。",
       "trialPlan": {
-        "install": "按 README 安装说明获取本地版二进制或安装包，在 localhost 起服务，先只跑单页 scrape 验证 Markdown 输出质量。",
-        "pilot": "选 20-50 个自有或公开站点页面批量抓取入库，验证 MCP 在 Claude Code、Cursor 中调用是否正常、来源是否可追溯。",
-        "evaluation": "看抓取成功率、Markdown 结构完整度、单页耗时与限额消耗，以及入库后检索命中率是否明显提升。",
-        "exit": "若目标站需绕过登录或反爬、抓取失败率居高不下，或法务对 AGPL 与数据合规存疑，则停止扩围并退回手工整理。"
+        "install": "从官网下载 macOS 签名包或 Windows 包（会触发 SmartScreen 警告），首次只添加一个模型 key，先不开任何外部集成，并核对版本号与 v0.3.1 对应。",
+        "pilot": "用一周只做只读任务：整理指定文件夹资料为 brief、生成周报草稿；开启 OpenShell 沙箱，把文件写入与外部请求全部设为人工审批。",
+        "evaluation": "看任务完成率、人工审批次数与被打回比例、单次任务耗时、是否出现越权访问或意外外发提示；任一越权告警即暂停试点。",
+        "exit": "出现未审批的写操作或外部请求、升级后仍需手动绕过签名警告、或同类 open issue 两周无响应，则卸载并回退到原有脚本流程。"
       },
       "signals": {
-        "recentCommit": "2026-12-03",
-        "issuesUpdated30d": 70,
-        "prsUpdated30d": 745,
-        "latestRelease": "v2.11.0（2026-06-19）",
+        "recentCommit": "2026-12-04",
+        "issuesUpdated30d": 27,
+        "prsUpdated30d": 172,
+        "latestRelease": "v0.3.1（2026-10-05）",
         "readmeMaturity": "成熟",
-        "readmeSignals": "11,723 字符 / 31 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
+        "readmeSignals": "11,296 字符 / 18 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
       }
     },
     {
       "rank": 3,
-      "repo": "obra/superpowers",
-      "url": "https://github.com/obra/superpowers",
+      "repo": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
       "tags": [
         "AI Agent",
         "Dev Tool",
-        "SDLC"
+        "Plugin 规范"
       ],
       "tagsCn": [
         "AI Agent",
         "Dev Tool",
-        "SDLC"
+        "Plugin 规范"
       ],
-      "tagline": "把澄清需求到 TDD 交付固化成技能链的编码方法论",
-      "starsToday": 904,
-      "totalStars": 332246,
-      "starTodayRatio": 0.27,
-      "rankingStatus": "连续 7 次日报 TOP3",
-      "rankingTrack": "11-28#2 -> 11-29#3 -> 11-30#2 -> 12-01#2 -> 12-02#2 -> 12-03#2 -> 12-04#3",
-      "activity": "6 天前有提交",
-      "license": "MIT",
-      "maintainer": "个人项目（维护者资料公司：Prime Radiant）；有主页/组织资料，可进一步核实官方性",
-      "positioning": "面向已部署 Claude Code、Cursor、Codex 等受支持代理、且有单测与评审文化的中大型团队：把澄清需求、分块规格、实现计划、子代理逐任务 TDD 串成技能链，关键节点由人签核。边界是强依赖宿主插件机制、流程刚性高，本身不提供模型或算力，效果取决于团队既有工程纪律与测试基础。",
-      "whyWatch": "今日新增 904 星、占总 Star 0.27%，33 万星存量回热，不宜读作质量跃升。README 12,860 字符、31 个标题，列出近二十个宿主安装入口，接入前可据以判断；但最近提交已延后到 6 天前，近 30 天 issue 更新由 134 降至 117、PR 更新 78→75，节奏放缓，open issues 389 高位未解。",
-      "changedSinceLast": "上次记录为第 2 名：日增 973→904、占比 0.29%→0.27%，热度继续小幅回落。最值得注意的是维护节奏走弱——最近提交由 5 天前延后到 6 天前，近 30 天 issue 更新 134→117 明显下降，open issues 384→389 继续高位微增；release 仍为 v7.0.2（2026-11-03），宿主入口清单与技能流程未见改动。",
-      "suitableFor": "适合已部署受支持代理、且已有单测与代码评审文化的中大型团队；适合想把 AI 编码收敛为可审计交付、愿接受 1-2 天前置规格签核的工程负责人；也适合维护内部技能清单与代理配置的平台团队。",
-      "notSuitableFor": "不适合以原型速度为主的个人或小团队，强流程会拖慢小改动；不适合缺少单测与评审习惯的组织，技能链难以落地；不适合使用自研或未受支持代理的团队；也不适合安全关键系统，子代理自主执行仍需高额人工审计。",
-      "risk": "方法论强势，小任务被过度流程化反而降低效率；技能依赖宿主插件机制，宿主升级可能打断技能链；社区技能质量参差，外部注入带来稳定性与安全暴露风险；子代理可长时间自主运行，规格一旦有误会在多个模块扩散，须保留人工审批、最小权限与回滚通道；open issues 389 且近 30 天维护活跃度回落。",
-      "bestPractice": "拿一个预计 3-5 天的新功能试点：先让代理产出一页分块规格与实现计划，团队评审通过后拆成任务交子代理逐个实现，每个任务走红绿循环并留下审批与回滚记录，最后与人工直接编写的同批任务对比耗时、返工次数与缺陷率。",
+      "tagline": "Cursor 插件规范与官方及第三方插件集合",
+      "starsToday": 279,
+      "totalStars": 21645,
+      "starTodayRatio": 1.29,
+      "rankingStatus": "新进 TOP3",
+      "rankingTrack": "新上榜",
+      "activity": "1 天前有提交",
+      "license": "未声明",
+      "maintainer": "组织/公司/社区项目（Cursor）；有主页/组织资料，可进一步核实官方性",
+      "positioning": "面向已用 Cursor 做 agent 化开发的团队与插件作者：仓库定义每个插件目录的 plugin.json 清单规范，并收录教学、持续学习、团队工作流、PR 审查、并行编排等插件。边界：它更像规范与分发目录而非运行时，各插件质量与所需权限由作者决定，官方插件与第三方作者作品混放。",
+      "whyWatch": "今日 +279、占总星 1.29%，总星 2.16 万；1 天前有提交，README 28,116 字符列出插件表与文档入口，但仅 4 个标题、安装说明不明显且无公开 release；30 天 PR 更新 714、open issues 752，投稿极其活跃而积压同样庞大，审核节奏与治理方式是主要观察点。",
+      "changedSinceLast": "今日新进 TOP3，暂无昨日同榜对比",
+      "suitableFor": "已用 Cursor 且想把团队工作流（CI、代码评审、发布校验）固化成插件的工程组；要按 plugin.json 规范自建插件的工具厂商；需要一个集中目录横向评估同类 agent 插件差异的技术负责人。",
+      "notSuitableFor": "要求明确开源许可再引入代码的法务敏感团队；需要版本锁定与 release 记录的生产依赖方；不打算先读插件实现就安装第三方 agent 的用户；非 Cursor 的开发环境。",
+      "risk": "未声明 license，代码与规范的复制、修改、商用权利不清，引入前须法务确认；官方与第三方个人署名插件混放，安全性与维护质量参差，插件可驱动 agent 执行命令，须先审计其权限请求；无 release/tag 难以锁定版本；752 个 open issues 表明问题响应可能滞后。",
+      "bestPractice": "先只引入 PR 画布类只读插件，把 diff 按重要性渲染给人工评审，禁止插件自动提交或合并；同时把选定插件目录连同 plugin.json 复制进自有仓库并记录来源 commit 与作者。",
       "trialPlan": {
-        "install": "按 README 对应宿主入口（Claude Code、Cursor、Codex 等）安装插件并启用技能，先在单个仓库验证技能能被正确触发。",
-        "pilot": "选一个 3-5 天的新功能，走规格—计划—子代理实现全流程，逐任务保留审批、测试与回滚记录。",
-        "evaluation": "对比试点与人工基线的交付耗时、返工次数、缺陷率与评审轮次，判断流程开销是否超过收益。",
-        "exit": "若小改动被流程显著拖慢、宿主升级导致技能链中断，或规格错误在多个模块扩散，则停止推广并回退到人工主导流程。"
+        "install": "不整仓引入；按 README 插件表挑选 1 个只读插件，复制其目录与 plugin.json 到内部仓库，记录来源 commit、作者与所需权限。",
+        "pilot": "在一个内部仓库的 PR 上试用评审或画布类插件两周，输出仅作参考，合并与安全结论仍由人工批准，观察插件实际调用的工具范围。",
+        "evaluation": "看评审遗漏率是否下降、误报与噪音量、人工复核耗时、插件是否请求超出预期的权限；任一权限异常即判不通过。",
+        "exit": "出现插件请求无关权限、输出不可解释、或法务认定许可不明不可用，则停用并回退到原有评审流程。"
       },
       "signals": {
-        "recentCommit": "2026-11-28",
-        "issuesUpdated30d": 117,
-        "prsUpdated30d": 75,
-        "latestRelease": "v7.0.2（2026-11-03）",
-        "readmeMaturity": "成熟",
-        "readmeSignals": "12,860 字符 / 31 个标题 / 有安装说明 / Demo 不明显 / 有文档入口"
+        "recentCommit": "2026-12-04",
+        "issuesUpdated30d": 60,
+        "prsUpdated30d": 714,
+        "latestRelease": "暂无公开 release",
+        "readmeMaturity": "中等",
+        "readmeSignals": "28,116 字符 / 4 个标题 / 安装说明不明显 / 有 Demo/示例 / 有文档入口"
       }
     }
   ]

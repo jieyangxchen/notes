@@ -2,6 +2,7 @@
 * [跟踪说明](/github-trending/)
 * [近 7 次周报](/github-trending/weekly.md)
 * [2026-12](/github-trending/2026-12.md)
+  * [2026-12-05](/github-trending/2026-12-05.md)
   * [2026-12-04](/github-trending/2026-12-04.md)
   * [2026-12-03](/github-trending/2026-12-03.md)
   * [2026-12-02](/github-trending/2026-12-02.md)

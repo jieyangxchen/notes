@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T08:00:48.156200+08:00",
-  "window": "2026-11-28..2026-12-04",
+  "generatedAt": "2026-12-05T08:01:03.234000+08:00",
+  "window": "2026-11-29..2026-12-05",
   "topProjects": [
     {
       "repo": "elementalsouls/Claude-BugHunter",
@@ -10,10 +10,10 @@
         "AI Agent",
         "学术研究"
       ],
-      "appearances": 7,
+      "appearances": 6,
       "bestRank": 1,
       "latestDate": "2026-12-04",
-      "judgement": "近 7 次记录中出现 7 次，最佳排名第 1，适合优先复盘详情。"
+      "judgement": "近 7 次记录中出现 6 次，最佳排名第 1，适合优先复盘详情。"
     },
     {
       "repo": "obra/superpowers",
@@ -23,10 +23,10 @@
         "Dev Tool",
         "SDLC"
       ],
-      "appearances": 7,
+      "appearances": 6,
       "bestRank": 2,
       "latestDate": "2026-12-04",
-      "judgement": "近 7 次记录中出现 7 次，最佳排名第 2，适合优先复盘详情。"
+      "judgement": "近 7 次记录中出现 6 次，最佳排名第 2，适合优先复盘详情。"
     },
     {
       "repo": "firecrawl/firecrawl",
@@ -55,29 +55,29 @@
       "judgement": "近 7 次记录中出现 2 次，最佳排名第 2，适合优先复盘详情。"
     },
     {
-      "repo": "XiaoYouChR/Ghost-Downloader-3",
-      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
       "tagsCn": [
-        "浏览器",
+        "AI Agent",
         "Dev Tool",
-        "多协议下载"
+        "Skill 规范"
       ],
-      "appearances": 2,
-      "bestRank": 3,
-      "latestDate": "2026-12-01",
-      "judgement": "近 7 次记录中出现 2 次，最佳排名第 3，适合优先复盘详情。"
+      "appearances": 1,
+      "bestRank": 1,
+      "latestDate": "2026-12-05",
+      "judgement": "近 7 次记录中出现 1 次，最佳排名第 1，适合优先复盘详情。"
     }
   ],
   "streaks": [
     {
       "repo": "elementalsouls/Claude-BugHunter",
-      "days": 7,
-      "track": "11-28#1 -> 11-29#1 -> 11-30#1 -> 12-01#1 -> 12-02#1 -> 12-03#1 -> 12-04#1"
+      "days": 6,
+      "track": "11-29#1 -> 11-30#1 -> 12-01#1 -> 12-02#1 -> 12-03#1 -> 12-04#1"
     },
     {
       "repo": "obra/superpowers",
-      "days": 7,
-      "track": "11-28#2 -> 11-29#3 -> 11-30#2 -> 12-01#2 -> 12-02#2 -> 12-03#2 -> 12-04#3"
+      "days": 6,
+      "track": "11-29#3 -> 11-30#2 -> 12-01#2 -> 12-02#2 -> 12-03#2 -> 12-04#3"
     },
     {
       "repo": "firecrawl/firecrawl",

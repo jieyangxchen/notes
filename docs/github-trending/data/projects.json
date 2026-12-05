@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-04T08:00:48.156200+08:00",
+  "generatedAt": "2026-12-05T08:01:03.234000+08:00",
   "projects": [
+    {
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "latestDate": "2026-12-05",
+      "latestRank": 1,
+      "tagsCn": [
+        "AI Agent",
+        "Dev Tool",
+        "Skill 规范"
+      ],
+      "lastTagline": "面向 Claude Code/Codex 的可改写技能集"
+    },
+    {
+      "repo": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "latestDate": "2026-12-05",
+      "latestRank": 2,
+      "tagsCn": [
+        "AI Agent",
+        "Desktop App",
+        "Harness SDK"
+      ],
+      "lastTagline": "本机运行的桌面 AI 同事，附 agent Harness SDK"
+    },
+    {
+      "repo": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "latestDate": "2026-12-05",
+      "latestRank": 3,
+      "tagsCn": [
+        "AI Agent",
+        "Dev Tool",
+        "Plugin 规范"
+      ],
+      "lastTagline": "Cursor 插件规范与官方及第三方插件集合"
+    },
     {
       "repo": "elementalsouls/Claude-BugHunter",
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
@@ -302,18 +338,6 @@
         "Code Audit"
       ],
       "lastTagline": "把编码代理变成六阶段安全审计流程，产出可校验的结构化发现"
-    },
-    {
-      "repo": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
-      "latestDate": "2026-11-07",
-      "latestRank": 2,
-      "tagsCn": [
-        "AI Agent",
-        "Dev Tool",
-        "Prompt"
-      ],
-      "lastTagline": "可自行改写的代理技能集，替代重型流程框架"
     },
     {
       "repo": "NVIDIA/auto-ontology",

@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T08:01:03.234000+08:00",
+  "source": "https://github.com/trending?since=daily",
+  "tags": [
+    "AI Agent",
+    "Dev Tool",
+    "Skill 规范",
+    "Desktop App",
+    "Harness SDK",
+    "Plugin 规范"
+  ],
+  "observation": "今日 TOP3 都围绕 agent 工作流的外围层而非模型本身：mattpocock/skills 提供可改写的提示词技能，openworker 把 agent 循环与审批做成桌面应用加 Harness SDK，cursor/plugins 由平台方定义插件清单并聚拢第三方作者。共同点是强调权限、审批与可回滚，差异在交付形态与成熟度：前者是纯文本资产且热度明显回落，中者为 beta 且 Windows 包未签名，后者 PR 极活跃却无 release、未声明 license。选型应先看治理与许可，而非 star 增速。",
+  "projects": [
+    {
+      "rank": 1,
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "tags": [
+        "AI Agent",
+        "Dev Tool",
+        "Skill 规范"
+      ],
+      "tagsCn": [
+        "AI Agent",
+        "Dev Tool",
+        "Skill 规范"
+      ],
+      "tagline": "面向 Claude Code/Codex 的可改写技能集",
+      "starsToday": 694,
+      "totalStars": 339510,
+      "starTodayRatio": 0.2,
+      "rankingStatus": "非连续；上次 11-07 第2",
+      "rankingTrack": "11-07#2 -> 12-05#1",
+      "activity": "1 天前有提交",
+      "license": "MIT",
+      "maintainer": "个人项目（维护者资料公司：AI Hero）；有主页/组织资料，可进一步核实官方性",
+      "positioning": "写给已在 Claude Code、Codex、Copilot 里工作、想把需求澄清与任务拆分沉淀为团队可审阅资产的工程组；解决重型流程框架夺走控制权的问题，提供小而可组合的提示词文件。边界：技能本身不含强制流程与执行引擎，效果取决于模型指令遵循与人工评审，不支持 skill/plugin 的代理无法使用。",
+      "whyWatch": "今日 +694、占总星 0.20%（上次 0.65%），总星 33.95 万；1 天前有提交，README 14,718 字符含安装说明、示例与文档入口，版本仍为 v1.3.2。需留意 open issues 由 217 升至 248，30 天 issue 更新 175→142 回落、PR 更新 34→50 变活跃，提交侧更热而积压未见清理。",
+      "changedSinceLast": "日增约 2070→694、占比 0.65%→0.20%，总星 31.67 万→33.95 万；open issues 217→248 积压上升，30 天 PR 更新 34→50 更活跃而 issue 更新 175→142 回落；最近提交回到 1 天前，版本仍停在 v1.3.2，定位与上次记录一致，主要是热度回落与积压增加。",
+      "suitableFor": "已有 Claude Code/Codex/Copilot 工作流、用 git 管理规范并设有 code review 的团队；愿意逐条审计提示词、只想用 2–3 个轻量文件替代重型流程的工程组；能自行承担权限配置与版本回滚的组织。",
+      "notSuitableFor": "期待开箱即用、无人审阅的个人开发者；所用代理不支持 skill/plugin 的环境；涉密或强合规场景直接外发提示词风险偏高；把个人维护仓库当关键路径依赖、对其响应时效有硬要求的团队。",
+      "risk": "技能本质是提示词，仓库被污染或版本未锁定可能诱导代理执行越权命令，须固定 commit 并从官方渠道获取；维护者为个人账号，长期演进不确定；技能可能引导代理访问外部 API 与数据库，权限需使用方自理，并保留人工复核与版本回滚。",
+      "bestPractice": "把评审通过的 2–3 个技能复制进自有 git 仓库并锁定 commit：在非关键迭代先用需求澄清技能产出结论，再让代理拆任务，最后按团队检查清单复核改动，并记录哪些技能真正减少了返工，淘汰无效项。",
+      "trialPlan": {
+        "install": "只选一条安装路径（插件自更新或 npx skills 复制可编辑文件二选一，同时安装会出现重复技能），安装后核对技能清单，并把选定版本固定到自有仓库的 commit。",
+        "pilot": "在一个非关键迭代或内部小工具上启用需求澄清与任务拆分两个技能，保留完整对话与 diff，每次代理改动都走人工复核，不接入生产部署权限。",
+        "evaluation": "记录三项：人工复核前返工次数、按技能拆分后的任务返工率、复核发现的问题数；两周内未降低返工或复核耗时上升即视为不达标。",
+        "exit": "出现技能诱导越权命令、与团队规范冲突且改写无法解决、或维护者长期停更导致版本无法锁定，则移除技能并回退到原有流程。"
+      },
+      "signals": {
+        "recentCommit": "2026-12-04",
+        "issuesUpdated30d": 142,
+        "prsUpdated30d": 50,
+        "latestRelease": "v1.3.2（2026-10-29）",
+        "readmeMaturity": "成熟",
+        "readmeSignals": "14,718 字符 / 14 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
+      }
+    },
+    {
+      "rank": 2,
+      "repo": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "tags": [
+        "AI Agent",
+        "Desktop App",
+        "Harness SDK"
+      ],
+      "tagsCn": [
+        "AI Agent",
+        "Desktop App",
+        "Harness SDK"
+      ],
+      "tagline": "本机运行的桌面 AI 同事，附 agent Harness SDK",
+      "starsToday": 297,
+      "totalStars": 20400,
+      "starTodayRatio": 1.46,
+      "rankingStatus": "新进 TOP3",
+      "rankingTrack": "新上榜",
+      "activity": "1 天前有提交",
+      "license": "MIT",
+      "maintainer": "个人项目；有主页/组织资料，可进一步核实官方性",
+      "positioning": "面向想把研究、写文档、审代码与重复任务放在本机执行的个人和团队：提供桌面应用（可接自有模型 key 或 Ollama）与 TypeScript/Rust Harness SDK，把 agent 循环、工具调用、审批与会话持久化交给框架。边界：仍为 open beta，Windows 构建未签名，能力取决于已接入的工具与所选模型。",
+      "whyWatch": "今日 +297、占总星 1.46%，总星 2.04 万，属稳定升温而非爆量；1 天前有提交，README 11,296 字符含安装、示例与文档入口，release 停在 v0.3.1（2026-10-05）。但 open issues 459 相对 2 万星偏高，30 天 issue 更新仅 27、PR 更新 172，积压能否消化是关键观察点。",
+      "changedSinceLast": "今日新进 TOP3，暂无昨日同榜对比",
+      "suitableFor": "想把 agent 跑在本机、用自有模型 key 或 Ollama、并需要审批与沙箱边界的开发者；要基于 Harness SDK 快速做桌面或 Web agent 原型的团队；已用 GitHub、Slack 等工具、想自动化晨报周报的人。",
+      "notSuitableFor": "需要签名安装包与稳定 SLA 的企业 IT 环境；不允许本地 agent 访问文件与内网系统的强合规场景；只想用云端托管、不接受手动配置模型与权限的用户；对 459 个 open issues 敏感、要求生产级稳定性的团队。",
+      "risk": "处于 open beta，Windows 构建未代码签名会触发 SmartScreen 警告；agent 在本机执行命令并读写文件，须开启沙箱并逐项确认审批；仓库以个人账号发布，官网与官方性需自行核实；安全扫描类输出必须保留人工复核，不得直接作为合规结论。",
+      "bestPractice": "用桌面应用做只读的周报生成：仅授权读取指定仓库与日历，产出草稿到本地文件夹，禁用直接推送与发信；所有写操作设为需人工审批，审批通过后再由人手动发送。",
+      "trialPlan": {
+        "install": "从官网下载 macOS 签名包或 Windows 包（会触发 SmartScreen 警告），首次只添加一个模型 key，先不开任何外部集成，并核对版本号与 v0.3.1 对应。",
+        "pilot": "用一周只做只读任务：整理指定文件夹资料为 brief、生成周报草稿；开启 OpenShell 沙箱，把文件写入与外部请求全部设为人工审批。",
+        "evaluation": "看任务完成率、人工审批次数与被打回比例、单次任务耗时、是否出现越权访问或意外外发提示；任一越权告警即暂停试点。",
+        "exit": "出现未审批的写操作或外部请求、升级后仍需手动绕过签名警告、或同类 open issue 两周无响应，则卸载并回退到原有脚本流程。"
+      },
+      "signals": {
+        "recentCommit": "2026-12-04",
+        "issuesUpdated30d": 27,
+        "prsUpdated30d": 172,
+        "latestRelease": "v0.3.1（2026-10-05）",
+        "readmeMaturity": "成熟",
+        "readmeSignals": "11,296 字符 / 18 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
+      }
+    },
+    {
+      "rank": 3,
+      "repo": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "tags": [
+        "AI Agent",
+        "Dev Tool",
+        "Plugin 规范"
+      ],
+      "tagsCn": [
+        "AI Agent",
+        "Dev Tool",
+        "Plugin 规范"
+      ],
+      "tagline": "Cursor 插件规范与官方及第三方插件集合",
+      "starsToday": 279,
+      "totalStars": 21645,
+      "starTodayRatio": 1.29,
+      "rankingStatus": "新进 TOP3",
+      "rankingTrack": "新上榜",
+      "activity": "1 天前有提交",
+      "license": "未声明",
+      "maintainer": "组织/公司/社区项目（Cursor）；有主页/组织资料，可进一步核实官方性",
+      "positioning": "面向已用 Cursor 做 agent 化开发的团队与插件作者：仓库定义每个插件目录的 plugin.json 清单规范，并收录教学、持续学习、团队工作流、PR 审查、并行编排等插件。边界：它更像规范与分发目录而非运行时，各插件质量与所需权限由作者决定，官方插件与第三方作者作品混放。",
+      "whyWatch": "今日 +279、占总星 1.29%，总星 2.16 万；1 天前有提交，README 28,116 字符列出插件表与文档入口，但仅 4 个标题、安装说明不明显且无公开 release；30 天 PR 更新 714、open issues 752，投稿极其活跃而积压同样庞大，审核节奏与治理方式是主要观察点。",
+      "changedSinceLast": "今日新进 TOP3，暂无昨日同榜对比",
+      "suitableFor": "已用 Cursor 且想把团队工作流（CI、代码评审、发布校验）固化成插件的工程组；要按 plugin.json 规范自建插件的工具厂商；需要一个集中目录横向评估同类 agent 插件差异的技术负责人。",
+      "notSuitableFor": "要求明确开源许可再引入代码的法务敏感团队；需要版本锁定与 release 记录的生产依赖方；不打算先读插件实现就安装第三方 agent 的用户；非 Cursor 的开发环境。",
+      "risk": "未声明 license，代码与规范的复制、修改、商用权利不清，引入前须法务确认；官方与第三方个人署名插件混放，安全性与维护质量参差，插件可驱动 agent 执行命令，须先审计其权限请求；无 release/tag 难以锁定版本；752 个 open issues 表明问题响应可能滞后。",
+      "bestPractice": "先只引入 PR 画布类只读插件，把 diff 按重要性渲染给人工评审，禁止插件自动提交或合并；同时把选定插件目录连同 plugin.json 复制进自有仓库并记录来源 commit 与作者。",
+      "trialPlan": {
+        "install": "不整仓引入；按 README 插件表挑选 1 个只读插件，复制其目录与 plugin.json 到内部仓库，记录来源 commit、作者与所需权限。",
+        "pilot": "在一个内部仓库的 PR 上试用评审或画布类插件两周，输出仅作参考，合并与安全结论仍由人工批准，观察插件实际调用的工具范围。",
+        "evaluation": "看评审遗漏率是否下降、误报与噪音量、人工复核耗时、插件是否请求超出预期的权限；任一权限异常即判不通过。",
+        "exit": "出现插件请求无关权限、输出不可解释、或法务认定许可不明不可用，则停用并回退到原有评审流程。"
+      },
+      "signals": {
+        "recentCommit": "2026-12-04",
+        "issuesUpdated30d": 60,
+        "prsUpdated30d": 714,
+        "latestRelease": "暂无公开 release",
+        "readmeMaturity": "中等",
+        "readmeSignals": "28,116 字符 / 4 个标题 / 安装说明不明显 / 有 Demo/示例 / 有文档入口"
+      }
+    }
+  ]
+}
