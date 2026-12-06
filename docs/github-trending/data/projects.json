@@ -1,17 +1,44 @@
 {
-  "generatedAt": "2026-12-05T08:01:03.234000+08:00",
+  "generatedAt": "2026-12-06T08:04:32.446773+08:00",
   "projects": [
     {
-      "repo": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
-      "latestDate": "2026-12-05",
+      "repo": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "latestDate": "2026-12-06",
       "latestRank": 1,
       "tagsCn": [
         "AI Agent",
-        "Dev Tool",
-        "Skill 规范"
+        "Design System",
+        "Prompt",
+        "Resource"
       ],
-      "lastTagline": "面向 Claude Code/Codex 的可改写技能集"
+      "lastTagline": "把品牌设计规范写成 DESIGN.md，供编码 agent 直接读取生成 UI"
+    },
+    {
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "latestDate": "2026-12-06",
+      "latestRank": 2,
+      "tagsCn": [
+        "AI Agent",
+        "Dev Tool",
+        "Workflow",
+        "Prompt"
+      ],
+      "lastTagline": "把需求澄清与任务拆分写成小份技能文件，供编码代理按需组合调用"
+    },
+    {
+      "repo": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "latestDate": "2026-12-06",
+      "latestRank": 3,
+      "tagsCn": [
+        "AI Agent",
+        "Generative UI",
+        "Frontend",
+        "Dev Tool"
+      ],
+      "lastTagline": "用紧凑的流式语言让模型输出结构化 UI，并随生成进度实时渲染"
     },
     {
       "repo": "andrewyng/openworker",

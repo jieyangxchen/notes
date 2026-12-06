@@ -1,150 +1,156 @@
 {
-  "date": "2026-12-05",
-  "generatedAt": "2026-12-05T08:01:03.234000+08:00",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T08:04:32.446773+08:00",
   "source": "https://github.com/trending?since=daily",
   "tags": [
     "AI Agent",
+    "Design System",
+    "Prompt",
+    "Resource",
     "Dev Tool",
-    "Skill 规范",
-    "Desktop App",
-    "Harness SDK",
-    "Plugin 规范"
+    "Workflow"
   ],
-  "observation": "今日 TOP3 都围绕 agent 工作流的外围层而非模型本身：mattpocock/skills 提供可改写的提示词技能，openworker 把 agent 循环与审批做成桌面应用加 Harness SDK，cursor/plugins 由平台方定义插件清单并聚拢第三方作者。共同点是强调权限、审批与可回滚，差异在交付形态与成熟度：前者是纯文本资产且热度明显回落，中者为 beta 且 Windows 包未签名，后者 PR 极活跃却无 release、未声明 license。选型应先看治理与许可，而非 star 增速。",
+  "observation": "三个项目同在 AI Agent 中间层：design-md 补设计规范，skills 补工程流程，openui 补结构化 UI 输出，都不是新模型或运行时。差异在抽象层级与风险面：前两者是纯文本资产，接入易但成效靠人工审阅；openui 带渲染器与组件库，能流式出界面，同时引入白名单、参数校验与前端安全边界。热度结构也不同，13 万星的 design-md 单日 +1600 靠体量，34 万星的 skills 占比仅 0.33% 属回热，1.8 万星的 openui 占比 5.3% 是相对增速最快的小体量项目，单看绝对值不足以判断趋势。",
   "projects": [
     {
       "rank": 1,
+      "repo": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "tags": [
+        "AI Agent",
+        "Design System",
+        "Prompt",
+        "Resource"
+      ],
+      "tagsCn": [
+        "AI Agent",
+        "Design System",
+        "Prompt",
+        "Resource"
+      ],
+      "tagline": "把品牌设计规范写成 DESIGN.md，供编码 agent 直接读取生成 UI",
+      "starsToday": 1600,
+      "totalStars": 134772,
+      "starTodayRatio": 1.19,
+      "rankingStatus": "新进 TOP3",
+      "rankingTrack": "新上榜",
+      "activity": "4 天前有提交",
+      "license": "MIT",
+      "maintainer": "组织/公司/社区项目；有主页/组织资料，可进一步核实官方性",
+      "positioning": "写给要让编码代理产出风格一致界面的前端与设计协作团队：把真实站点分析出的设计令牌、排版与规则写成纯文本 DESIGN.md，放进项目根目录即可被 agent 读取。边界是只提供文档化设计描述，不含组件代码与执行引擎，也不保证代理一定遵守，不能替代设计评审与无障碍验收。",
+      "whyWatch": "今日 +1600、占总星 1.19%，总量 13.4 万已居 GitHub 前列，说明给代理喂设计上下文已成刚需；4 天前仍有提交，README 19 个标题含安装说明、示例与文档入口。但 open issues 达 303，30 天仅 11 条 issue 更新、3 条 PR，响应明显跟不上体量，且无公开 release，质量只能靠逐份文件人工审阅。",
+      "changedSinceLast": "今日新进 TOP3，暂无昨日同榜对比。",
+      "suitableFor": "已有设计规范沉淀意愿的前端团队、独立开发者，以及用 Claude Code 等代理做落地页的人；愿意逐条审阅 DESIGN.md 内容、并自行校验生成结果的团队；想把设计语言以低成本方式传达给代理的小组。",
+      "notSuitableFor": "需要开箱即用组件库、要求像素级还原或强品牌合规审查的团队；没有人工验收流程、打算直接把生成 UI 上线的场景；对无障碍与素材版权敏感的项目；期待仓库维护者提供 SLA 的组织。",
+      "risk": "这些文件是对公开网站的风格分析，可能与原品牌视觉存在偏差，直接照搬有商标与视觉混淆风险，商用前须法务确认；仓库无 release、open issues 积压 303，单份文件质量参差，应固定 commit 并逐份审阅；代理据此生成的文案、图标与版式仍需人工核对合规性。",
+      "bestPractice": "选一份与你产品调性接近的 DESIGN.md 复制进仓库，先让代理只生成一个内部页面的静态样式，与现有设计规范逐项比对差异，通过后固化为团队模板并纳入 code review，避免直接把它当成品上线。",
+      "trialPlan": {
+        "install": "克隆仓库，或只把选定的 DESIGN.md 复制到试点项目根目录并锁定对应 commit；不引入额外依赖，先确认 agent 已能读到该文件。",
+        "pilot": "在内部低风险页面让代理按该文件生成一个表单或列表页，保留生成 diff 与截图，禁止直接合并到生产分支。",
+        "evaluation": "比对生成结果与既有规范的偏差项、人工返工次数、代理是否需要二次澄清；记录样式一致性主观评分与整体耗时。",
+        "exit": "若偏差项超过三成、需要大量手改，或出现素材与商标风险，则弃用该文件并回滚到原有设计交付流程。"
+      },
+      "signals": {
+        "recentCommit": "2026-12-02",
+        "issuesUpdated30d": 11,
+        "prsUpdated30d": 3,
+        "latestRelease": "暂无公开 release",
+        "readmeMaturity": "成熟",
+        "readmeSignals": "23,105 字符 / 19 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
+      }
+    },
+    {
+      "rank": 2,
       "repo": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
       "tags": [
         "AI Agent",
         "Dev Tool",
-        "Skill 规范"
+        "Workflow",
+        "Prompt"
       ],
       "tagsCn": [
         "AI Agent",
         "Dev Tool",
-        "Skill 规范"
+        "Workflow",
+        "Prompt"
       ],
-      "tagline": "面向 Claude Code/Codex 的可改写技能集",
-      "starsToday": 694,
-      "totalStars": 339510,
-      "starTodayRatio": 0.2,
-      "rankingStatus": "非连续；上次 11-07 第2",
-      "rankingTrack": "11-07#2 -> 12-05#1",
+      "tagline": "把需求澄清与任务拆分写成小份技能文件，供编码代理按需组合调用",
+      "starsToday": 1125,
+      "totalStars": 340462,
+      "starTodayRatio": 0.33,
+      "rankingStatus": "连续 2 次日报 TOP3",
+      "rankingTrack": "12-05#1 -> 12-06#2",
       "activity": "1 天前有提交",
       "license": "MIT",
       "maintainer": "个人项目（维护者资料公司：AI Hero）；有主页/组织资料，可进一步核实官方性",
-      "positioning": "写给已在 Claude Code、Codex、Copilot 里工作、想把需求澄清与任务拆分沉淀为团队可审阅资产的工程组；解决重型流程框架夺走控制权的问题，提供小而可组合的提示词文件。边界：技能本身不含强制流程与执行引擎，效果取决于模型指令遵循与人工评审，不支持 skill/plugin 的代理无法使用。",
-      "whyWatch": "今日 +694、占总星 0.20%（上次 0.65%），总星 33.95 万；1 天前有提交，README 14,718 字符含安装说明、示例与文档入口，版本仍为 v1.3.2。需留意 open issues 由 217 升至 248，30 天 issue 更新 175→142 回落、PR 更新 34→50 变活跃，提交侧更热而积压未见清理。",
-      "changedSinceLast": "日增约 2070→694、占比 0.65%→0.20%，总星 31.67 万→33.95 万；open issues 217→248 积压上升，30 天 PR 更新 34→50 更活跃而 issue 更新 175→142 回落；最近提交回到 1 天前，版本仍停在 v1.3.2，定位与上次记录一致，主要是热度回落与积压增加。",
-      "suitableFor": "已有 Claude Code/Codex/Copilot 工作流、用 git 管理规范并设有 code review 的团队；愿意逐条审计提示词、只想用 2–3 个轻量文件替代重型流程的工程组；能自行承担权限配置与版本回滚的组织。",
-      "notSuitableFor": "期待开箱即用、无人审阅的个人开发者；所用代理不支持 skill/plugin 的环境；涉密或强合规场景直接外发提示词风险偏高；把个人维护仓库当关键路径依赖、对其响应时效有硬要求的团队。",
-      "risk": "技能本质是提示词，仓库被污染或版本未锁定可能诱导代理执行越权命令，须固定 commit 并从官方渠道获取；维护者为个人账号，长期演进不确定；技能可能引导代理访问外部 API 与数据库，权限需使用方自理，并保留人工复核与版本回滚。",
-      "bestPractice": "把评审通过的 2–3 个技能复制进自有 git 仓库并锁定 commit：在非关键迭代先用需求澄清技能产出结论，再让代理拆任务，最后按团队检查清单复核改动，并记录哪些技能真正减少了返工，淘汰无效项。",
+      "positioning": "写给已在 Claude Code、Codex、Copilot 等代理里做真实工程的团队：提供小而可组合的技能文件，把需求澄清、任务拆解等步骤沉淀为可审阅资产，替代重型流程框架。边界是本质为提示词，不含执行引擎与强制流程，效果取决于模型遵循程度与人工评审，不支持 skill/plugin 的代理无法使用。",
+      "whyWatch": "今日 +1125、占比由上次的 0.20% 回升至 0.33%，总星 34 万；1 天前有提交，README 14,718 字符含安装说明、示例与文档入口，版本仍停在 v1.3.2。30 天 issue 更新 142→144、PR 更新 50→51 小幅回升，但 open issues 仍在 245 高位，个人维护的响应能力是主要观察点。",
+      "changedSinceLast": "相比上次记录（2026-11-07 第 2 名）：日增约 694→1125、占比 0.20%→0.33%，总星 33.95 万→34.05 万；open issues 由记录中的 248 微降至 245 但仍在高位，30 天 PR 更新 50→51 略活跃，版本未动。变化集中在热度回升，工程侧积压并未实质清理。",
+      "suitableFor": "已有代理工作流并在 git 中管理规范、设有 code review 的团队；愿意逐条审计提示词、只想用 2–3 个轻量技能替代重型流程的工程组；能自行配置权限、版本锁定与回滚机制的组织。",
+      "notSuitableFor": "期待开箱即用、无人复核的个人开发者；所用代理不支持 skill/plugin 的环境；涉密或强合规场景直接外发提示词风险偏高；把个人维护仓库当作关键路径依赖、对其响应时效有硬性要求的团队。",
+      "risk": "技能本质是提示词，仓库被污染或版本未锁定可能诱导代理执行越权命令，须从官方渠道获取并固定 commit；维护者为个人账号，长期演进与响应速度不确定；技能可能引导代理访问外部 API 与数据库，权限边界、人工复核与回滚方案需使用方自理。",
+      "bestPractice": "把评审通过的 2–3 个技能复制进自有仓库并锁定 commit：在非关键迭代先用需求澄清技能产出结论，再让代理拆任务，改动全部走 code review，并记录哪些技能真正减少了返工，淘汰无效项。",
       "trialPlan": {
-        "install": "只选一条安装路径（插件自更新或 npx skills 复制可编辑文件二选一，同时安装会出现重复技能），安装后核对技能清单，并把选定版本固定到自有仓库的 commit。",
-        "pilot": "在一个非关键迭代或内部小工具上启用需求澄清与任务拆分两个技能，保留完整对话与 diff，每次代理改动都走人工复核，不接入生产部署权限。",
-        "evaluation": "记录三项：人工复核前返工次数、按技能拆分后的任务返工率、复核发现的问题数；两周内未降低返工或复核耗时上升即视为不达标。",
-        "exit": "出现技能诱导越权命令、与团队规范冲突且改写无法解决、或维护者长期停更导致版本无法锁定，则移除技能并回退到原有流程。"
+        "install": "只选一条安装路径（插件自更新或 npx skills 复制可编辑文件），两者同装会出现重复技能；安装后核对技能清单，并把选定版本固定到自有仓库的 commit。",
+        "pilot": "在一个内部小工具上启用需求澄清与任务拆分两个技能，保留完整对话与 diff，每次代理改动均走人工复核，不接入生产环境凭据。",
+        "evaluation": "统计代理改动的一次通过率、返工轮次、需求澄清带来的返工减少量；观察是否出现越权调用工具或外部 API 的迹象。",
+        "exit": "若出现越权操作、返工未下降，或技能清单无法锁定版本，立即停用并回滚到原有工程流程。"
       },
       "signals": {
-        "recentCommit": "2026-12-04",
-        "issuesUpdated30d": 142,
-        "prsUpdated30d": 50,
+        "recentCommit": "2026-12-05",
+        "issuesUpdated30d": 144,
+        "prsUpdated30d": 51,
         "latestRelease": "v1.3.2（2026-10-29）",
         "readmeMaturity": "成熟",
         "readmeSignals": "14,718 字符 / 14 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
       }
     },
     {
-      "rank": 2,
-      "repo": "andrewyng/openworker",
-      "url": "https://github.com/andrewyng/openworker",
+      "rank": 3,
+      "repo": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
       "tags": [
         "AI Agent",
-        "Desktop App",
-        "Harness SDK"
+        "Generative UI",
+        "Frontend",
+        "Dev Tool"
       ],
       "tagsCn": [
         "AI Agent",
-        "Desktop App",
-        "Harness SDK"
+        "Generative UI",
+        "Frontend",
+        "Dev Tool"
       ],
-      "tagline": "本机运行的桌面 AI 同事，附 agent Harness SDK",
-      "starsToday": 297,
-      "totalStars": 20400,
-      "starTodayRatio": 1.46,
+      "tagline": "用紧凑的流式语言让模型输出结构化 UI，并随生成进度实时渲染",
+      "starsToday": 964,
+      "totalStars": 18195,
+      "starTodayRatio": 5.3,
       "rankingStatus": "新进 TOP3",
       "rankingTrack": "新上榜",
       "activity": "1 天前有提交",
       "license": "MIT",
-      "maintainer": "个人项目；有主页/组织资料，可进一步核实官方性",
-      "positioning": "面向想把研究、写文档、审代码与重复任务放在本机执行的个人和团队：提供桌面应用（可接自有模型 key 或 Ollama）与 TypeScript/Rust Harness SDK，把 agent 循环、工具调用、审批与会话持久化交给框架。边界：仍为 open beta，Windows 构建未签名，能力取决于已接入的工具与所选模型。",
-      "whyWatch": "今日 +297、占总星 1.46%，总星 2.04 万，属稳定升温而非爆量；1 天前有提交，README 11,296 字符含安装、示例与文档入口，release 停在 v0.3.1（2026-10-05）。但 open issues 459 相对 2 万星偏高，30 天 issue 更新仅 27、PR 更新 172，积压能否消化是关键观察点。",
-      "changedSinceLast": "今日新进 TOP3，暂无昨日同榜对比",
-      "suitableFor": "想把 agent 跑在本机、用自有模型 key 或 Ollama、并需要审批与沙箱边界的开发者；要基于 Harness SDK 快速做桌面或 Web agent 原型的团队；已用 GitHub、Slack 等工具、想自动化晨报周报的人。",
-      "notSuitableFor": "需要签名安装包与稳定 SLA 的企业 IT 环境；不允许本地 agent 访问文件与内网系统的强合规场景；只想用云端托管、不接受手动配置模型与权限的用户；对 459 个 open issues 敏感、要求生产级稳定性的团队。",
-      "risk": "处于 open beta，Windows 构建未代码签名会触发 SmartScreen 警告；agent 在本机执行命令并读写文件，须开启沙箱并逐项确认审批；仓库以个人账号发布，官网与官方性需自行核实；安全扫描类输出必须保留人工复核，不得直接作为合规结论。",
-      "bestPractice": "用桌面应用做只读的周报生成：仅授权读取指定仓库与日历，产出草稿到本地文件夹，禁用直接推送与发信；所有写操作设为需人工审批，审批通过后再由人手动发送。",
+      "maintainer": "组织/公司/社区项目（Thesys）；有主页/组织资料，可进一步核实官方性",
+      "positioning": "写给要做 copilot、智能助理或动态交互界面的前端与 agent 平台团队：用 OpenUI Lang 从组件库生成提示词，模型按语言输出，客户端流式解析并渲染为 React、Vue、Svelte、Angular 组件。边界是只解决模型输出到 UI 这一层，不负责权限、数据校验与业务状态，只有被组件白名单覆盖的部分才相对可控。",
+      "whyWatch": "今日 +964、占总星 5.3%，在三者中相对增速最高，属小体量快速升温；1 天前有提交，12-04 发布 @openuidev/devtools@0.3.2，30 天 PR 更新 256 条说明合入活跃。README 明确声明没有任何官方代币，提示已有冒用名称的资产；open issues 226 且标准由单一公司主导，生态独立性待观察。",
+      "changedSinceLast": "今日新进 TOP3，暂无昨日同榜对比。",
+      "suitableFor": "正在做 AI 助理或低代码生成界面的前端团队；需要以组件白名单约束模型输出、又不想自研渲染协议的中台团队；具备流式渲染与 schema 校验能力、能承担前端安全边界的工程组。",
+      "notSuitableFor": "只需要纯文本对话、没有动态 UI 需求的团队；缺乏前端渲染与组件治理能力的团队；强合规、强金融场景中让模型直接决定界面内容与可点击操作入口的做法；想靠它替代业务状态管理的人。",
+      "risk": "模型生成的界面可能触发越权操作或误导性内容，须以组件白名单、参数校验与人工确认兜底；标准由单一公司推动，跨框架包成熟度不一，升级可能破坏渲染；README 已提示存在冒用名称的代币，只应从官方仓库与包管理器获取；安全与合规审查不可省略。",
+      "bestPractice": "先用官方脚手架接入默认组件库，限定仅只读图表与简单表单可被生成，所有输出在提交前经参数校验与人工确认，确认无越权路径后再按需放开布局类组件，避免一次性开放全部交互能力。",
       "trialPlan": {
-        "install": "从官网下载 macOS 签名包或 Windows 包（会触发 SmartScreen 警告），首次只添加一个模型 key，先不开任何外部集成，并核对版本号与 v0.3.1 对应。",
-        "pilot": "用一周只做只读任务：整理指定文件夹资料为 brief、生成周报草稿；开启 OpenShell 沙箱，把文件写入与外部请求全部设为人工审批。",
-        "evaluation": "看任务完成率、人工审批次数与被打回比例、单次任务耗时、是否出现越权访问或意外外发提示；任一越权告警即暂停试点。",
-        "exit": "出现未审批的写操作或外部请求、升级后仍需手动绕过签名警告、或同类 open issue 两周无响应，则卸载并回退到原有脚本流程。"
+        "install": "用官方脚手架创建示例应用，或安装 @openuidev/lang-core 与所选框架的渲染包，锁定 0.3.x 版本并核对来源。",
+        "pilot": "在内部演示型 copilot 中只开放只读图表与简单表单两类组件，接入流式渲染，配置组件白名单、参数校验与操作确认。",
+        "evaluation": "观测流式首屏渲染延迟、生成 UI 的解析失败率、相对 JSON 的 token 消耗、越权组件被拦截次数与人工修正比例。",
+        "exit": "若解析失败率偏高、token 节省不明显，或出现无法拦截的越权输出，则退回纯文本加固定模板的方案。"
       },
       "signals": {
-        "recentCommit": "2026-12-04",
-        "issuesUpdated30d": 27,
-        "prsUpdated30d": 172,
-        "latestRelease": "v0.3.1（2026-10-05）",
+        "recentCommit": "2026-12-05",
+        "issuesUpdated30d": 88,
+        "prsUpdated30d": 256,
+        "latestRelease": "@openuidev/devtools@0.3.2（2026-12-04）",
         "readmeMaturity": "成熟",
-        "readmeSignals": "11,296 字符 / 18 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
-      }
-    },
-    {
-      "rank": 3,
-      "repo": "cursor/plugins",
-      "url": "https://github.com/cursor/plugins",
-      "tags": [
-        "AI Agent",
-        "Dev Tool",
-        "Plugin 规范"
-      ],
-      "tagsCn": [
-        "AI Agent",
-        "Dev Tool",
-        "Plugin 规范"
-      ],
-      "tagline": "Cursor 插件规范与官方及第三方插件集合",
-      "starsToday": 279,
-      "totalStars": 21645,
-      "starTodayRatio": 1.29,
-      "rankingStatus": "新进 TOP3",
-      "rankingTrack": "新上榜",
-      "activity": "1 天前有提交",
-      "license": "未声明",
-      "maintainer": "组织/公司/社区项目（Cursor）；有主页/组织资料，可进一步核实官方性",
-      "positioning": "面向已用 Cursor 做 agent 化开发的团队与插件作者：仓库定义每个插件目录的 plugin.json 清单规范，并收录教学、持续学习、团队工作流、PR 审查、并行编排等插件。边界：它更像规范与分发目录而非运行时，各插件质量与所需权限由作者决定，官方插件与第三方作者作品混放。",
-      "whyWatch": "今日 +279、占总星 1.29%，总星 2.16 万；1 天前有提交，README 28,116 字符列出插件表与文档入口，但仅 4 个标题、安装说明不明显且无公开 release；30 天 PR 更新 714、open issues 752，投稿极其活跃而积压同样庞大，审核节奏与治理方式是主要观察点。",
-      "changedSinceLast": "今日新进 TOP3，暂无昨日同榜对比",
-      "suitableFor": "已用 Cursor 且想把团队工作流（CI、代码评审、发布校验）固化成插件的工程组；要按 plugin.json 规范自建插件的工具厂商；需要一个集中目录横向评估同类 agent 插件差异的技术负责人。",
-      "notSuitableFor": "要求明确开源许可再引入代码的法务敏感团队；需要版本锁定与 release 记录的生产依赖方；不打算先读插件实现就安装第三方 agent 的用户；非 Cursor 的开发环境。",
-      "risk": "未声明 license，代码与规范的复制、修改、商用权利不清，引入前须法务确认；官方与第三方个人署名插件混放，安全性与维护质量参差，插件可驱动 agent 执行命令，须先审计其权限请求；无 release/tag 难以锁定版本；752 个 open issues 表明问题响应可能滞后。",
-      "bestPractice": "先只引入 PR 画布类只读插件，把 diff 按重要性渲染给人工评审，禁止插件自动提交或合并；同时把选定插件目录连同 plugin.json 复制进自有仓库并记录来源 commit 与作者。",
-      "trialPlan": {
-        "install": "不整仓引入；按 README 插件表挑选 1 个只读插件，复制其目录与 plugin.json 到内部仓库，记录来源 commit、作者与所需权限。",
-        "pilot": "在一个内部仓库的 PR 上试用评审或画布类插件两周，输出仅作参考，合并与安全结论仍由人工批准，观察插件实际调用的工具范围。",
-        "evaluation": "看评审遗漏率是否下降、误报与噪音量、人工复核耗时、插件是否请求超出预期的权限；任一权限异常即判不通过。",
-        "exit": "出现插件请求无关权限、输出不可解释、或法务认定许可不明不可用，则停用并回退到原有评审流程。"
-      },
-      "signals": {
-        "recentCommit": "2026-12-04",
-        "issuesUpdated30d": 60,
-        "prsUpdated30d": 714,
-        "latestRelease": "暂无公开 release",
-        "readmeMaturity": "中等",
-        "readmeSignals": "28,116 字符 / 4 个标题 / 安装说明不明显 / 有 Demo/示例 / 有文档入口"
+        "readmeSignals": "10,004 字符 / 23 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
       }
     }
   ]

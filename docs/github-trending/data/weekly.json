@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T08:01:03.234000+08:00",
-  "window": "2026-11-29..2026-12-05",
+  "generatedAt": "2026-12-06T08:04:32.446773+08:00",
+  "window": "2026-11-30..2026-12-06",
   "topProjects": [
     {
       "repo": "elementalsouls/Claude-BugHunter",
@@ -10,10 +10,10 @@
         "AI Agent",
         "学术研究"
       ],
-      "appearances": 6,
+      "appearances": 5,
       "bestRank": 1,
       "latestDate": "2026-12-04",
-      "judgement": "近 7 次记录中出现 6 次，最佳排名第 1，适合优先复盘详情。"
+      "judgement": "近 7 次记录中出现 5 次，最佳排名第 1，适合优先复盘详情。"
     },
     {
       "repo": "obra/superpowers",
@@ -23,10 +23,24 @@
         "Dev Tool",
         "SDLC"
       ],
-      "appearances": 6,
+      "appearances": 5,
       "bestRank": 2,
       "latestDate": "2026-12-04",
-      "judgement": "近 7 次记录中出现 6 次，最佳排名第 2，适合优先复盘详情。"
+      "judgement": "近 7 次记录中出现 5 次，最佳排名第 2，适合优先复盘详情。"
+    },
+    {
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "tagsCn": [
+        "AI Agent",
+        "Dev Tool",
+        "Workflow",
+        "Prompt"
+      ],
+      "appearances": 2,
+      "bestRank": 1,
+      "latestDate": "2026-12-06",
+      "judgement": "近 7 次记录中出现 2 次，最佳排名第 1，适合优先复盘详情。"
     },
     {
       "repo": "firecrawl/firecrawl",
@@ -42,42 +56,30 @@
       "judgement": "近 7 次记录中出现 2 次，最佳排名第 2，适合优先复盘详情。"
     },
     {
-      "repo": "mjmirza/app-store-compliance",
-      "url": "https://github.com/mjmirza/app-store-compliance",
+      "repo": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
       "tagsCn": [
         "AI Agent",
-        "Compliance",
-        "Mobile"
-      ],
-      "appearances": 2,
-      "bestRank": 2,
-      "latestDate": "2026-11-30",
-      "judgement": "近 7 次记录中出现 2 次，最佳排名第 2，适合优先复盘详情。"
-    },
-    {
-      "repo": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
-      "tagsCn": [
-        "AI Agent",
-        "Dev Tool",
-        "Skill 规范"
+        "Design System",
+        "Prompt",
+        "Resource"
       ],
       "appearances": 1,
       "bestRank": 1,
-      "latestDate": "2026-12-05",
+      "latestDate": "2026-12-06",
       "judgement": "近 7 次记录中出现 1 次，最佳排名第 1，适合优先复盘详情。"
     }
   ],
   "streaks": [
     {
       "repo": "elementalsouls/Claude-BugHunter",
-      "days": 6,
-      "track": "11-29#1 -> 11-30#1 -> 12-01#1 -> 12-02#1 -> 12-03#1 -> 12-04#1"
+      "days": 5,
+      "track": "11-30#1 -> 12-01#1 -> 12-02#1 -> 12-03#1 -> 12-04#1"
     },
     {
       "repo": "obra/superpowers",
-      "days": 6,
-      "track": "11-29#3 -> 11-30#2 -> 12-01#2 -> 12-02#2 -> 12-03#2 -> 12-04#3"
+      "days": 5,
+      "track": "11-30#2 -> 12-01#2 -> 12-02#2 -> 12-03#2 -> 12-04#3"
     },
     {
       "repo": "firecrawl/firecrawl",
@@ -85,9 +87,9 @@
       "track": "12-03#3 -> 12-04#2"
     },
     {
-      "repo": "mjmirza/app-store-compliance",
+      "repo": "mattpocock/skills",
       "days": 2,
-      "track": "11-29#2 -> 11-30#3"
+      "track": "12-05#1 -> 12-06#2"
     }
   ]
 }
