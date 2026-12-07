@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-06T08:04:32.446773+08:00",
+  "generatedAt": "2026-12-07T08:18:07.305518+08:00",
   "projects": [
+    {
+      "repo": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "latestDate": "2026-12-07",
+      "latestRank": 1,
+      "tagsCn": [
+        "学术研究",
+        "AI Agent",
+        "Dev Tool"
+      ],
+      "lastTagline": "把 agent 流程写成编号文件夹，用结构替代编排代码"
+    },
+    {
+      "repo": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "latestDate": "2026-12-07",
+      "latestRank": 2,
+      "tagsCn": [
+        "Dev Tool",
+        "本地推理",
+        "隐私"
+      ],
+      "lastTagline": "一键在消费级显卡上跑本地大模型的推理引擎"
+    },
+    {
+      "repo": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "latestDate": "2026-12-07",
+      "latestRank": 3,
+      "tagsCn": [
+        "AI Agent",
+        "Generative UI",
+        "Dev Tool"
+      ],
+      "lastTagline": "把模型输出流式解析成 React/Vue 组件界面"
+    },
     {
       "repo": "VoltAgent/awesome-design-md",
       "url": "https://github.com/VoltAgent/awesome-design-md",
@@ -26,19 +62,6 @@
         "Prompt"
       ],
       "lastTagline": "把需求澄清与任务拆分写成小份技能文件，供编码代理按需组合调用"
-    },
-    {
-      "repo": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "latestDate": "2026-12-06",
-      "latestRank": 3,
-      "tagsCn": [
-        "AI Agent",
-        "Generative UI",
-        "Frontend",
-        "Dev Tool"
-      ],
-      "lastTagline": "用紧凑的流式语言让模型输出结构化 UI，并随生成进度实时渲染"
     },
     {
       "repo": "andrewyng/openworker",

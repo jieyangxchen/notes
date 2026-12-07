@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T08:04:32.446773+08:00",
-  "window": "2026-11-30..2026-12-06",
+  "generatedAt": "2026-12-07T08:18:07.305518+08:00",
+  "window": "2026-12-01..2026-12-07",
   "topProjects": [
     {
       "repo": "elementalsouls/Claude-BugHunter",
@@ -10,10 +10,10 @@
         "AI Agent",
         "学术研究"
       ],
-      "appearances": 5,
+      "appearances": 4,
       "bestRank": 1,
       "latestDate": "2026-12-04",
-      "judgement": "近 7 次记录中出现 5 次，最佳排名第 1，适合优先复盘详情。"
+      "judgement": "近 7 次记录中出现 4 次，最佳排名第 1，适合优先复盘详情。"
     },
     {
       "repo": "obra/superpowers",
@@ -23,10 +23,10 @@
         "Dev Tool",
         "SDLC"
       ],
-      "appearances": 5,
+      "appearances": 4,
       "bestRank": 2,
       "latestDate": "2026-12-04",
-      "judgement": "近 7 次记录中出现 5 次，最佳排名第 2，适合优先复盘详情。"
+      "judgement": "近 7 次记录中出现 4 次，最佳排名第 2，适合优先复盘详情。"
     },
     {
       "repo": "mattpocock/skills",
@@ -56,30 +56,29 @@
       "judgement": "近 7 次记录中出现 2 次，最佳排名第 2，适合优先复盘详情。"
     },
     {
-      "repo": "VoltAgent/awesome-design-md",
-      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "repo": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
       "tagsCn": [
         "AI Agent",
-        "Design System",
-        "Prompt",
-        "Resource"
+        "Generative UI",
+        "Dev Tool"
       ],
-      "appearances": 1,
-      "bestRank": 1,
-      "latestDate": "2026-12-06",
-      "judgement": "近 7 次记录中出现 1 次，最佳排名第 1，适合优先复盘详情。"
+      "appearances": 2,
+      "bestRank": 3,
+      "latestDate": "2026-12-07",
+      "judgement": "近 7 次记录中出现 2 次，最佳排名第 3，适合优先复盘详情。"
     }
   ],
   "streaks": [
     {
       "repo": "elementalsouls/Claude-BugHunter",
-      "days": 5,
-      "track": "11-30#1 -> 12-01#1 -> 12-02#1 -> 12-03#1 -> 12-04#1"
+      "days": 4,
+      "track": "12-01#1 -> 12-02#1 -> 12-03#1 -> 12-04#1"
     },
     {
       "repo": "obra/superpowers",
-      "days": 5,
-      "track": "11-30#2 -> 12-01#2 -> 12-02#2 -> 12-03#2 -> 12-04#3"
+      "days": 4,
+      "track": "12-01#2 -> 12-02#2 -> 12-03#2 -> 12-04#3"
     },
     {
       "repo": "firecrawl/firecrawl",
@@ -90,6 +89,11 @@
       "repo": "mattpocock/skills",
       "days": 2,
       "track": "12-05#1 -> 12-06#2"
+    },
+    {
+      "repo": "thesysdev/openui",
+      "days": 2,
+      "track": "12-06#3 -> 12-07#3"
     }
   ]
 }
