@@ -1,6 +1,44 @@
 {
-  "generatedAt": "2026-12-07T08:18:07.305518+08:00",
+  "generatedAt": "2026-12-08T08:01:01.166052+08:00",
   "projects": [
+    {
+      "repo": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "latestDate": "2026-12-08",
+      "latestRank": 1,
+      "tagsCn": [
+        "Dev Tool",
+        "本地推理",
+        "隐私",
+        "安装器"
+      ],
+      "lastTagline": "把量化大模型一键装进个人电脑，跨四类硬件后端"
+    },
+    {
+      "repo": "lukasz-madon/awesome-remote-job",
+      "url": "https://github.com/lukasz-madon/awesome-remote-job",
+      "latestDate": "2026-12-08",
+      "latestRank": 2,
+      "tagsCn": [
+        "Awesome List",
+        "远程办公",
+        "Career"
+      ],
+      "lastTagline": "远程工作资源大全：职位板、公司清单与协作工具索引"
+    },
+    {
+      "repo": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "latestDate": "2026-12-08",
+      "latestRank": 3,
+      "tagsCn": [
+        "AI Agent",
+        "Generative UI",
+        "前端",
+        "标准"
+      ],
+      "lastTagline": "生成式 UI 标准：把模型输出流式渲染成多框架组件"
+    },
     {
       "repo": "RinDig/icm-architect",
       "url": "https://github.com/RinDig/icm-architect",
@@ -12,30 +50,6 @@
         "Dev Tool"
       ],
       "lastTagline": "把 agent 流程写成编号文件夹，用结构替代编排代码"
-    },
-    {
-      "repo": "Niko1221/Strata",
-      "url": "https://github.com/Niko1221/Strata",
-      "latestDate": "2026-12-07",
-      "latestRank": 2,
-      "tagsCn": [
-        "Dev Tool",
-        "本地推理",
-        "隐私"
-      ],
-      "lastTagline": "一键在消费级显卡上跑本地大模型的推理引擎"
-    },
-    {
-      "repo": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "latestDate": "2026-12-07",
-      "latestRank": 3,
-      "tagsCn": [
-        "AI Agent",
-        "Generative UI",
-        "Dev Tool"
-      ],
-      "lastTagline": "把模型输出流式解析成 React/Vue 组件界面"
     },
     {
       "repo": "VoltAgent/awesome-design-md",

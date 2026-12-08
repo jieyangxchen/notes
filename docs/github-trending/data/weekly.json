@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T08:18:07.305518+08:00",
-  "window": "2026-12-01..2026-12-07",
+  "generatedAt": "2026-12-08T08:01:01.166052+08:00",
+  "window": "2026-12-02..2026-12-08",
   "topProjects": [
     {
       "repo": "elementalsouls/Claude-BugHunter",
@@ -10,10 +10,10 @@
         "AI Agent",
         "学术研究"
       ],
-      "appearances": 4,
+      "appearances": 3,
       "bestRank": 1,
       "latestDate": "2026-12-04",
-      "judgement": "近 7 次记录中出现 4 次，最佳排名第 1，适合优先复盘详情。"
+      "judgement": "近 7 次记录中出现 3 次，最佳排名第 1，适合优先复盘详情。"
     },
     {
       "repo": "obra/superpowers",
@@ -23,10 +23,38 @@
         "Dev Tool",
         "SDLC"
       ],
-      "appearances": 4,
+      "appearances": 3,
       "bestRank": 2,
       "latestDate": "2026-12-04",
-      "judgement": "近 7 次记录中出现 4 次，最佳排名第 2，适合优先复盘详情。"
+      "judgement": "近 7 次记录中出现 3 次，最佳排名第 2，适合优先复盘详情。"
+    },
+    {
+      "repo": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "tagsCn": [
+        "AI Agent",
+        "Generative UI",
+        "前端",
+        "标准"
+      ],
+      "appearances": 3,
+      "bestRank": 3,
+      "latestDate": "2026-12-08",
+      "judgement": "近 7 次记录中出现 3 次，最佳排名第 3，适合优先复盘详情。"
+    },
+    {
+      "repo": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "tagsCn": [
+        "Dev Tool",
+        "本地推理",
+        "隐私",
+        "安装器"
+      ],
+      "appearances": 2,
+      "bestRank": 1,
+      "latestDate": "2026-12-08",
+      "judgement": "近 7 次记录中出现 2 次，最佳排名第 1，适合优先复盘详情。"
     },
     {
       "repo": "mattpocock/skills",
@@ -41,44 +69,28 @@
       "bestRank": 1,
       "latestDate": "2026-12-06",
       "judgement": "近 7 次记录中出现 2 次，最佳排名第 1，适合优先复盘详情。"
-    },
-    {
-      "repo": "firecrawl/firecrawl",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "tagsCn": [
-        "Dev Tool",
-        "AI Agent",
-        "学术研究"
-      ],
-      "appearances": 2,
-      "bestRank": 2,
-      "latestDate": "2026-12-04",
-      "judgement": "近 7 次记录中出现 2 次，最佳排名第 2，适合优先复盘详情。"
-    },
-    {
-      "repo": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "tagsCn": [
-        "AI Agent",
-        "Generative UI",
-        "Dev Tool"
-      ],
-      "appearances": 2,
-      "bestRank": 3,
-      "latestDate": "2026-12-07",
-      "judgement": "近 7 次记录中出现 2 次，最佳排名第 3，适合优先复盘详情。"
     }
   ],
   "streaks": [
     {
       "repo": "elementalsouls/Claude-BugHunter",
-      "days": 4,
-      "track": "12-01#1 -> 12-02#1 -> 12-03#1 -> 12-04#1"
+      "days": 3,
+      "track": "12-02#1 -> 12-03#1 -> 12-04#1"
     },
     {
       "repo": "obra/superpowers",
-      "days": 4,
-      "track": "12-01#2 -> 12-02#2 -> 12-03#2 -> 12-04#3"
+      "days": 3,
+      "track": "12-02#2 -> 12-03#2 -> 12-04#3"
+    },
+    {
+      "repo": "thesysdev/openui",
+      "days": 3,
+      "track": "12-06#3 -> 12-07#3 -> 12-08#3"
+    },
+    {
+      "repo": "Niko1221/Strata",
+      "days": 2,
+      "track": "12-07#2 -> 12-08#1"
     },
     {
       "repo": "firecrawl/firecrawl",
@@ -89,11 +101,6 @@
       "repo": "mattpocock/skills",
       "days": 2,
       "track": "12-05#1 -> 12-06#2"
-    },
-    {
-      "repo": "thesysdev/openui",
-      "days": 2,
-      "track": "12-06#3 -> 12-07#3"
     }
   ]
 }
