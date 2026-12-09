@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-08T08:01:01.166052+08:00",
+  "generatedAt": "2026-12-09T08:18:36.735602+08:00",
   "projects": [
+    {
+      "repo": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "latestDate": "2026-12-09",
+      "latestRank": 1,
+      "tagsCn": [
+        "学术研究",
+        "AI Agent",
+        "Dev Tool"
+      ],
+      "lastTagline": "用编号文件夹当 agent 架构，把流程或旧目录整理成可交接工作区"
+    },
+    {
+      "repo": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "latestDate": "2026-12-09",
+      "latestRank": 2,
+      "tagsCn": [
+        "AI Agent",
+        "Dev Tool",
+        "本地推理"
+      ],
+      "lastTagline": "把模型专家层分到 GPU、内存与 SSD，让普通 Mac/PC 也能跑大模型"
+    },
+    {
+      "repo": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "latestDate": "2026-12-09",
+      "latestRank": 3,
+      "tagsCn": [
+        "AI Agent",
+        "Dev Tool",
+        "前端渲染"
+      ],
+      "lastTagline": "用紧凑流式语言把模型输出渲染成 React/Vue 等真实组件界面"
+    },
     {
       "repo": "Niko1221/Strata",
       "url": "https://github.com/Niko1221/Strata",
@@ -25,31 +61,6 @@
         "Career"
       ],
       "lastTagline": "远程工作资源大全：职位板、公司清单与协作工具索引"
-    },
-    {
-      "repo": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "latestDate": "2026-12-08",
-      "latestRank": 3,
-      "tagsCn": [
-        "AI Agent",
-        "Generative UI",
-        "前端",
-        "标准"
-      ],
-      "lastTagline": "生成式 UI 标准：把模型输出流式渲染成多框架组件"
-    },
-    {
-      "repo": "RinDig/icm-architect",
-      "url": "https://github.com/RinDig/icm-architect",
-      "latestDate": "2026-12-07",
-      "latestRank": 1,
-      "tagsCn": [
-        "学术研究",
-        "AI Agent",
-        "Dev Tool"
-      ],
-      "lastTagline": "把 agent 流程写成编号文件夹，用结构替代编排代码"
     },
     {
       "repo": "VoltAgent/awesome-design-md",

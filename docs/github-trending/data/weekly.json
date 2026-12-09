@@ -1,46 +1,19 @@
 {
-  "generatedAt": "2026-12-08T08:01:01.166052+08:00",
-  "window": "2026-12-02..2026-12-08",
+  "generatedAt": "2026-12-09T08:18:36.735602+08:00",
+  "window": "2026-12-03..2026-12-09",
   "topProjects": [
-    {
-      "repo": "elementalsouls/Claude-BugHunter",
-      "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "tagsCn": [
-        "Security",
-        "AI Agent",
-        "学术研究"
-      ],
-      "appearances": 3,
-      "bestRank": 1,
-      "latestDate": "2026-12-04",
-      "judgement": "近 7 次记录中出现 3 次，最佳排名第 1，适合优先复盘详情。"
-    },
-    {
-      "repo": "obra/superpowers",
-      "url": "https://github.com/obra/superpowers",
-      "tagsCn": [
-        "AI Agent",
-        "Dev Tool",
-        "SDLC"
-      ],
-      "appearances": 3,
-      "bestRank": 2,
-      "latestDate": "2026-12-04",
-      "judgement": "近 7 次记录中出现 3 次，最佳排名第 2，适合优先复盘详情。"
-    },
     {
       "repo": "thesysdev/openui",
       "url": "https://github.com/thesysdev/openui",
       "tagsCn": [
         "AI Agent",
-        "Generative UI",
-        "前端",
-        "标准"
+        "Dev Tool",
+        "前端渲染"
       ],
-      "appearances": 3,
+      "appearances": 4,
       "bestRank": 3,
-      "latestDate": "2026-12-08",
-      "judgement": "近 7 次记录中出现 3 次，最佳排名第 3，适合优先复盘详情。"
+      "latestDate": "2026-12-09",
+      "judgement": "近 7 次记录中出现 4 次，最佳排名第 3，适合优先复盘详情。"
     },
     {
       "repo": "Niko1221/Strata",
@@ -54,6 +27,32 @@
       "appearances": 2,
       "bestRank": 1,
       "latestDate": "2026-12-08",
+      "judgement": "近 7 次记录中出现 2 次，最佳排名第 1，适合优先复盘详情。"
+    },
+    {
+      "repo": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "tagsCn": [
+        "学术研究",
+        "AI Agent",
+        "Dev Tool"
+      ],
+      "appearances": 2,
+      "bestRank": 1,
+      "latestDate": "2026-12-09",
+      "judgement": "近 7 次记录中出现 2 次，最佳排名第 1，适合优先复盘详情。"
+    },
+    {
+      "repo": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "tagsCn": [
+        "Security",
+        "AI Agent",
+        "学术研究"
+      ],
+      "appearances": 2,
+      "bestRank": 1,
+      "latestDate": "2026-12-04",
       "judgement": "近 7 次记录中出现 2 次，最佳排名第 1，适合优先复盘详情。"
     },
     {
@@ -73,24 +72,19 @@
   ],
   "streaks": [
     {
-      "repo": "elementalsouls/Claude-BugHunter",
-      "days": 3,
-      "track": "12-02#1 -> 12-03#1 -> 12-04#1"
-    },
-    {
-      "repo": "obra/superpowers",
-      "days": 3,
-      "track": "12-02#2 -> 12-03#2 -> 12-04#3"
-    },
-    {
       "repo": "thesysdev/openui",
-      "days": 3,
-      "track": "12-06#3 -> 12-07#3 -> 12-08#3"
+      "days": 4,
+      "track": "12-06#3 -> 12-07#3 -> 12-08#3 -> 12-09#3"
     },
     {
       "repo": "Niko1221/Strata",
       "days": 2,
       "track": "12-07#2 -> 12-08#1"
+    },
+    {
+      "repo": "elementalsouls/Claude-BugHunter",
+      "days": 2,
+      "track": "12-03#1 -> 12-04#1"
     },
     {
       "repo": "firecrawl/firecrawl",
@@ -101,6 +95,11 @@
       "repo": "mattpocock/skills",
       "days": 2,
       "track": "12-05#1 -> 12-06#2"
+    },
+    {
+      "repo": "obra/superpowers",
+      "days": 2,
+      "track": "12-03#2 -> 12-04#3"
     }
   ]
 }
