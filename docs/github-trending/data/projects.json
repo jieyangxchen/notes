@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-09T08:18:36.735602+08:00",
+  "generatedAt": "2026-12-10T08:01:13.775937+08:00",
   "projects": [
+    {
+      "repo": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "latestDate": "2026-12-10",
+      "latestRank": 1,
+      "tagsCn": [
+        "AI Agent",
+        "Dev Tool",
+        "本地推理"
+      ],
+      "lastTagline": "把开源模型铺到 GPU、内存与 SSD，让普通 Mac/PC 跑本地推理"
+    },
+    {
+      "repo": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "latestDate": "2026-12-10",
+      "latestRank": 2,
+      "tagsCn": [
+        "AI Agent",
+        "学术研究",
+        "Agent Memory"
+      ],
+      "lastTagline": "给 agent 加长期记忆，让它跨会话积累经验而不只是回放对话"
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "latestDate": "2026-12-10",
+      "latestRank": 3,
+      "tagsCn": [
+        "Security",
+        "AI Agent",
+        "Pentest"
+      ],
+      "lastTagline": "面向红队的自主渗透 agent：命令行编排侦察、验证与报告"
+    },
     {
       "repo": "RinDig/icm-architect",
       "url": "https://github.com/RinDig/icm-architect",
@@ -12,18 +48,6 @@
         "Dev Tool"
       ],
       "lastTagline": "用编号文件夹当 agent 架构，把流程或旧目录整理成可交接工作区"
-    },
-    {
-      "repo": "magnitudedev/magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "latestDate": "2026-12-09",
-      "latestRank": 2,
-      "tagsCn": [
-        "AI Agent",
-        "Dev Tool",
-        "本地推理"
-      ],
-      "lastTagline": "把模型专家层分到 GPU、内存与 SSD，让普通 Mac/PC 也能跑大模型"
     },
     {
       "repo": "thesysdev/openui",

@@ -1,63 +1,19 @@
 {
-  "date": "2026-12-09",
-  "generatedAt": "2026-12-09T08:18:36.735602+08:00",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T08:01:13.775937+08:00",
   "source": "https://github.com/trending?since=daily",
   "tags": [
-    "Research",
     "AI Agent",
     "Dev Tool",
     "本地推理",
-    "前端渲染"
+    "Research",
+    "Agent Memory",
+    "Security"
   ],
-  "observation": "三个项目同登 TOP3，共同趋势是“把模型能力接进既有工作流”，但落点不同：icm-architect 用编号文件夹结构约束 agent 行为，magnitude 把推理搬到本地 GPU、内存与 SSD，openui 定义模型输出到界面的流式协议。差异在成熟度：magnitude、openui 均有近一天提交与正式 release，issue/PR 双向活跃；icm-architect 提交仍停在 46 天前，热度占比 17.06% 最高但降速最快。openui 占比 5.51% 最稳，积压也最多，说明标准类项目靠生态推进而非一次性爆发。",
+  "observation": "今日 TOP3 都围绕 agent 基础设施，但分属三层：Magnitude 提供本地推理能力，把开源模型分散到 GPU、内存与 SSD，让普通 Mac、PC 也能运行；Hindsight 提供长期记忆，用 retain/recall/reflect 让 agent 在不同会话间积累经验；Decepticon 则把自主 agent 用于红队渗透。差异在成熟度与热度结构：Hindsight 有 68k 星，issue 和 PR 最活跃，但今日新增星数占总星数仅 2.3%；Magnitude 今日新增星数占总星数 10.8%，热度扩散最快，但 open issues 在上升；Decepticon 的 PR 很多，但发布版落后，仍属早期。三者都必须设定人工复核与授权边界。",
   "projects": [
     {
       "rank": 1,
-      "repo": "RinDig/icm-architect",
-      "url": "https://github.com/RinDig/icm-architect",
-      "tags": [
-        "Research",
-        "AI Agent",
-        "Dev Tool"
-      ],
-      "tagsCn": [
-        "学术研究",
-        "AI Agent",
-        "Dev Tool"
-      ],
-      "tagline": "用编号文件夹当 agent 架构，把流程或旧目录整理成可交接工作区",
-      "starsToday": 1709,
-      "totalStars": 10020,
-      "starTodayRatio": 17.06,
-      "rankingStatus": "非连续；上次 12-07 第1",
-      "rankingTrack": "12-07#1 -> 12-09#1",
-      "activity": "46 天前有提交",
-      "license": "MIT",
-      "maintainer": "个人项目；官方性未见强信号",
-      "positioning": "面向想把手头流程、笔记库或 vault 固化成可交接文件夹的个人研究者与小团队：用编号目录、分组货架和 markdown 承载顺序与状态，agent 读对文件即可推进。边界是只产出结构与文本指令，不含运行时、调度、模型接入与权限控制，效果取决于所用 agent 是否遵守 AGENTS.md。",
-      "whyWatch": "今日新增 1,709 星、占比 17.06%，绝对热度仍高，但相比上次记录的 2,723 星、37.43% 已明显回落；最关键的是最近提交仍停在 46 天前，而 30 天 PR 更新从 6 条升到 22 条、open issues 从 16 增到 30，说明讨论与改动意愿在涨、主干代码没有跟上；无 release、无 Demo、README 仅中等，热度更像论文与社区传播驱动。",
-      "changedSinceLast": "上次记录为同榜项目：今日新增 2,723→1,709，占比 37.43%→17.06%，总星增至 10,020，爆发期转为降速期；open issues 16→30、PR 更新 6→22，待办积压明显上升；但最近提交依旧停在 46 天前，仍无 release、无 Demo、无文档入口，交付信号没有改善。",
-      "suitableFor": "需要把重复工作流固化成可读文件夹的个人研究者、独立开发者和小团队；已在用 Codex、Claude Code、Cursor 等读取 SKILL.md 的 agent，想用目录结构替代多 agent 编排代码的人；以及要给存量笔记库或仓库做一次结构审计的场景。",
-      "notSuitableFor": "需要托管服务、可视化界面或多人协同权限的团队；希望开箱即用、不愿自己写 check 与验收标准的人；对稳定性有 SLA 要求的生产系统；以及期待它直接提升模型推理能力的用户——它只改组织方式，不改模型本身。",
-      "risk": "个人项目、单一作者，46 天无提交且无 release、无 Demo；“一个 agent 顶替多 agent 框架”属论文与作者主张，未见独立复现。README 同时导流 arXiv 与外部社区，需自行核实性质与是否收费。技能以 markdown 指令驱动，等于让 agent 按文件增删目录，务必先在副本或 git 分支试，迁移动作须人工确认，涉及研究素材时引用与事实需人工复核。",
-      "bestPractice": "把每周固定的调研流程拆成 01-采集、02-筛选、03-校验、04-成稿 四个编号文件夹，每步末尾放一个 check.md 写明验收标准与引用来源，产物落到同形文件架；换人或换模型时，新 agent 只读 AGENTS.md 与该文件夹即可接手，成稿前由人核对引用与事实。",
-      "trialPlan": {
-        "install": "把 icm-architect 文件夹整体放入 ~/.agents/skills/ 或对应客户端的 skills 目录，文件夹名与 skill 名保持一致；先在 git 分支和空目录中试，不触碰主仓库与生产 vault。",
-        "pilot": "选一个低风险流程（如周报或资料整理）让 agent 先 Build 一次；再拿一个旧文件夹跑 Restructure，但只要求输出迁移映射表，不执行真实移动。",
-        "evaluation": "看三点：生成结构能否被同事无口头解释接手（walk test 是否通过）、每步 check 是否真能拦错、人工返工文件数量；同时记录 agent 误删/误移动次数与整体耗时。",
-        "exit": "若出现未经确认的目录移动、检查项无法拦错，或两周内主干仍无新提交与示例，则回退到原有流程，只保留结构模板供人工使用。"
-      },
-      "signals": {
-        "recentCommit": "2026-10-24",
-        "issuesUpdated30d": 4,
-        "prsUpdated30d": 22,
-        "latestRelease": "暂无公开 release",
-        "readmeMaturity": "中等",
-        "readmeSignals": "3,977 字符 / 4 个标题 / 有安装说明 / Demo 不明显 / 文档入口不明显"
-      }
-    },
-    {
-      "rank": 2,
       "repo": "magnitudedev/magnitude",
       "url": "https://github.com/magnitudedev/magnitude",
       "tags": [
@@ -70,80 +26,125 @@
         "Dev Tool",
         "本地推理"
       ],
-      "tagline": "把模型专家层分到 GPU、内存与 SSD，让普通 Mac/PC 也能跑大模型",
-      "starsToday": 1409,
-      "totalStars": 13040,
-      "starTodayRatio": 10.81,
-      "rankingStatus": "新进 TOP3",
-      "rankingTrack": "新上榜",
+      "tagline": "把开源模型铺到 GPU、内存与 SSD，让普通 Mac/PC 跑本地推理",
+      "starsToday": 1598,
+      "totalStars": 14762,
+      "starTodayRatio": 10.83,
+      "rankingStatus": "连续 2 次日报 TOP3",
+      "rankingTrack": "12-09#2 -> 12-10#1",
       "activity": "1 天前有提交",
       "license": "Apache-2.0",
       "maintainer": "组织/公司/社区项目（Magnitude）；有主页/组织资料，可进一步核实官方性",
-      "positioning": "面向只有消费级 Mac/PC、又想本地跑开源大模型的开发者与小团队：按 GPU 显存、系统内存、NVMe 分层流式加载 MoE 专家，并在本机自动编译调优内核，可一键接入 Pi、OpenCode、Codex 等 agent。边界是 VRAM 仍需装下激活专家，速度取决于硬件与缓存命中率，它不是训练、微调或集群服务方案。",
-      "whyWatch": "今日新增 1,409 星、占比 10.81%，属快速破圈；1 天前仍有提交，30 天 issue 更新 126、PR 更新 78、open issues 78，release 已到 @magnitudedev/cli@0.3.20（12-08），README 有安装说明、文档入口、官网与 Demo。正面信号较完整，但“比其它本地引擎更快”的结论出自自家 benchmarks，需要自行复测，跨平台安装包的一致性与权限范围也待观察。",
-      "changedSinceLast": "今日新进 TOP3，暂无昨日同榜对比",
-      "suitableFor": "想在没有独显或显存有限的 Mac/PC 上跑开源 MoE 模型、又不愿把数据发到云端的开发者；已在用 Codex、OpenCode、Hermes 等 agent、想换成本地推理后端的个人与小团队；做本地推理性能对比、有能力自己跑基准测试的技术评估者。",
-      "notSuitableFor": "需要多卡集群、高并发在线服务或训练/微调的场景；要求厂商 SLA 与第三方审计报告的生产环境；内存与 NVMe 空间不足、也不愿折腾驱动和内核编译的用户；以及涉及敏感数据、必须走完合规评审才能装机的机构团队。",
-      "risk": "组织账号加官网与装机包，官方性仍需自行核实；性能结论与 benchmark 均为自家口径，缺第三方复现。一键接入 agent 与系统级安装意味着较高权限，建议装在非生产机与隔离账号，审查模型来源与许可证。本地运行不等于合规，涉及敏感数据仍需授权、留痕与人工复核。",
-      "bestPractice": "在团队测试机上用 CLI 无头模式起一个中等规模开源 MoE 模型，接现有 agent 做离线代码补全与文档摘要；把模型权重与缓存目录单独隔离，记录首 token 延迟与吞吐，再决定是否在低敏场景替换云端 API 调用。",
+      "positioning": "面向没有独立显卡或显存有限的 Mac/PC 开发者与小团队，解决本地运行开源 MoE 模型时显存不足的问题：把权重按 GPU 显存、系统内存、NVMe 分层流式加载，并可按需一键接入 Pi、OpenCode、Codex 等 agent。受限之处是激活的专家仍须装入显存，速度受硬件与缓存命中影响，不提供训练、微调或多卡集群能力。",
+      "whyWatch": "单日新增 1598 星、占总量 10.83%，继续快速扩散；1 天前仍有提交，近 30 天 issue 更新 152、PR 90，release 已到 CLI 0.3.24，README 从 4549 增到 4826 字符并补了 CLI-only 与 Docker 说明。但 open issues 由 78 升到 108，说明装机与升级问题在累积；\"更快\"目前仍只有自家 benchmark 支撑。",
+      "changedSinceLast": "单日新增从 1409 升到 1598，占总量比例基本持平（10.81%→10.83%），说明热度未减；release 由 CLI 0.3.20 升到 0.3.24，README 新增提示 0.3.21/0.3.22 应用内更新失败、需重下安装包，并补充 CLI-only/Docker 部署路径；open issues 78→108、30 天 PR 78→90，装机类问题在增加，项目定位未变。",
+      "suitableFor": "想在没有独立显卡或显存有限的机器上本地运行开源 MoE、又不愿把代码与文档发到云端的开发者；已在用 Codex、OpenCode 等 agent、想换成本地推理后端的个人与小团队；有能力自己跑基准、做性能对照的技术评估者。",
+      "notSuitableFor": "需要多卡集群、高并发在线服务或训练/微调的场景；要求厂商 SLA 与第三方审计的生产环境；内存与 SSD 空间不足、也不愿折腾驱动与内核编译的用户；以及涉及敏感数据、必须走完合规评审才能装机的机构团队。",
+      "risk": "组织账号加官网，但公司与官方性仍需自行核实；\"更快/更强\"结论均为自家 benchmark 口径，缺第三方复现；一键接入 agent 与系统级安装涉及较高权限并会改写开发环境配置。本地运行不等于合规，敏感数据仍需授权、留痕与人工复核。",
+      "bestPractice": "在团队非生产测试机上用 CLI-only 方式启动一个 7B–30B 级开源 MoE 端点，只接一个 agent 做离线代码问答与文档摘要，模型目录与缓存单独隔离，全程记录首 token 延迟与吞吐，再与现有云端 API 做成本与质量对比，决定是否替换低敏调用。",
       "trialPlan": {
-        "install": "优先用官方 deb/rpm 或 CLI-only 方式装在非生产测试机（macOS 用 dmg），锁定 0.3.x 版本；先不执行“一键接入 agent”，避免改动现有开发环境配置。",
-        "pilot": "选一个 7B–30B 级开源 MoE 模型，用 CLI 起本地端点，只接入一个 agent 做只读任务（代码问答、文档摘要），全程断网验证不外发数据。",
-        "evaluation": "记录首 token 延迟、每秒 token 数、内存与 SSD 占用、崩溃次数，与现用云端 API 跑同一批任务对比，并核对输出质量是否够用。",
-        "exit": "若同任务延迟或质量明显不达标、出现反复 OOM/崩溃，或官方发布节奏中断超过一个月，则卸载并回退云端方案，测试机恢复到快照。"
+        "install": "用官方 deb/rpm 或 CLI-only 装在非生产测试机（macOS 用 dmg），锁定 0.3.24；先不点\"一键接入 agent\"，避免改写现有开发环境配置。",
+        "pilot": "选一个 7B–30B 级开源 MoE，断网启动本地端点，只接一个 agent 做只读任务（代码问答、文档摘要），连续跑 3–5 天。",
+        "evaluation": "记录首 token 延迟、tokens/s、显存峰值、崩溃与重装次数、agent 任务成功率，并与云端 API 在同一批任务上对照。",
+        "exit": "若显存不足导致频繁换出、吞吐低于可接受阈值，或需要改动团队开发机配置与权限，则退回云端 API，只保留个人机实验。"
       },
       "signals": {
-        "recentCommit": "2026-12-08",
-        "issuesUpdated30d": 126,
-        "prsUpdated30d": 78,
-        "latestRelease": "@magnitudedev/cli@0.3.20（2026-12-08）",
+        "recentCommit": "2026-12-09",
+        "issuesUpdated30d": 152,
+        "prsUpdated30d": 90,
+        "latestRelease": "@magnitudedev/cli@0.3.24（2026-12-09）",
         "readmeMaturity": "中等",
-        "readmeSignals": "4,549 字符 / 11 个标题 / 有安装说明 / Demo 不明显 / 有文档入口"
+        "readmeSignals": "4,826 字符 / 11 个标题 / 有安装说明 / Demo 不明显 / 有文档入口"
+      }
+    },
+    {
+      "rank": 2,
+      "repo": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "tags": [
+        "AI Agent",
+        "Research",
+        "Agent Memory"
+      ],
+      "tagsCn": [
+        "AI Agent",
+        "学术研究",
+        "Agent Memory"
+      ],
+      "tagline": "给 agent 加长期记忆，让它跨会话积累经验而不只是回放对话",
+      "starsToday": 1573,
+      "totalStars": 68333,
+      "starTodayRatio": 2.3,
+      "rankingStatus": "新进 TOP3",
+      "rankingTrack": "新上榜",
+      "activity": "1 天前有提交",
+      "license": "MIT",
+      "maintainer": "组织/公司/社区项目（Hindsight）；有主页/组织资料，可进一步核实官方性",
+      "positioning": "面向需要 agent 跨会话记住用户偏好与项目上下文的开发者与团队，用 retain/recall/reflect 三类操作加记忆库、心智模型替代纯 RAG，让 agent 在长期任务中沉淀经验。受限之处是效果取决于接入方式与自建服务运维，宣称的 LongMemEval SOTA 属自家与论文口径，需自行复测；它不替代通用向量库或完整知识图谱平台。",
+      "whyWatch": "单日新增 1573 星、占总量仅 2.3%，属稳定升温而非快速扩散，但在 68k 星基数下绝对量仍高；1 天前有提交，近 30 天 issue 更新 667、PR 428、open issues 209，README 成熟（约 2.1 万字符、33 个标题、含 Demo、文档、PyPI/NPM 包与 arXiv 论文），公司由 Vectorize 更名为 Hindsight AI 后仓库迁移，MIT 许可保持。",
+      "changedSinceLast": "今日新进 TOP3，暂无昨日同榜对比",
+      "suitableFor": "做多轮、长期任务 agent，希望跨会话记住用户偏好与决策依据的开发者；需要自托管记忆服务、对数据出境敏感且能自行运维 Postgres 等依赖的团队；想对照 RAG 与知识图谱方案做记忆评测的技术评估者。",
+      "notSuitableFor": "只想加一个向量检索库、不打算引入独立记忆服务的轻量项目；没有运维能力、又要求最低成本的小团队；把基准排名当生产保障、需要第三方审计与 SLA 承诺的机构；以及涉及个人敏感数据却无授权与留存策略的场景。",
+      "risk": "记忆系统会长期保存用户偏好与决策，涉及隐私、留存期限与删除权，接入前需定义字段范围与清理策略；\"最准\"结论来自自家 benchmark 与自有论文，缺独立复现；公司更名与仓库迁移期间包名、文档链接可能不一致，生产升级应锁定版本并做回归。",
+      "bestPractice": "在内部研发助手或客服机器人上接入自托管实例，只让 agent 记忆项目背景、术语表与已定方案，对话原文不入库；每周抽样人工复核检索到的记忆是否过期或误记，以人工修订为准，再观察任务返工率与重复答疑量是否下降。",
+      "trialPlan": {
+        "install": "按文档用 Python 包或 Docker 启动自托管服务，配独立 Postgres 与测试专用 API Key，版本锁定 v1.3.1，不接任何生产数据。",
+        "pilot": "选一个长期任务（如周报汇总或需求答疑）用 SDK/LLM wrapper 接入，只允许写入术语与结论类记忆，跑两周。",
+        "evaluation": "统计记忆命中率、误记与过期比例、人工修订次数、任务返工率与额外延迟，并与纯 RAG 基线在同一批问题上对比。",
+        "exit": "若误记经多次人工修订仍无法收敛、隐私字段难以界定，或延迟与运维成本超过收益，则下线该记忆库并回退到会话内上下文。"
+      },
+      "signals": {
+        "recentCommit": "2026-12-09",
+        "issuesUpdated30d": 667,
+        "prsUpdated30d": 428,
+        "latestRelease": "v1.3.1（2026-12-02）",
+        "readmeMaturity": "成熟",
+        "readmeSignals": "20,894 字符 / 33 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
       }
     },
     {
       "rank": 3,
-      "repo": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
+      "repo": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
       "tags": [
+        "Security",
         "AI Agent",
-        "Dev Tool",
-        "前端渲染"
+        "Pentest"
       ],
       "tagsCn": [
+        "Security",
         "AI Agent",
-        "Dev Tool",
-        "前端渲染"
+        "Pentest"
       ],
-      "tagline": "用紧凑流式语言把模型输出渲染成 React/Vue 等真实组件界面",
-      "starsToday": 1187,
-      "totalStars": 21530,
-      "starTodayRatio": 5.51,
-      "rankingStatus": "连续 4 次日报 TOP3",
-      "rankingTrack": "12-06#3 -> 12-07#3 -> 12-08#3 -> 12-09#3",
+      "tagline": "面向红队的自主渗透 agent：命令行编排侦察、验证与报告",
+      "starsToday": 601,
+      "totalStars": 9924,
+      "starTodayRatio": 6.06,
+      "rankingStatus": "新进 TOP3",
+      "rankingTrack": "新上榜",
       "activity": "1 天前有提交",
-      "license": "MIT",
-      "maintainer": "组织/公司/社区项目（Thesys）；有主页/组织资料，可进一步核实官方性",
-      "positioning": "面向已有组件库、要做 copilot 或动态交互界面的前端与 agent 平台团队：由允许使用的组件生成提示词，模型输出紧凑的 OpenUI Lang，客户端边接收边渲染成 React、Vue、Svelte、Angular 等组件，也可经 channels 投递到 Slack、Teams。边界是只解决“模型输出到 UI”这一层，权限、参数校验与业务状态仍需自建。",
-      "whyWatch": "今日新增 1,187 星、占比 5.51%，三者中增速最稳但已从上次回落；1 天前有提交，30 天 PR 更新 290、issue 更新 104，open issues 升到 238；release 由 vue-lang@1.3.0 变为 @openuidev/cli@0.6.4（12-08），迭代重心转向 CLI 工具链；README 扩到 11,594 字符、24 个标题并含 Demo 与文档入口，多框架运行时仍在推进，但标准由单一公司主导，生态独立性待观察。",
-      "changedSinceLast": "上次记录为同榜第 3 名：新增星 1,306→1,187、占比 6.35%→5.51%，热度小幅回落；release 从 vue-lang@1.3.0 换成 @openuidev/cli@0.6.4，重心从运行时包转向 CLI 工具链；open issues 223→238 上升，PR 更新 272→290 继续增长，积压与开发同时变快；README 由 11,322 增至 11,594 字符。",
-      "suitableFor": "已有成熟组件库、想做 AI 助理或动态仪表盘的前端团队；需要以组件白名单约束模型输出、又不愿自研渲染协议的中台与 agent 平台；具备流式渲染、schema 校验和前端安全治理能力的工程组。",
-      "notSuitableFor": "只需纯文本对话、没有动态界面需求的团队；缺少组件治理与参数校验能力的小团队；强合规场景中让模型直接决定界面与可点击入口的做法；以及想用它替代业务状态管理与后端权限校验的人。",
-      "risk": "模型生成的界面可能诱导越权操作或呈现误导信息，必须以组件白名单、参数校验和人工确认兜底，写操作入口要加二次确认。README 明确声明没有官方代币，说明已出现冒用名称的资产，只应从官方仓库与包管理器安装。标准由 Thesys 单一公司推动，各框架包成熟度不一，升级可能破坏渲染，且缺第三方安全审计，接入前需自建审查与回滚。",
-      "bestPractice": "在内部只读数据看板的 copilot 中只开放图表与只读表格两类组件，配置白名单与参数校验，所有查询需用户点击确认后才执行，并记录模型生成的组件与参数；确认无越权路径后，再逐步放开表单等写操作。",
+      "license": "Apache-2.0",
+      "maintainer": "组织/公司/社区项目（Bitter Security）；有主页/组织资料，可进一步核实官方性",
+      "positioning": "面向持有书面授权的红队与安全测试人员，把侦察、信息汇总、漏洞验证与报告串成 agent 工作流，CLI 中可切换 red/blue 模式并按需调用浏览器、Ghidra、BloodHound 等工具。受限之处是仅限已授权目标；README 自述正整体迁移到 Rust、桌面端未完成，最新 release 停在 v2.2.2，实际能力与稳定性需自行验证；它不是合规扫描器，也不替代人工复现与判定。",
+      "whyWatch": "单日新增 601 星、占总量 6.06%，属稳定升温；1 天前有提交，近 30 天 PR 更新 312 而 open issues 仅 25，贡献涌入快于问题沉淀；README 成熟（1.37 万字符、19 个标题、含安装、示例、文档与 Web workspace 预览），但最新 release 仍是 2026-10-28 的 v2.2.2，主分支与发布版落差较大。",
+      "changedSinceLast": "今日新进 TOP3，暂无昨日同榜对比",
+      "suitableFor": "有明确书面授权范围、想把重复侦察与初步验证自动化的红队与内部安全团队；已在用 LangGraph/LiteLLM、想补攻防 agent 编排的安全工程师；做防御验证（紫队）并愿意全程留痕、逐条人工复核的技术评估者。",
+      "notSuitableFor": "没有授权书就想对线上资产跑扫描的个人；把 agent 输出直接当漏洞结论、不做人工复现的团队；要求稳定商业支持与长期维护承诺的生产采购；以及必须满足等保、取证与责任主体要求的机构使用场景。",
+      "risk": "双用途工具，误用即涉违法：必须在书面授权内限定目标清单与时间窗，全程留痕并有人审；自主 agent 可能产生破坏性动作，需网络隔离与沙箱；项目为组织账号但 README 以个人口吻描述，官方性与后续维护需核实；Rust 重写期间发布版与文档可能不一致。",
+      "bestPractice": "在隔离靶场或被测系统的授权副本中，只用 Decepticon 跑\"侦察—信息汇总—低风险验证\"环节，关闭破坏性模块，产出候选问题清单交人工复现，再决定是否进入正式渗透流程；全程录制命令、目标范围与时间窗口，事后归档。",
       "trialPlan": {
-        "install": "用官方脚手架建示例应用，或安装 @openuidev/lang-core 及所需框架渲染包，锁定当前 0.6.x / 1.3.x 版本；只从官方仓库与官方 npm 源安装，先不接生产组件库。",
-        "pilot": "在一个内部只读看板接流式渲染，白名单只放折线图与只读表格，参数由后端 schema 校验，并接入日志记录每次模型生成的组件与参数。",
-        "evaluation": "观察渲染成功率、流式首屏时间、被白名单拦截的非法组件与参数比例、相对 JSON 方案的 token 降幅，以及是否出现越权链接或误导数据。",
-        "exit": "若拦截率持续偏高导致频繁降级为纯文本、升级破坏既有渲染，或发现校验无法封堵的越权路径，则下线试点，仅保留人工编写的静态组件方案。"
+        "install": "在隔离测试网的专用机器上按官方 Docker Compose 启动，锁定 v2.2.2 镜像标签，配独立模型 Key 与只读范围的目标清单。",
+        "pilot": "仅对靶场或授权副本跑侦察与信息收集，禁用 exploit/C2 类技能，观察 agent 的计划与工具调用是否越界。",
+        "evaluation": "统计有效发现数、误报率、越界尝试次数、日志完整度与人工复现耗时，并与人工流程对照是否真正省时。",
+        "exit": "一旦出现越界目标访问、无法完整留痕，或发现质量低于人工基线，立即停止，清理靶场环境并回退到既有工具链。"
       },
       "signals": {
-        "recentCommit": "2026-12-08",
-        "issuesUpdated30d": 104,
-        "prsUpdated30d": 290,
-        "latestRelease": "@openuidev/cli@0.6.4（2026-12-08）",
+        "recentCommit": "2026-12-09",
+        "issuesUpdated30d": 27,
+        "prsUpdated30d": 312,
+        "latestRelease": "v2.2.2（2026-10-28）",
         "readmeMaturity": "成熟",
-        "readmeSignals": "11,594 字符 / 24 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
+        "readmeSignals": "13,728 字符 / 19 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
       }
     }
   ]

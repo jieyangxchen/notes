@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T08:18:36.735602+08:00",
-  "window": "2026-12-03..2026-12-09",
+  "generatedAt": "2026-12-10T08:01:13.775937+08:00",
+  "window": "2026-12-04..2026-12-10",
   "topProjects": [
     {
       "repo": "thesysdev/openui",
@@ -43,16 +43,16 @@
       "judgement": "近 7 次记录中出现 2 次，最佳排名第 1，适合优先复盘详情。"
     },
     {
-      "repo": "elementalsouls/Claude-BugHunter",
-      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "repo": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
       "tagsCn": [
-        "Security",
         "AI Agent",
-        "学术研究"
+        "Dev Tool",
+        "本地推理"
       ],
       "appearances": 2,
       "bestRank": 1,
-      "latestDate": "2026-12-04",
+      "latestDate": "2026-12-10",
       "judgement": "近 7 次记录中出现 2 次，最佳排名第 1，适合优先复盘详情。"
     },
     {
@@ -82,24 +82,14 @@
       "track": "12-07#2 -> 12-08#1"
     },
     {
-      "repo": "elementalsouls/Claude-BugHunter",
+      "repo": "magnitudedev/magnitude",
       "days": 2,
-      "track": "12-03#1 -> 12-04#1"
-    },
-    {
-      "repo": "firecrawl/firecrawl",
-      "days": 2,
-      "track": "12-03#3 -> 12-04#2"
+      "track": "12-09#2 -> 12-10#1"
     },
     {
       "repo": "mattpocock/skills",
       "days": 2,
       "track": "12-05#1 -> 12-06#2"
-    },
-    {
-      "repo": "obra/superpowers",
-      "days": 2,
-      "track": "12-03#2 -> 12-04#3"
     }
   ]
 }
