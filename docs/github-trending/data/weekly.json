@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T08:01:13.775937+08:00",
-  "window": "2026-12-04..2026-12-10",
+  "generatedAt": "2026-12-11T08:01:30.935134+08:00",
+  "window": "2026-12-05..2026-12-11",
   "topProjects": [
     {
       "repo": "thesysdev/openui",
@@ -14,6 +14,19 @@
       "bestRank": 3,
       "latestDate": "2026-12-09",
       "judgement": "近 7 次记录中出现 4 次，最佳排名第 3，适合优先复盘详情。"
+    },
+    {
+      "repo": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "tagsCn": [
+        "本地推理",
+        "Dev Tool",
+        "AI Agent"
+      ],
+      "appearances": 3,
+      "bestRank": 1,
+      "latestDate": "2026-12-11",
+      "judgement": "近 7 次记录中出现 3 次，最佳排名第 1，适合优先复盘详情。"
     },
     {
       "repo": "Niko1221/Strata",
@@ -43,30 +56,16 @@
       "judgement": "近 7 次记录中出现 2 次，最佳排名第 1，适合优先复盘详情。"
     },
     {
-      "repo": "magnitudedev/magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
+      "repo": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
       "tagsCn": [
         "AI Agent",
-        "Dev Tool",
-        "本地推理"
+        "记忆",
+        "学术研究"
       ],
       "appearances": 2,
       "bestRank": 1,
-      "latestDate": "2026-12-10",
-      "judgement": "近 7 次记录中出现 2 次，最佳排名第 1，适合优先复盘详情。"
-    },
-    {
-      "repo": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
-      "tagsCn": [
-        "AI Agent",
-        "Dev Tool",
-        "Workflow",
-        "Prompt"
-      ],
-      "appearances": 2,
-      "bestRank": 1,
-      "latestDate": "2026-12-06",
+      "latestDate": "2026-12-11",
       "judgement": "近 7 次记录中出现 2 次，最佳排名第 1，适合优先复盘详情。"
     }
   ],
@@ -77,14 +76,19 @@
       "track": "12-06#3 -> 12-07#3 -> 12-08#3 -> 12-09#3"
     },
     {
+      "repo": "magnitudedev/magnitude",
+      "days": 3,
+      "track": "12-09#2 -> 12-10#1 -> 12-11#2"
+    },
+    {
       "repo": "Niko1221/Strata",
       "days": 2,
       "track": "12-07#2 -> 12-08#1"
     },
     {
-      "repo": "magnitudedev/magnitude",
+      "repo": "hindsightai/hindsight",
       "days": 2,
-      "track": "12-09#2 -> 12-10#1"
+      "track": "12-10#2 -> 12-11#1"
     },
     {
       "repo": "mattpocock/skills",

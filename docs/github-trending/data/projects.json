@@ -1,29 +1,41 @@
 {
-  "generatedAt": "2026-12-10T08:01:13.775937+08:00",
+  "generatedAt": "2026-12-11T08:01:30.935134+08:00",
   "projects": [
-    {
-      "repo": "magnitudedev/magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "latestDate": "2026-12-10",
-      "latestRank": 1,
-      "tagsCn": [
-        "AI Agent",
-        "Dev Tool",
-        "本地推理"
-      ],
-      "lastTagline": "把开源模型铺到 GPU、内存与 SSD，让普通 Mac/PC 跑本地推理"
-    },
     {
       "repo": "hindsightai/hindsight",
       "url": "https://github.com/hindsightai/hindsight",
-      "latestDate": "2026-12-10",
-      "latestRank": 2,
+      "latestDate": "2026-12-11",
+      "latestRank": 1,
       "tagsCn": [
         "AI Agent",
-        "学术研究",
-        "Agent Memory"
+        "记忆",
+        "学术研究"
       ],
-      "lastTagline": "给 agent 加长期记忆，让它跨会话积累经验而不只是回放对话"
+      "lastTagline": "为 agent 提供跨会话记忆与心智模型的 MIT 记忆层"
+    },
+    {
+      "repo": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "latestDate": "2026-12-11",
+      "latestRank": 2,
+      "tagsCn": [
+        "本地推理",
+        "Dev Tool",
+        "AI Agent"
+      ],
+      "lastTagline": "把模型权重分摊到 GPU、内存与 SSD 的本地推理引擎"
+    },
+    {
+      "repo": "XiaomingX/ai-money-maker-handbook",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "latestDate": "2026-12-11",
+      "latestRank": 3,
+      "tagsCn": [
+        "金融",
+        "awesome 列表",
+        "内容合集"
+      ],
+      "lastTagline": "AI 副业与变现案例合集，附出海与创业经营阅读清单"
     },
     {
       "repo": "BitterSecurity/Decepticon",
