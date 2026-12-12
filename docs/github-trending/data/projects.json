@@ -1,17 +1,42 @@
 {
-  "generatedAt": "2026-12-11T08:01:30.935134+08:00",
+  "generatedAt": "2026-12-12T08:18:30.658861+08:00",
   "projects": [
     {
-      "repo": "hindsightai/hindsight",
-      "url": "https://github.com/hindsightai/hindsight",
-      "latestDate": "2026-12-11",
+      "repo": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "latestDate": "2026-12-12",
       "latestRank": 1,
       "tagsCn": [
         "AI Agent",
-        "记忆",
-        "学术研究"
+        "Dev Tool",
+        "ChatOps",
+        "RAG"
       ],
-      "lastTagline": "为 agent 提供跨会话记忆与心智模型的 MIT 记忆层"
+      "lastTagline": "把 AI 机器人接进微信、飞书、Slack 等聊天平台"
+    },
+    {
+      "repo": "XiaomingX/ai-money-maker-handbook",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "latestDate": "2026-12-12",
+      "latestRank": 2,
+      "tagsCn": [
+        "金融",
+        "Content",
+        "Awesome List"
+      ],
+      "lastTagline": "AI 副业案例与出海经营文章的清单索引"
+    },
+    {
+      "repo": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "latestDate": "2026-12-12",
+      "latestRank": 3,
+      "tagsCn": [
+        "AI Agent",
+        "学术研究",
+        "记忆"
+      ],
+      "lastTagline": "给 agent 加可学习的长期记忆层，替代纯 RAG"
     },
     {
       "repo": "magnitudedev/magnitude",
@@ -24,18 +49,6 @@
         "AI Agent"
       ],
       "lastTagline": "把模型权重分摊到 GPU、内存与 SSD 的本地推理引擎"
-    },
-    {
-      "repo": "XiaomingX/ai-money-maker-handbook",
-      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
-      "latestDate": "2026-12-11",
-      "latestRank": 3,
-      "tagsCn": [
-        "金融",
-        "awesome 列表",
-        "内容合集"
-      ],
-      "lastTagline": "AI 副业与变现案例合集，附出海与创业经营阅读清单"
     },
     {
       "repo": "BitterSecurity/Decepticon",

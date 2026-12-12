@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T08:01:30.935134+08:00",
-  "window": "2026-12-05..2026-12-11",
+  "generatedAt": "2026-12-12T08:18:30.658861+08:00",
+  "window": "2026-12-06..2026-12-12",
   "topProjects": [
     {
       "repo": "thesysdev/openui",
@@ -14,6 +14,19 @@
       "bestRank": 3,
       "latestDate": "2026-12-09",
       "judgement": "近 7 次记录中出现 4 次，最佳排名第 3，适合优先复盘详情。"
+    },
+    {
+      "repo": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "tagsCn": [
+        "AI Agent",
+        "学术研究",
+        "记忆"
+      ],
+      "appearances": 3,
+      "bestRank": 1,
+      "latestDate": "2026-12-12",
+      "judgement": "近 7 次记录中出现 3 次，最佳排名第 1，适合优先复盘详情。"
     },
     {
       "repo": "magnitudedev/magnitude",
@@ -54,19 +67,6 @@
       "bestRank": 1,
       "latestDate": "2026-12-09",
       "judgement": "近 7 次记录中出现 2 次，最佳排名第 1，适合优先复盘详情。"
-    },
-    {
-      "repo": "hindsightai/hindsight",
-      "url": "https://github.com/hindsightai/hindsight",
-      "tagsCn": [
-        "AI Agent",
-        "记忆",
-        "学术研究"
-      ],
-      "appearances": 2,
-      "bestRank": 1,
-      "latestDate": "2026-12-11",
-      "judgement": "近 7 次记录中出现 2 次，最佳排名第 1，适合优先复盘详情。"
     }
   ],
   "streaks": [
@@ -74,6 +74,11 @@
       "repo": "thesysdev/openui",
       "days": 4,
       "track": "12-06#3 -> 12-07#3 -> 12-08#3 -> 12-09#3"
+    },
+    {
+      "repo": "hindsightai/hindsight",
+      "days": 3,
+      "track": "12-10#2 -> 12-11#1 -> 12-12#3"
     },
     {
       "repo": "magnitudedev/magnitude",
@@ -86,14 +91,9 @@
       "track": "12-07#2 -> 12-08#1"
     },
     {
-      "repo": "hindsightai/hindsight",
+      "repo": "XiaomingX/ai-money-maker-handbook",
       "days": 2,
-      "track": "12-10#2 -> 12-11#1"
-    },
-    {
-      "repo": "mattpocock/skills",
-      "days": 2,
-      "track": "12-05#1 -> 12-06#2"
+      "track": "12-11#3 -> 12-12#2"
     }
   ]
 }

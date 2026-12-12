@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T08:18:30.658861+08:00",
+  "source": "https://github.com/trending?since=daily",
+  "tags": [
+    "AI Agent",
+    "Dev Tool",
+    "ChatOps",
+    "RAG",
+    "Finance",
+    "Content"
+  ],
+  "observation": "三个项目都在回答“AI 怎么落地”，但落点分化明显：LangBot 抢聊天入口，把 bot 接进微信、飞书、Slack 并编排工作流，工程信号最完整；Hindsight 做记忆层，补 agent 跨会话学习能力，成熟度高但今日热度较上次明显回落；ai-money-maker-handbook 是内容清单，靠副业话题破圈，无 release、无安装文档。共同点是 star 增速远快于可验证的生产证据，接入前都要先确认平台授权、隐私留存与人工复核边界。",
+  "projects": [
+    {
+      "rank": 1,
+      "repo": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "tags": [
+        "AI Agent",
+        "Dev Tool",
+        "ChatOps",
+        "RAG"
+      ],
+      "tagsCn": [
+        "AI Agent",
+        "Dev Tool",
+        "ChatOps",
+        "RAG"
+      ],
+      "tagline": "把 AI 机器人接进微信、飞书、Slack 等聊天平台",
+      "starsToday": 1556,
+      "totalStars": 23027,
+      "starTodayRatio": 6.76,
+      "rankingStatus": "新进 TOP3",
+      "rankingTrack": "新上榜",
+      "activity": "1 天前有提交",
+      "license": "Apache-2.0",
+      "maintainer": "组织/公司/社区项目（LangBot HQ）；有主页/组织资料，可进一步核实官方性",
+      "positioning": "写给想把 AI 助手接入已有聊天工具的社区运营、客服与内部 IT：解决多平台重复建 bot、知识库问答与定时工作流的问题，可外接 Dify、n8n、Coze。边界是它只做接入与编排，不训练模型，复杂业务逻辑与数据治理仍需自建服务配合。",
+      "whyWatch": "单日 1556 星、占总 Star 6.76%，1 天前有提交，近 30 天 PR 454、issue 更新 148，release 到 v4.12.1，README 约 8.6k 字符且含安装、Demo、文档入口，工程节奏稳定；但 74 个 open issue 说明多平台适配与配置问题仍在持续消耗维护精力，热度不等于开箱即用。",
+      "changedSinceLast": "今日新进 TOP3，暂无昨日同榜对比。",
+      "suitableFor": "已在 Slack、飞书、企微或 Discord 有社群的团队；想把已有 Dify/n8n 流程搬到聊天入口的开发者；希望用开源替代 SaaS bot、能接受自托管运维成本的内部 IT。",
+      "notSuitableFor": "只想调一次模型 API 的轻量脚本；未完成数据合规评估、对话内容敏感的机构；期待零配置开箱即用、不愿读文档调插件的非技术用户。",
+      "risk": "多平台接入需平台方授权与合规配置，微信、企微类接口存在封禁与条款风险；机器人对外答复须保留人工复核、话术兜底与日志；插件市场第三方插件质量不可控，生产环境应锁版本并审计其权限范围。",
+      "bestPractice": "先在内部飞书或企微建一个只读知识库问答 bot，限定可检索文档范围并附免责声明，运营同学每周抽检答复、修正语料，问答准确率稳定后再对外开放到客户渠道。",
+      "trialPlan": {
+        "install": "用官方一行脚本或 Docker Compose 起自托管实例，开独立测试账号与平台测试应用，锁定 v4.12.1，不接生产群。",
+        "pilot": "选一个低风险内部群接入，只开知识库问答与定时提醒两类能力，连续跑两周并记录人工接管次数。",
+        "evaluation": "统计问答命中率、人工接管率、平均响应延迟、插件报错次数与维护工时，与现有 SaaS bot 同批问题对比。",
+        "exit": "若两周内人工接管率高于三成，或平台授权、数据出境合规无法澄清，则停止试点并回退到原方案。"
+      },
+      "signals": {
+        "recentCommit": "2026-12-11",
+        "issuesUpdated30d": 148,
+        "prsUpdated30d": 454,
+        "latestRelease": "v4.12.1（2026-12-08）",
+        "readmeMaturity": "成熟",
+        "readmeSignals": "8,628 字符 / 17 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
+      }
+    },
+    {
+      "rank": 2,
+      "repo": "XiaomingX/ai-money-maker-handbook",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "tags": [
+        "Finance",
+        "Content",
+        "Awesome List"
+      ],
+      "tagsCn": [
+        "金融",
+        "Content",
+        "Awesome List"
+      ],
+      "tagline": "AI 副业案例与出海经营文章的清单索引",
+      "starsToday": 1312,
+      "totalStars": 12109,
+      "starTodayRatio": 10.83,
+      "rankingStatus": "连续 2 次日报 TOP3",
+      "rankingTrack": "12-11#3 -> 12-12#2",
+      "activity": "1 天前有提交",
+      "license": "Apache-2.0",
+      "maintainer": "个人项目（维护者资料公司：Jobleap.cn）；有主页/组织资料，可进一步核实官方性",
+      "positioning": "写给想用 AI 找副业选题、补齐出海经营常识的个人开发者与内容运营：以清单汇总案例、工具、平台，以及三十余篇融资、定价、留存类文章链接。边界是它只是内容索引，不含可运行代码、不承诺收益，案例真实性与时效需读者自行核实。",
+      "whyWatch": "单日 1312 星、占总 Star 10.83%，是三者中破圈速度最快的；但至今无 release、README 仅 5.3k 字符且无安装与文档入口，30 天 issue 更新 7、PR 2，协作极轻。热度更多来自副业话题传播力，引用前建议抽查外链可用性。",
+      "changedSinceLast": "上次记录为单日 1184 星、占比 10.81%；今日升至 1312 星、10.83%，open issue 18→19、30 天 PR 1→2，仍无 release，README 依旧简略，定位与风险未变。",
+      "suitableFor": "想低成本试水 AI 副业、需要选题清单练手的个人与独立开发者；做海外产品、想补定价与留存常识的小团队；内容运营做选题参考，仅当线索使用。",
+      "notSuitableFor": "想直接部署系统或找可复用代码的工程团队；需要可审计收益模型与合同保障的机构；涉及金融、税务、跨境资金等必须持牌或专业意见的场景。",
+      "risk": "案例与收入描述缺第三方验证，外链可能失效或带推广；副业变现涉及平台规则、税务与跨境合规，金融与支付内容不构成投资或法律建议，落地前须咨询专业人士并保留人工审核；个人账号存在单点停更风险。",
+      "bestPractice": "把它当选题索引而非教程：每周挑 2–3 个方向落到真实小实验（一个内容账号或一个工具页），记录投入工时、获客成本与首笔收入，两周复盘一次，无效方向直接划掉。",
+      "trialPlan": {
+        "install": "无需安装，克隆或 fork 仓库，把目录导出为内部选题表，并为每条外链标注核查日期与来源。",
+        "pilot": "选两个低门槛方向各做两周小实验，限定工时与预算，禁止涉及需持牌或跨境资金的操作。",
+        "evaluation": "记录外链有效率、单方向投入工时、获客成本、首笔收入与待澄清的合规风险项，按可复现性排序。",
+        "exit": "若两周内无法验证任一方向存在付费意愿，或平台规则与税务风险无法澄清，则停止实验并归档清单。"
+      },
+      "signals": {
+        "recentCommit": "2026-12-11",
+        "issuesUpdated30d": 7,
+        "prsUpdated30d": 2,
+        "latestRelease": "暂无公开 release",
+        "readmeMaturity": "简略",
+        "readmeSignals": "5,314 字符 / 22 个标题 / 安装说明不明显 / Demo 不明显 / 文档入口不明显"
+      }
+    },
+    {
+      "rank": 3,
+      "repo": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "tags": [
+        "AI Agent",
+        "Research",
+        "Memory"
+      ],
+      "tagsCn": [
+        "AI Agent",
+        "学术研究",
+        "记忆"
+      ],
+      "tagline": "给 agent 加可学习的长期记忆层，替代纯 RAG",
+      "starsToday": 1279,
+      "totalStars": 70799,
+      "starTodayRatio": 1.81,
+      "rankingStatus": "连续 3 次日报 TOP3",
+      "rankingTrack": "12-10#2 -> 12-11#1 -> 12-12#3",
+      "activity": "1 天前有提交",
+      "license": "MIT",
+      "maintainer": "组织/公司/社区项目（Hindsight）；有主页/组织资料，可进一步核实官方性",
+      "positioning": "写给做多轮、长期任务 agent 的开发者与平台团队：用 retain/recall/reflect 与记忆库沉淀用户偏好、术语与已定方案，替代纯 RAG。边界是不提供通用向量检索或完整知识图谱，效果强依赖写入策略与自建 Postgres 运维，宣称的基准领先属自家与论文口径。",
+      "whyWatch": "单日 1279 星、占总 Star 1.81%，属老项目回热但较上次明显降温；1 天前有提交，30 天 issue 更新 673、PR 432，open issue 209，release 仍停在 v1.3.2；README 约 2.1 万字符，含安装、Demo、文档与 arXiv 论文，但 issue 积压说明自托管接入成本不低。",
+      "changedSinceLast": "上次记录为第 2 名、单日 2235 星、占比 3.21%；今日降至 1279 星、1.81% 并退到第 3，open issue 205→209、30 天 PR 431→432，release 未再更新，定位与基准口径未变。",
+      "suitableFor": "做多轮、长期任务 agent、希望跨会话记住偏好与决策依据的开发者；能自运维 Postgres、对数据出境敏感需要自托管记忆服务的团队；想拿 RAG 做记忆对照评测的技术评估者。",
+      "notSuitableFor": "只想加一个向量检索库、不打算引入独立服务的轻量项目；没有运维人力又追求最低成本的小团队；把基准排名当生产保障、需要第三方审计与 SLA 的机构。",
+      "risk": "长期保存用户偏好与决策涉及隐私、留存期限与删除权，接入前须界定字段范围与清理策略并保留人工复核；“最准”结论来自自家 benchmark 与论文，缺独立复现；仓库与 NPM 包名指向不同主体，迁移期文档与包名可能不一致。",
+      "bestPractice": "在内部研发助手接入自托管实例，只允许写入术语表、项目背景与已定方案，对话原文不入库；每周抽样复核召回记忆是否过期或误记，以人工修订为准，观察重复答疑与返工率变化。",
+      "trialPlan": {
+        "install": "按文档用 Python 包或 Docker 起自托管服务，配独立 Postgres 与测试专用 Key，锁定 v1.3.2，不接生产数据。",
+        "pilot": "选一个长期任务（如需求答疑或周报汇总）用 SDK 接入，只允许写入结论类记忆，连续跑两周。",
+        "evaluation": "统计记忆命中率、误记与过期比例、人工修订次数、任务返工率与额外延迟，并与纯 RAG 基线在同批问题上对比。",
+        "exit": "若误记率高于可接受阈值、延迟超出预算，或隐私留存与删除策略无法落地，则停用并清空测试记忆库。"
+      },
+      "signals": {
+        "recentCommit": "2026-12-11",
+        "issuesUpdated30d": 673,
+        "prsUpdated30d": 432,
+        "latestRelease": "v1.3.2（2026-12-10）",
+        "readmeMaturity": "成熟",
+        "readmeSignals": "20,894 字符 / 33 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
+      }
+    }
+  ]
+}
