@@ -1,6 +1,45 @@
 {
-  "generatedAt": "2026-12-12T08:18:30.658861+08:00",
+  "generatedAt": "2026-12-13T08:01:01.491746+08:00",
   "projects": [
+    {
+      "repo": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "latestDate": "2026-12-13",
+      "latestRank": 1,
+      "tagsCn": [
+        "Consumer App",
+        "内容聚合",
+        "跨平台",
+        "隐私"
+      ],
+      "lastTagline": "跨平台成人内容聚合客户端，统一搜索、订阅追更与离线下载"
+    },
+    {
+      "repo": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "latestDate": "2026-12-13",
+      "latestRank": 2,
+      "tagsCn": [
+        "Security",
+        "AI Agent",
+        "代码审计",
+        "Dev Tool"
+      ],
+      "lastTagline": "把编码代理变成安全审计员，六阶段隔离复核输出结构化发现"
+    },
+    {
+      "repo": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "latestDate": "2026-12-13",
+      "latestRank": 3,
+      "tagsCn": [
+        "AI Agent",
+        "Dev Tool",
+        "上下文管理",
+        "隐私"
+      ],
+      "lastTagline": "本地插件把工具输出移出上下文窗口，多代理兼容、按需检索"
+    },
     {
       "repo": "langbot-app/LangBot",
       "url": "https://github.com/langbot-app/LangBot",
@@ -450,18 +489,6 @@
         "Self-hosted"
       ],
       "lastTagline": "本地 Claude/Codex 驱动的多机器人，各带云桌面并需人工审批"
-    },
-    {
-      "repo": "cloudflare/security-audit-skill",
-      "url": "https://github.com/cloudflare/security-audit-skill",
-      "latestDate": "2026-11-08",
-      "latestRank": 1,
-      "tagsCn": [
-        "AI Agent",
-        "Security",
-        "Code Audit"
-      ],
-      "lastTagline": "把编码代理变成六阶段安全审计流程，产出可校验的结构化发现"
     },
     {
       "repo": "NVIDIA/auto-ontology",

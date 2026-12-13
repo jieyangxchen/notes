@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T08:01:01.491746+08:00",
+  "source": "https://github.com/trending?since=daily",
+  "tags": [
+    "Consumer App",
+    "内容聚合",
+    "跨平台",
+    "隐私",
+    "Security",
+    "AI Agent"
+  ],
+  "observation": "三个项目同日进榜，共同点是本地优先：一个把第三方内容聚合到本地客户端，一个把审计产物写成仓库内文件，一个把工具输出留在本机 SQLite 索引，都不依赖云端托管。差异在治理与热度结构：Hentai-Park 是个人项目、日增占比 16.53% 的话题性爆发，合规边界最窄；cloudflare/security-audit-skill 有组织账号背书，日增占比仅 1.64% 但总量 8.6 万，属高位减速后的持续维护；context-mode 处中间态，许可证与 99% 缩减基准都需自行核实。三者都不能替代人审与合规判断。",
+  "projects": [
+    {
+      "rank": 1,
+      "repo": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "tags": [
+        "Consumer App",
+        "内容聚合",
+        "跨平台",
+        "隐私"
+      ],
+      "tagsCn": [
+        "Consumer App",
+        "内容聚合",
+        "跨平台",
+        "隐私"
+      ],
+      "tagline": "跨平台成人内容聚合客户端，统一搜索、订阅追更与离线下载",
+      "starsToday": 1618,
+      "totalStars": 9791,
+      "starTodayRatio": 16.53,
+      "rankingStatus": "新进 TOP3",
+      "rankingTrack": "新上榜",
+      "activity": "1 天前有提交",
+      "license": "AGPL-3.0",
+      "maintainer": "个人项目；官方性未见强信号",
+      "positioning": "面向能自行处理登录与网络环境的成年个人用户：把分散在多个第三方站点的图集、视频、音声、小说与游戏资源统一检索、追更与离线管理。边界明确——不托管内容，内容与权限由原站决定；目前只有 Android 手机版经过真机调优，其余端仍在原型验证，各端之间不自动同步。",
+      "whyWatch": "今日 1618、占总星 16.53%，是新项目爆发型热度，绝对增量在 TOP3 中最高；1 天前有提交，2026-12-05 发 v0.15.6，近 30 天 issue 更新 60、PR 更新 28，响应不算慢，README 2,949 字符带演示视频。反向信号：总量不足 1 万星，无独立文档站，热度更多来自题材话题性而非工程质量。",
+      "changedSinceLast": "今日新进 TOP3，暂无昨日同榜对比",
+      "suitableFor": "适合主要用 Android 手机自用、愿意自己搞定站点登录、代理与年龄确认的成年个人用户，用来做跨站检索、追更与离线备份；能接受各端数据不同步、桌面与 iOS 端粗糙。",
+      "notSuitableFor": "不适合未成年人或所在地区法律禁止此类内容的用户；也不适合需要内容托管、多端同步、企业合规审计或稳定客服的团队。iOS 端需自行签名安装，桌面与平板布局仍在验证。",
+      "risk": "内容来自第三方站点，版权与地区合法性由使用者承担，AGPL-3.0 与“不托管内容”声明不构成合规背书；第三方插件由各自作者维护、未经审核；应用锁、无痕与防截屏只是本地功能，手动登录时密码与 Cookie 仍可能被旁观；.parkbak 备份未加密且可能携带登录态。",
+      "bestPractice": "在隔离设备上以无痕模式只做个人检索与离线阅读：默认开启应用锁与封面模糊，站点登录用一次性凭据，导出备份前先确认是否勾选 Cookie，不用于批量抓取或二次分发。",
+      "trialPlan": {
+        "install": "仅从官方 releases 页下载 Android arm64-v8a APK，核对版本 v0.15.6 与签名指纹，先装在备用机或模拟器，不装来源不明的第三方插件。",
+        "pilot": "选 3~5 个常用站点，各试用一轮搜索、收藏、追更与离线下载，记录是否触发年龄确认或站点验证，观察隐私开关的实际效果。",
+        "evaluation": "看崩溃率、站点登录成功率、离线文件完整性、应用锁与防截屏是否真的生效、备份文件是否明文含凭据，以及权限申请是否超出必要范围。",
+        "exit": "一旦发现要求输入主账号凭据、插件索取额外权限、站点验证绕过提示，或所在地区法规不允许，立即卸载并删除 .parkbak、下载目录与残留 Cookie。"
+      },
+      "signals": {
+        "recentCommit": "2026-12-12",
+        "issuesUpdated30d": 60,
+        "prsUpdated30d": 28,
+        "latestRelease": "v0.15.6（2026-12-05）",
+        "readmeMaturity": "中等",
+        "readmeSignals": "2,949 字符 / 8 个标题 / 安装说明不明显 / 有 Demo/示例 / 有文档入口"
+      }
+    },
+    {
+      "rank": 2,
+      "repo": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "tags": [
+        "Security",
+        "AI Agent",
+        "代码审计",
+        "Dev Tool"
+      ],
+      "tagsCn": [
+        "Security",
+        "AI Agent",
+        "代码审计",
+        "Dev Tool"
+      ],
+      "tagline": "把编码代理变成安全审计员，六阶段隔离复核输出结构化发现",
+      "starsToday": 1416,
+      "totalStars": 86289,
+      "starTodayRatio": 1.64,
+      "rankingStatus": "非连续；上次 11-08 第1",
+      "rankingTrack": "11-08#1 -> 12-13#2",
+      "activity": "4 天前有提交",
+      "license": "MIT",
+      "maintainer": "组织/公司/社区项目（Cloudflare）；有主页/组织资料，可进一步核实官方性",
+      "positioning": "面向已有 SDL 或漏洞赏金流程的安全工程师：让编码代理先读仓库、再以隔离代理分阶段复现，产出 architecture.md、coverage-ledger.json 与统一格式的 findings，并由第二个独立代理反证。边界仅是方法论与 schema，不含漏洞库、托管扫描与自动定级，confirmed 仍需人工复现。",
+      "whyWatch": "今日 1416、占总星 1.64%，绝对量仍高但占比明显低于爆发型项目，属高位减速；4 天前有提交，README 从 6,536 字符扩到 26,266 字符、标题 6→16，安装说明与示例补齐，近 30 天 PR 更新 106。反向信号是 open issues 升到 171、仍无公开 release。",
+      "changedSinceLast": "相比上次记录（2085、占比 3.17%、总星 6.57 万、提交停在 55 天前、open issues 118）：日增降至 1416、占比 1.64%，总星升至 8.63 万；最关键变化是提交空窗从 55 天缩短到 4 天前，README 由 6,536 扩至 26,266 字符并补齐安装与示例，PR 更新 54→106，但 open issues 118→171 积压加重，仍无 release。",
+      "suitableFor": "适合已有安全评审流程的团队：在自有或已获书面授权的仓库上，把侦察、覆盖台账与独立反证固化为可复现步骤，由安全工程师逐条复现 confirmed 结论后再进内部漏洞平台。",
+      "notSuitableFor": "不适合把代理输出直接当漏洞结论、缺少安全人员或授权范围不明的团队；也不能替代 SAST/DAST 与现成漏洞库，拿不到自动定级；项目无公开 release、open issues 积压，不宜作为唯一依赖。",
+      "risk": "授权是硬前提，只能对自有或已获书面授权的目标运行，禁止扫描第三方系统；findings 是代码阅读得出的强线索而非证明，confirmed 必须人工复现，不能作为定级、对外披露或赏金提交的唯一依据。README 扩容与 PR 增长不替代 release，Cloudflare 组织身份不构成对你具体使用场景的合规背书。",
+      "bestPractice": "在自有仓库用只读凭证跑完整六阶段：先产出 architecture.md 与 coverage-ledger.json 锁定覆盖范围，再由独立 verifier 反证每个候选，confirmed 经安全工程师复现后进入内部漏洞平台去重评级，全程留存成本预算与审计日志。",
+      "trialPlan": {
+        "install": "按 README 把 skill 放入代理的 skills 目录，复用已有 CLI 登录，改用只读令牌，锁定工作目录权限与网络出口，明确禁止对第三方域名发起请求。",
+        "pilot": "先在一个中型自有仓库跑 medium 强度，按 README 自述约 1–2.5 小时、17–51 美元控制预算，先看它开跑前是否说明代理数量、时长与成本。",
+        "evaluation": "统计 confirmed 命中率与误报率、needs_validation 转化情况、architecture.md 与覆盖台账完整度、单次耗时与 token 成本、是否每条结论都有独立复核记录。",
+        "exit": "若误报率超阈值、成本超预算、代理在未确认前把包名发往外部咨询库或抓取依赖源码，立即中止并回滚到未安装 skill 状态，保留日志复盘。"
+      },
+      "signals": {
+        "recentCommit": "2026-12-09",
+        "issuesUpdated30d": 29,
+        "prsUpdated30d": 106,
+        "latestRelease": "暂无公开 release",
+        "readmeMaturity": "成熟",
+        "readmeSignals": "26,266 字符 / 16 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
+      }
+    },
+    {
+      "rank": 3,
+      "repo": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "tags": [
+        "AI Agent",
+        "Dev Tool",
+        "上下文管理",
+        "隐私"
+      ],
+      "tagsCn": [
+        "AI Agent",
+        "Dev Tool",
+        "上下文管理",
+        "隐私"
+      ],
+      "tagline": "本地插件把工具输出移出上下文窗口，多代理兼容、按需检索",
+      "starsToday": 1274,
+      "totalStars": 37890,
+      "starTodayRatio": 3.36,
+      "rankingStatus": "新进 TOP3",
+      "rankingTrack": "新上榜",
+      "activity": "1 天前有提交",
+      "license": "NOASSERTION",
+      "maintainer": "个人项目；有主页/组织资料，可进一步核实官方性",
+      "positioning": "面向对上下文成本敏感的个人开发者与小团队：在 Claude Code、Codex、OpenCode 等十余种编码代理上，把文件读取、命令输出与网页抓取放进本地沙箱和 SQLite 索引，只回填代理需要的片段。边界是只管工具输出与检索，不提升模型能力、不做托管，也不替代理判断哪段内容该看。",
+      "whyWatch": "今日 1274、占总星 3.36%，属稳定升温；1 天前有提交，2026-12-12 发 v2.2.17，README 35,914 字符/50 个标题，安装、示例与隐私说明齐全，并自列全部网络调用。反向信号：个人账号维护，GitHub 显示许可证 NOASSERTION 而 README 标注 ELv2 源可用，近 30 天 PR 更新 0、issue 更新 132，外部合并路径不明，99.4% 缩减为自述基准。",
+      "changedSinceLast": "今日新进 TOP3，暂无昨日同榜对比",
+      "suitableFor": "适合高频跑长日志、大文件检索或多代理协作、能自己管理本地目录权限的个人开发者与小团队，也适合需要在离线环境里控制输出体积、且能接受源可用许可条款的场景。",
+      "notSuitableFor": "不适合要求 OSI 开源许可、需要企业采购合规审查或 SLA 的组织；也不适合完全不懂本地索引与密钥管理的用户，索引落盘后仍需自行清理敏感数据。",
+      "risk": "许可证在仓库元数据中显示 NOASSERTION、README 标 ELv2 源可用，商用与再分发前必须读原文，不能当作标准开源；免费插件与付费 Gateway 服务并存，注意区分；“永久免费”“零遥测”“99% 缩减”均为项目自述，需自行复测；索引与沙箱产物落在 ~/.context-mode，可能包含密钥等敏感输出。",
+      "bestPractice": "在仓库副本上处理大体量日志：让沙箱执行 grep/抓取并落库，代理只按需检索关键片段，配合目录权限收紧、定期清理 context.db，并用小任务对照统计回填字节数与答案正确率。",
+      "trialPlan": {
+        "install": "先只在一个代理（如 Claude Code 或 Codex）上装插件，把索引目录固定在 ~/.context-mode，确认除安装外无额外外联，再决定是否扩展到其他代理。",
+        "pilot": "选一个高频长输出任务（如日志排查或依赖清单检索）双跑一周：一路开插件、一路原生，用同一问题对比结果与消耗。",
+        "evaluation": "记录回填上下文字节/ token 缩减比、答案正确率与漏检率、安装失败与钩子冲突次数、context.db 体积及其中是否出现密钥或个人信息。",
+        "exit": "若正确率下降超过可接受阈值、索引中出现未脱敏凭据、或商用授权条款不满足团队要求，即卸载插件并删除 ~/.context-mode 全部数据。"
+      },
+      "signals": {
+        "recentCommit": "2026-12-12",
+        "issuesUpdated30d": 132,
+        "prsUpdated30d": 0,
+        "latestRelease": "v2.2.17（2026-12-12）",
+        "readmeMaturity": "成熟",
+        "readmeSignals": "35,914 字符 / 50 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
+      }
+    }
+  ]
+}

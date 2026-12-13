@@ -1,20 +1,7 @@
 {
-  "generatedAt": "2026-12-12T08:18:30.658861+08:00",
-  "window": "2026-12-06..2026-12-12",
+  "generatedAt": "2026-12-13T08:01:01.491746+08:00",
+  "window": "2026-12-07..2026-12-13",
   "topProjects": [
-    {
-      "repo": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "tagsCn": [
-        "AI Agent",
-        "Dev Tool",
-        "前端渲染"
-      ],
-      "appearances": 4,
-      "bestRank": 3,
-      "latestDate": "2026-12-09",
-      "judgement": "近 7 次记录中出现 4 次，最佳排名第 3，适合优先复盘详情。"
-    },
     {
       "repo": "hindsightai/hindsight",
       "url": "https://github.com/hindsightai/hindsight",
@@ -40,6 +27,19 @@
       "bestRank": 1,
       "latestDate": "2026-12-11",
       "judgement": "近 7 次记录中出现 3 次，最佳排名第 1，适合优先复盘详情。"
+    },
+    {
+      "repo": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "tagsCn": [
+        "AI Agent",
+        "Dev Tool",
+        "前端渲染"
+      ],
+      "appearances": 3,
+      "bestRank": 3,
+      "latestDate": "2026-12-09",
+      "judgement": "近 7 次记录中出现 3 次，最佳排名第 3，适合优先复盘详情。"
     },
     {
       "repo": "Niko1221/Strata",
@@ -71,11 +71,6 @@
   ],
   "streaks": [
     {
-      "repo": "thesysdev/openui",
-      "days": 4,
-      "track": "12-06#3 -> 12-07#3 -> 12-08#3 -> 12-09#3"
-    },
-    {
       "repo": "hindsightai/hindsight",
       "days": 3,
       "track": "12-10#2 -> 12-11#1 -> 12-12#3"
@@ -84,6 +79,11 @@
       "repo": "magnitudedev/magnitude",
       "days": 3,
       "track": "12-09#2 -> 12-10#1 -> 12-11#2"
+    },
+    {
+      "repo": "thesysdev/openui",
+      "days": 3,
+      "track": "12-07#3 -> 12-08#3 -> 12-09#3"
     },
     {
       "repo": "Niko1221/Strata",
