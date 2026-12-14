@@ -1,18 +1,41 @@
 {
-  "generatedAt": "2026-12-13T08:01:01.491746+08:00",
+  "generatedAt": "2026-12-14T08:19:23.838392+08:00",
   "projects": [
     {
       "repo": "twobirdsfly/Hentai-Park",
       "url": "https://github.com/twobirdsfly/Hentai-Park",
-      "latestDate": "2026-12-13",
+      "latestDate": "2026-12-14",
       "latestRank": 1,
       "tagsCn": [
         "Consumer App",
         "内容聚合",
-        "跨平台",
         "隐私"
       ],
-      "lastTagline": "跨平台成人内容聚合客户端，统一搜索、订阅追更与离线下载"
+      "lastTagline": "安卓优先的成人资源聚合客户端，跨站检索与离线追更"
+    },
+    {
+      "repo": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "latestDate": "2026-12-14",
+      "latestRank": 2,
+      "tagsCn": [
+        "AI Agent",
+        "Dev Tool",
+        "Prompt Engineering"
+      ],
+      "lastTagline": "让编码代理先复用后动手、压缩 diff 与 token 的技能约束"
+    },
+    {
+      "repo": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "latestDate": "2026-12-14",
+      "latestRank": 3,
+      "tagsCn": [
+        "AI Agent",
+        "Dev Tool",
+        "MCP"
+      ],
+      "lastTagline": "把工具输出关进本地沙箱，只回填片段给编码代理"
     },
     {
       "repo": "cloudflare/security-audit-skill",
@@ -26,19 +49,6 @@
         "Dev Tool"
       ],
       "lastTagline": "把编码代理变成安全审计员，六阶段隔离复核输出结构化发现"
-    },
-    {
-      "repo": "mksglu/context-mode",
-      "url": "https://github.com/mksglu/context-mode",
-      "latestDate": "2026-12-13",
-      "latestRank": 3,
-      "tagsCn": [
-        "AI Agent",
-        "Dev Tool",
-        "上下文管理",
-        "隐私"
-      ],
-      "lastTagline": "本地插件把工具输出移出上下文窗口，多代理兼容、按需检索"
     },
     {
       "repo": "langbot-app/LangBot",
@@ -670,18 +680,6 @@
         "Runtime"
       ],
       "lastTagline": "为自主 agent 加上内核级策略沙箱与策略变更形式化预检"
-    },
-    {
-      "repo": "DietrichGebert/ponytail",
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "latestDate": "2026-10-23",
-      "latestRank": 2,
-      "tagsCn": [
-        "AI Agent",
-        "Dev Tool",
-        "Prompt Engineering"
-      ],
-      "lastTagline": "让编码代理先看已有代码，只写任务必需的最小改动"
     },
     {
       "repo": "Graphify-Labs/graphify",
