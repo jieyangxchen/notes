@@ -1,17 +1,41 @@
 {
-  "generatedAt": "2026-12-14T08:19:23.838392+08:00",
+  "generatedAt": "2026-12-15T08:00:57.420537+08:00",
   "projects": [
     {
       "repo": "twobirdsfly/Hentai-Park",
       "url": "https://github.com/twobirdsfly/Hentai-Park",
-      "latestDate": "2026-12-14",
+      "latestDate": "2026-12-15",
       "latestRank": 1,
       "tagsCn": [
-        "Consumer App",
-        "内容聚合",
+        "Dev Tool",
+        "Client",
         "隐私"
       ],
-      "lastTagline": "安卓优先的成人资源聚合客户端，跨站检索与离线追更"
+      "lastTagline": "跨站聚合成人图集视频音声小说，支持追更与离线下载"
+    },
+    {
+      "repo": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "latestDate": "2026-12-15",
+      "latestRank": 2,
+      "tagsCn": [
+        "AI Agent",
+        "Dev Tool",
+        "隐私"
+      ],
+      "lastTagline": "把工具输出留在本地沙箱与索引，代理只按需检索片段"
+    },
+    {
+      "repo": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "latestDate": "2026-12-15",
+      "latestRank": 3,
+      "tagsCn": [
+        "AI Agent",
+        "Dev Tool",
+        "Video"
+      ],
+      "lastTagline": "写 HTML 渲染确定性 MP4，供编码代理与 Studio 调用"
     },
     {
       "repo": "DietrichGebert/ponytail",
@@ -24,18 +48,6 @@
         "Prompt Engineering"
       ],
       "lastTagline": "让编码代理先复用后动手、压缩 diff 与 token 的技能约束"
-    },
-    {
-      "repo": "mksglu/context-mode",
-      "url": "https://github.com/mksglu/context-mode",
-      "latestDate": "2026-12-14",
-      "latestRank": 3,
-      "tagsCn": [
-        "AI Agent",
-        "Dev Tool",
-        "MCP"
-      ],
-      "lastTagline": "把工具输出关进本地沙箱，只回填片段给编码代理"
     },
     {
       "repo": "cloudflare/security-audit-skill",
@@ -1088,19 +1100,6 @@
         "Learning"
       ],
       "lastTagline": "系统设计面试经典书的分章精读，覆盖两卷要点与扩展阅读"
-    },
-    {
-      "repo": "heygen-com/hyperframes",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "latestDate": "2026-09-09",
-      "latestRank": 1,
-      "tagsCn": [
-        "AI Agent",
-        "Video",
-        "Dev Tool",
-        "MCP"
-      ],
-      "lastTagline": "用 HTML 生成确定性 MP4，为 AI Agent 视频创作而生"
     },
     {
       "repo": "microsoft/markitdown",

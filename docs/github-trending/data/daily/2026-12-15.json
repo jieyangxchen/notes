@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T08:00:57.420537+08:00",
+  "source": "https://github.com/trending?since=daily",
+  "tags": [
+    "Dev Tool",
+    "Client",
+    "Privacy",
+    "AI Agent",
+    "Video"
+  ],
+  "observation": "今日三条里两条属 agent 侧工具链：context-mode 把代理的工具输出压进本地沙箱与索引，hyperframes 把 HTML 交给代理渲染成确定性 MP4，共同点是把重活留在本机、靠成熟 README 与高频发版扩张；差异在治理——hyperframes 由 HeyGen 组织主导、Apache-2.0、近 30 天 PR 2,484，context-mode 个人维护、仓库许可标 NOASSERTION 且 PR 合入为 0。第三名成人内容聚合客户端靠题材破圈，日增 3,377、占比 22.67% 换手最高，但发版仍停在 12-05。三者都需沙箱隔离与人审，热度不等于工程质量。",
+  "projects": [
+    {
+      "rank": 1,
+      "repo": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "tags": [
+        "Dev Tool",
+        "Client",
+        "Privacy"
+      ],
+      "tagsCn": [
+        "Dev Tool",
+        "Client",
+        "隐私"
+      ],
+      "tagline": "跨站聚合成人图集视频音声小说，支持追更与离线下载",
+      "starsToday": 3377,
+      "totalStars": 14898,
+      "starTodayRatio": 22.67,
+      "rankingStatus": "连续 3 次日报 TOP3",
+      "rankingTrack": "12-13#1 -> 12-14#1 -> 12-15#1",
+      "activity": "1 天前有提交",
+      "license": "AGPL-3.0",
+      "maintainer": "个人项目；官方性未见强信号",
+      "positioning": "面向能自备站点登录、代理与年龄确认环境的成年 Android 个人用户：把散落在多站点的小说、图集、视频、音声与游戏统一检索、追更和离线管理。边界清晰——不托管内容，权限与内容归原站；各端无自动同步，仅 Android 手机版经真机打磨，桌面、平板与 iOS 仍是原型。",
+      "whyWatch": "今日 3,377 星、占总星 22.67%，绝对增量与换手率均为榜内最高，属题材驱动热度；1 天前有提交，open issues 17、近 30 天 issue 更新 79、PR 更新 36，反馈消化看上去在加快。反向信号：README 仍为中等且安装说明不明显，无独立文档站，release 停在 v0.15.6（12-05），工程成熟度明显弱于话题度。",
+      "changedSinceLast": "上次记录为 2026-12-13 第 1 名：日增 1,646→3,377、占比 14.19%→22.67%，总星约 1.49 万；open issues 35→17 明显回落，近 30 天 issue 67→79、PR 31→36；但 release 仍停 v0.15.6（12-05）连续未更新，README 3,215 字符与“仅 Android 手机版可用”的平台说明未变。",
+      "suitableFor": "适合主要用 Android 手机、愿意自行处理站点登录、代理与年龄确认的成年个人用户，用来做跨站检索、追更与离线备份；也能接受各端数据不互通、桌面与 iOS 粗糙、部分站点需手动验证的情况。",
+      "notSuitableFor": "不适合未成年人或所在地区法律禁止此类内容的用户；也不适合需要内容托管、多端同步、企业合规审计或稳定客服的团队。iOS 需自行签名安装，macOS 暂无发布包，平板与桌面布局仍在验证。",
+      "risk": "内容来自第三方站点，版权与地区合法性由使用者承担，AGPL-3.0 与“不托管内容”声明不构成合规背书；第三方插件未经审核；应用锁、无痕与防截屏仅是本机功能，手动登录时密码与 Cookie 仍可能被旁观；备份文件未加密且可能携带登录态，删除前需确认范围。",
+      "bestPractice": "在隔离的备用机上以无痕模式只做个人检索与离线阅读：默认开启应用锁与封面模糊，站点登录使用一次性凭据，导出备份前先确认是否勾选 Cookie；不用于批量抓取、镜像或二次分发，也不装来源不明的第三方插件。",
+      "trialPlan": {
+        "install": "仅从官方 releases 页下载 Android arm64-v8a APK，核对 v0.15.6 与签名指纹，先装在备用机或模拟器。",
+        "pilot": "选 3~5 个常用站点各跑一轮搜索、收藏、追更与离线下载，记录是否触发年龄确认或站点验证。",
+        "evaluation": "看崩溃率、登录成功率、离线文件完整性与应用锁/防截屏是否真生效；对比 open issues 变化。",
+        "exit": "若出现内容合法性疑虑、登录态泄漏或连续崩溃，立即停用并清理本机下载与备份文件。"
+      },
+      "signals": {
+        "recentCommit": "2026-12-14",
+        "issuesUpdated30d": 79,
+        "prsUpdated30d": 36,
+        "latestRelease": "v0.15.6（2026-12-05）",
+        "readmeMaturity": "中等",
+        "readmeSignals": "3,215 字符 / 8 个标题 / 安装说明不明显 / 有 Demo/示例 / 有文档入口"
+      }
+    },
+    {
+      "rank": 2,
+      "repo": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "tags": [
+        "AI Agent",
+        "Dev Tool",
+        "Privacy"
+      ],
+      "tagsCn": [
+        "AI Agent",
+        "Dev Tool",
+        "隐私"
+      ],
+      "tagline": "把工具输出留在本地沙箱与索引，代理只按需检索片段",
+      "starsToday": 1527,
+      "totalStars": 40295,
+      "starTodayRatio": 3.79,
+      "rankingStatus": "连续 3 次日报 TOP3",
+      "rankingTrack": "12-13#3 -> 12-14#3 -> 12-15#2",
+      "activity": "1 天前有提交",
+      "license": "NOASSERTION",
+      "maintainer": "个人项目；有主页/组织资料，可进一步核实官方性",
+      "positioning": "面向对上下文成本敏感的个人开发者与小团队：在 Claude Code、Codex、OpenCode 等十余种编码代理上，把文件读取、命令输出与网页抓取放进本地沙箱和 SQLite FTS5 索引，代理只按需取片段。边界是只管工具输出与检索，不提升模型能力，也不替代理判断该看哪段内容。",
+      "whyWatch": "今日 1,527 星、占总星 3.79%，总星跨过 4 万，属稳定升温；1 天前有提交，README 35,914 字符 / 50 个标题，安装、示例与隐私说明齐全。反向信号：个人维护，仓库元数据许可为 NOASSERTION 而 README 标 ELv2，近 30 天 PR 更新为 0，外部合入路径不明，“99% 缩减”“零遥测”均为自述需复测。",
+      "changedSinceLast": "上次记录为 2026-12-13 第 3 名：总星由约 3.9 万升至 40,295，日增 1,059→1,527、占比 2.71%→3.79% 回升；release 未再推进，仍为 v2.2.20（12-13），对比前一天连发多版节奏明显放缓；open issues 21→34 上升，近 30 天 issue 148→159，PR 更新仍为 0。",
+      "suitableFor": "适合高频跑长日志、大文件检索或多代理协作、能自行管理本地目录权限与密钥的个人开发者与小团队；也适合需要在离线或内网控制回填体积、并能接受源可用许可条款的场景。",
+      "notSuitableFor": "不适合要求 OSI 开源许可、需要企业采购合规审查或 SLA 的组织；也不适合完全不熟悉本地索引与密钥管理的用户，索引落盘后敏感数据仍需自行识别与清理。",
+      "risk": "仓库许可显示 NOASSERTION、README 标 ELv2 源可用，商用与再分发前必须读原文，不能当标准开源；免费插件与付费 Gateway 是两套主体，注意区分；“永久免费”“99% 缩减”为项目自述基准；索引与沙箱产物落在 ~/.context-mode，可能含密钥或个人信息。同时接入多个代理需核对 hooks 权限范围。",
+      "bestPractice": "在仓库副本上处理大体量日志：让沙箱执行 grep 与抓取并落库，代理只检索关键片段；收紧索引目录权限、定期清理 context.db，并用同一批小任务对照统计回填字节数与答案正确率，再决定是否扩展到其他代理。",
+      "trialPlan": {
+        "install": "先只在一个代理（如 Claude Code 或 Codex）装插件，把索引目录固定在 ~/.context-mode，确认除安装外无额外外联。",
+        "pilot": "选一个高频长输出任务（日志排查或依赖清单检索）双跑一周：一路开插件、一路原生，用同一组问题与同一模型对比。",
+        "evaluation": "记录回填字节数、上下文占用、答案正确率与耗时，并确认索引中没有敏感凭据残留。",
+        "exit": "若答案正确率下降、索引泄露敏感信息或许可条款无法满足合规，则停用并删除 context.db 与配置。"
+      },
+      "signals": {
+        "recentCommit": "2026-12-14",
+        "issuesUpdated30d": 159,
+        "prsUpdated30d": 0,
+        "latestRelease": "v2.2.20（2026-12-13）",
+        "readmeMaturity": "成熟",
+        "readmeSignals": "35,914 字符 / 50 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
+      }
+    },
+    {
+      "rank": 3,
+      "repo": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "tags": [
+        "AI Agent",
+        "Dev Tool",
+        "Video"
+      ],
+      "tagsCn": [
+        "AI Agent",
+        "Dev Tool",
+        "Video"
+      ],
+      "tagline": "写 HTML 渲染确定性 MP4，供编码代理与 Studio 调用",
+      "starsToday": 1514,
+      "totalStars": 104096,
+      "starTodayRatio": 1.45,
+      "rankingStatus": "非连续；上次 09-09 第1",
+      "rankingTrack": "09-09#1 -> 12-15#3",
+      "activity": "1 天前有提交",
+      "license": "Apache-2.0",
+      "maintainer": "组织/公司/社区项目（HeyGen）；有主页/组织资料，可进一步核实官方性",
+      "positioning": "面向用编码代理批量产出短视频的开发者与内容技术团队：把 HTML、CSS、JS、媒体与可寻址动画渲染成确定性 MP4，入口包括浏览器 Studio、本地 CLI、Agent skills 与托管渲染核心。边界是不做非线性剪辑与影视特效，需 Node 与 ffmpeg；开源 Apache-2.0 版与 HeyGen 托管服务的能力划分需自行核实。",
+      "whyWatch": "今日 1,514 星、仅占总星 1.45%，因总量 10.4 万而显得温和；发布 v0.10.44（12-14）、1 天前有提交，近 30 天 PR 更新 2,484、issue 更新 242，README 22,234 字符 / 33 标题，组织账号加 Apache-2.0 属三榜中治理信号最完整的一条。反向信号：open issues 升至 290，公司主导下开源与商业版路线可能分化。",
+      "changedSinceLast": "上次记录总星 47,735、release 为 v0.8.32：本次总星翻倍至 104,096，release 推进到 v0.10.44（12-14）；日增 2,627→1,514、占比 5.50%→1.45% 回落但主要是基数翻倍所致；近 30 天 PR 734→2,484、issue 103→242，open issues 87→290 积压同步上升；README 由 16,694 增至 22,234 字符。",
+      "suitableFor": "适合已在 Claude Code、Codex、Cursor 工作流里需要视频输出的教程与营销内容团队；也适合想复用 HTML/GSAP 技能做动态视觉、又要求产出可复现 MP4 的开发者，可先用本地 CLI 小范围试点。",
+      "notSuitableFor": "不适合追求影视特效、非线性剪辑或复杂音画同步的用户；也不适合缺少 Node/ffmpeg 环境与 agent 配置经验的团队；若需云端多人协作，先确认 HeyGen 托管服务条款，不要把本地渲染直接当生产交付。",
+      "risk": "渲染 HTML 与媒体本质是在本机执行不可信代码，必须放隔离沙箱；GSAP/ffmpeg 参数注入可能造成资源耗尽或远程执行；Agent 自动调用 skills 时需检查 hook 权限、依赖来源与素材版权；公司主导项目，开源版与托管/私有化能力差异需核实；AI 生成视频还需满足平台标注与广告审核要求。",
+      "bestPractice": "选一个真实营销短视频需求，让 agent 在隔离目录中用 /hyperframes 完成分镜、编写 HTML 动画并渲染 MP4；由两名人工验收文案与节奏后入库，并把渲染用 HTML、素材与 prompt 提交版本库，使内容可复现、可追责。",
+      "trialPlan": {
+        "install": "在 Node 18+ 与可用 ffmpeg 的隔离环境中执行 skills add 与 init，锁定版本并核对依赖来源。",
+        "pilot": "取 1 个真实需求（约 10 秒产品片头），让 agent 生成至少 2 个 HTML 版本并渲染对比。",
+        "evaluation": "看渲染耗时、内存占用、画面与字幕准确度、人工返修次数，以及 open issues 修复速度。",
+        "exit": "若沙箱外写入、素材版权不清或返修成本高于手动制作，则停止在生产链路使用该方案。"
+      },
+      "signals": {
+        "recentCommit": "2026-12-14",
+        "issuesUpdated30d": 242,
+        "prsUpdated30d": 2484,
+        "latestRelease": "v0.10.44（2026-12-14）",
+        "readmeMaturity": "成熟",
+        "readmeSignals": "22,234 字符 / 33 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
+      }
+    }
+  ]
+}

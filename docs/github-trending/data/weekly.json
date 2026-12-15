@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T08:19:23.838392+08:00",
-  "window": "2026-12-08..2026-12-14",
+  "generatedAt": "2026-12-15T08:00:57.420537+08:00",
+  "window": "2026-12-09..2026-12-15",
   "topProjects": [
     {
       "repo": "hindsightai/hindsight",
@@ -32,14 +32,27 @@
       "repo": "twobirdsfly/Hentai-Park",
       "url": "https://github.com/twobirdsfly/Hentai-Park",
       "tagsCn": [
-        "Consumer App",
-        "内容聚合",
+        "Dev Tool",
+        "Client",
         "隐私"
       ],
-      "appearances": 2,
+      "appearances": 3,
       "bestRank": 1,
-      "latestDate": "2026-12-14",
-      "judgement": "近 7 次记录中出现 2 次，最佳排名第 1，适合优先复盘详情。"
+      "latestDate": "2026-12-15",
+      "judgement": "近 7 次记录中出现 3 次，最佳排名第 1，适合优先复盘详情。"
+    },
+    {
+      "repo": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "tagsCn": [
+        "AI Agent",
+        "Dev Tool",
+        "隐私"
+      ],
+      "appearances": 3,
+      "bestRank": 2,
+      "latestDate": "2026-12-15",
+      "judgement": "近 7 次记录中出现 3 次，最佳排名第 2，适合优先复盘详情。"
     },
     {
       "repo": "XiaomingX/ai-money-maker-handbook",
@@ -53,19 +66,6 @@
       "bestRank": 2,
       "latestDate": "2026-12-12",
       "judgement": "近 7 次记录中出现 2 次，最佳排名第 2，适合优先复盘详情。"
-    },
-    {
-      "repo": "mksglu/context-mode",
-      "url": "https://github.com/mksglu/context-mode",
-      "tagsCn": [
-        "AI Agent",
-        "Dev Tool",
-        "MCP"
-      ],
-      "appearances": 2,
-      "bestRank": 3,
-      "latestDate": "2026-12-14",
-      "judgement": "近 7 次记录中出现 2 次，最佳排名第 3，适合优先复盘详情。"
     }
   ],
   "streaks": [
@@ -80,24 +80,19 @@
       "track": "12-09#2 -> 12-10#1 -> 12-11#2"
     },
     {
-      "repo": "XiaomingX/ai-money-maker-handbook",
-      "days": 2,
-      "track": "12-11#3 -> 12-12#2"
-    },
-    {
       "repo": "mksglu/context-mode",
-      "days": 2,
-      "track": "12-13#3 -> 12-14#3"
-    },
-    {
-      "repo": "thesysdev/openui",
-      "days": 2,
-      "track": "12-08#3 -> 12-09#3"
+      "days": 3,
+      "track": "12-13#3 -> 12-14#3 -> 12-15#2"
     },
     {
       "repo": "twobirdsfly/Hentai-Park",
+      "days": 3,
+      "track": "12-13#1 -> 12-14#1 -> 12-15#1"
+    },
+    {
+      "repo": "XiaomingX/ai-money-maker-handbook",
       "days": 2,
-      "track": "12-13#1 -> 12-14#1"
+      "track": "12-11#3 -> 12-12#2"
     }
   ]
 }
