@@ -1,149 +1,150 @@
 {
-  "date": "2026-12-15",
-  "generatedAt": "2026-12-15T08:00:57.420537+08:00",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T08:04:13.583995+08:00",
   "source": "https://github.com/trending?since=daily",
   "tags": [
-    "Dev Tool",
-    "Client",
-    "Privacy",
     "AI Agent",
-    "Video"
+    "Dev Tool",
+    "视频渲染",
+    "Consumer App",
+    "内容聚合",
+    "隐私控制"
   ],
-  "observation": "今日三条里两条属 agent 侧工具链：context-mode 把代理的工具输出压进本地沙箱与索引，hyperframes 把 HTML 交给代理渲染成确定性 MP4，共同点是把重活留在本机、靠成熟 README 与高频发版扩张；差异在治理——hyperframes 由 HeyGen 组织主导、Apache-2.0、近 30 天 PR 2,484，context-mode 个人维护、仓库许可标 NOASSERTION 且 PR 合入为 0。第三名成人内容聚合客户端靠题材破圈，日增 3,377、占比 22.67% 换手最高，但发版仍停在 12-05。三者都需沙箱隔离与人审，热度不等于工程质量。",
+  "observation": "三个项目同日上榜的共同点是 agent 化与工具编排外溢：HyperFrames 把 HTML 动画渲染封装成可被 Claude Code 调用的 skills，Decepticon 把侦察、浏览器与逆向工具串成红队流水线，Hentai-Park 则是面向个人的资源聚合客户端、并非 agent。差异在治理成熟度：HeyGen 以组织账号、Apache-2.0、日更 release 和 10 万星基数构成最完整信号；Decepticon 升温斜率最陡、日增 601→1685，但发布版仍停在 10 月底，主分支与 release 落差最大；Hentai-Park 换手率最高却由题材驱动，安装说明仍不明确。三者都应把目标范围、权限与人工复核写进流程。",
   "projects": [
     {
       "rank": 1,
-      "repo": "twobirdsfly/Hentai-Park",
-      "url": "https://github.com/twobirdsfly/Hentai-Park",
-      "tags": [
-        "Dev Tool",
-        "Client",
-        "Privacy"
-      ],
-      "tagsCn": [
-        "Dev Tool",
-        "Client",
-        "隐私"
-      ],
-      "tagline": "跨站聚合成人图集视频音声小说，支持追更与离线下载",
-      "starsToday": 3377,
-      "totalStars": 14898,
-      "starTodayRatio": 22.67,
-      "rankingStatus": "连续 3 次日报 TOP3",
-      "rankingTrack": "12-13#1 -> 12-14#1 -> 12-15#1",
-      "activity": "1 天前有提交",
-      "license": "AGPL-3.0",
-      "maintainer": "个人项目；官方性未见强信号",
-      "positioning": "面向能自备站点登录、代理与年龄确认环境的成年 Android 个人用户：把散落在多站点的小说、图集、视频、音声与游戏统一检索、追更和离线管理。边界清晰——不托管内容，权限与内容归原站；各端无自动同步，仅 Android 手机版经真机打磨，桌面、平板与 iOS 仍是原型。",
-      "whyWatch": "今日 3,377 星、占总星 22.67%，绝对增量与换手率均为榜内最高，属题材驱动热度；1 天前有提交，open issues 17、近 30 天 issue 更新 79、PR 更新 36，反馈消化看上去在加快。反向信号：README 仍为中等且安装说明不明显，无独立文档站，release 停在 v0.15.6（12-05），工程成熟度明显弱于话题度。",
-      "changedSinceLast": "上次记录为 2026-12-13 第 1 名：日增 1,646→3,377、占比 14.19%→22.67%，总星约 1.49 万；open issues 35→17 明显回落，近 30 天 issue 67→79、PR 31→36；但 release 仍停 v0.15.6（12-05）连续未更新，README 3,215 字符与“仅 Android 手机版可用”的平台说明未变。",
-      "suitableFor": "适合主要用 Android 手机、愿意自行处理站点登录、代理与年龄确认的成年个人用户，用来做跨站检索、追更与离线备份；也能接受各端数据不互通、桌面与 iOS 粗糙、部分站点需手动验证的情况。",
-      "notSuitableFor": "不适合未成年人或所在地区法律禁止此类内容的用户；也不适合需要内容托管、多端同步、企业合规审计或稳定客服的团队。iOS 需自行签名安装，macOS 暂无发布包，平板与桌面布局仍在验证。",
-      "risk": "内容来自第三方站点，版权与地区合法性由使用者承担，AGPL-3.0 与“不托管内容”声明不构成合规背书；第三方插件未经审核；应用锁、无痕与防截屏仅是本机功能，手动登录时密码与 Cookie 仍可能被旁观；备份文件未加密且可能携带登录态，删除前需确认范围。",
-      "bestPractice": "在隔离的备用机上以无痕模式只做个人检索与离线阅读：默认开启应用锁与封面模糊，站点登录使用一次性凭据，导出备份前先确认是否勾选 Cookie；不用于批量抓取、镜像或二次分发，也不装来源不明的第三方插件。",
-      "trialPlan": {
-        "install": "仅从官方 releases 页下载 Android arm64-v8a APK，核对 v0.15.6 与签名指纹，先装在备用机或模拟器。",
-        "pilot": "选 3~5 个常用站点各跑一轮搜索、收藏、追更与离线下载，记录是否触发年龄确认或站点验证。",
-        "evaluation": "看崩溃率、登录成功率、离线文件完整性与应用锁/防截屏是否真生效；对比 open issues 变化。",
-        "exit": "若出现内容合法性疑虑、登录态泄漏或连续崩溃，立即停用并清理本机下载与备份文件。"
-      },
-      "signals": {
-        "recentCommit": "2026-12-14",
-        "issuesUpdated30d": 79,
-        "prsUpdated30d": 36,
-        "latestRelease": "v0.15.6（2026-12-05）",
-        "readmeMaturity": "中等",
-        "readmeSignals": "3,215 字符 / 8 个标题 / 安装说明不明显 / 有 Demo/示例 / 有文档入口"
-      }
-    },
-    {
-      "rank": 2,
-      "repo": "mksglu/context-mode",
-      "url": "https://github.com/mksglu/context-mode",
-      "tags": [
-        "AI Agent",
-        "Dev Tool",
-        "Privacy"
-      ],
-      "tagsCn": [
-        "AI Agent",
-        "Dev Tool",
-        "隐私"
-      ],
-      "tagline": "把工具输出留在本地沙箱与索引，代理只按需检索片段",
-      "starsToday": 1527,
-      "totalStars": 40295,
-      "starTodayRatio": 3.79,
-      "rankingStatus": "连续 3 次日报 TOP3",
-      "rankingTrack": "12-13#3 -> 12-14#3 -> 12-15#2",
-      "activity": "1 天前有提交",
-      "license": "NOASSERTION",
-      "maintainer": "个人项目；有主页/组织资料，可进一步核实官方性",
-      "positioning": "面向对上下文成本敏感的个人开发者与小团队：在 Claude Code、Codex、OpenCode 等十余种编码代理上，把文件读取、命令输出与网页抓取放进本地沙箱和 SQLite FTS5 索引，代理只按需取片段。边界是只管工具输出与检索，不提升模型能力，也不替代理判断该看哪段内容。",
-      "whyWatch": "今日 1,527 星、占总星 3.79%，总星跨过 4 万，属稳定升温；1 天前有提交，README 35,914 字符 / 50 个标题，安装、示例与隐私说明齐全。反向信号：个人维护，仓库元数据许可为 NOASSERTION 而 README 标 ELv2，近 30 天 PR 更新为 0，外部合入路径不明，“99% 缩减”“零遥测”均为自述需复测。",
-      "changedSinceLast": "上次记录为 2026-12-13 第 3 名：总星由约 3.9 万升至 40,295，日增 1,059→1,527、占比 2.71%→3.79% 回升；release 未再推进，仍为 v2.2.20（12-13），对比前一天连发多版节奏明显放缓；open issues 21→34 上升，近 30 天 issue 148→159，PR 更新仍为 0。",
-      "suitableFor": "适合高频跑长日志、大文件检索或多代理协作、能自行管理本地目录权限与密钥的个人开发者与小团队；也适合需要在离线或内网控制回填体积、并能接受源可用许可条款的场景。",
-      "notSuitableFor": "不适合要求 OSI 开源许可、需要企业采购合规审查或 SLA 的组织；也不适合完全不熟悉本地索引与密钥管理的用户，索引落盘后敏感数据仍需自行识别与清理。",
-      "risk": "仓库许可显示 NOASSERTION、README 标 ELv2 源可用，商用与再分发前必须读原文，不能当标准开源；免费插件与付费 Gateway 是两套主体，注意区分；“永久免费”“99% 缩减”为项目自述基准；索引与沙箱产物落在 ~/.context-mode，可能含密钥或个人信息。同时接入多个代理需核对 hooks 权限范围。",
-      "bestPractice": "在仓库副本上处理大体量日志：让沙箱执行 grep 与抓取并落库，代理只检索关键片段；收紧索引目录权限、定期清理 context.db，并用同一批小任务对照统计回填字节数与答案正确率，再决定是否扩展到其他代理。",
-      "trialPlan": {
-        "install": "先只在一个代理（如 Claude Code 或 Codex）装插件，把索引目录固定在 ~/.context-mode，确认除安装外无额外外联。",
-        "pilot": "选一个高频长输出任务（日志排查或依赖清单检索）双跑一周：一路开插件、一路原生，用同一组问题与同一模型对比。",
-        "evaluation": "记录回填字节数、上下文占用、答案正确率与耗时，并确认索引中没有敏感凭据残留。",
-        "exit": "若答案正确率下降、索引泄露敏感信息或许可条款无法满足合规，则停用并删除 context.db 与配置。"
-      },
-      "signals": {
-        "recentCommit": "2026-12-14",
-        "issuesUpdated30d": 159,
-        "prsUpdated30d": 0,
-        "latestRelease": "v2.2.20（2026-12-13）",
-        "readmeMaturity": "成熟",
-        "readmeSignals": "35,914 字符 / 50 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
-      }
-    },
-    {
-      "rank": 3,
       "repo": "heygen-com/hyperframes",
       "url": "https://github.com/heygen-com/hyperframes",
       "tags": [
         "AI Agent",
         "Dev Tool",
-        "Video"
+        "视频渲染"
       ],
       "tagsCn": [
         "AI Agent",
         "Dev Tool",
-        "Video"
+        "视频渲染"
       ],
-      "tagline": "写 HTML 渲染确定性 MP4，供编码代理与 Studio 调用",
-      "starsToday": 1514,
-      "totalStars": 104096,
-      "starTodayRatio": 1.45,
-      "rankingStatus": "非连续；上次 09-09 第1",
-      "rankingTrack": "09-09#1 -> 12-15#3",
+      "tagline": "HTML 动画直出确定性 MP4 的开源 AI 视频编辑器",
+      "starsToday": 3193,
+      "totalStars": 106677,
+      "starTodayRatio": 2.99,
+      "rankingStatus": "连续 2 次日报 TOP3",
+      "rankingTrack": "12-15#3 -> 12-16#1",
       "activity": "1 天前有提交",
       "license": "Apache-2.0",
       "maintainer": "组织/公司/社区项目（HeyGen）；有主页/组织资料，可进一步核实官方性",
-      "positioning": "面向用编码代理批量产出短视频的开发者与内容技术团队：把 HTML、CSS、JS、媒体与可寻址动画渲染成确定性 MP4，入口包括浏览器 Studio、本地 CLI、Agent skills 与托管渲染核心。边界是不做非线性剪辑与影视特效，需 Node 与 ffmpeg；开源 Apache-2.0 版与 HeyGen 托管服务的能力划分需自行核实。",
-      "whyWatch": "今日 1,514 星、仅占总星 1.45%，因总量 10.4 万而显得温和；发布 v0.10.44（12-14）、1 天前有提交，近 30 天 PR 更新 2,484、issue 更新 242，README 22,234 字符 / 33 标题，组织账号加 Apache-2.0 属三榜中治理信号最完整的一条。反向信号：open issues 升至 290，公司主导下开源与商业版路线可能分化。",
-      "changedSinceLast": "上次记录总星 47,735、release 为 v0.8.32：本次总星翻倍至 104,096，release 推进到 v0.10.44（12-14）；日增 2,627→1,514、占比 5.50%→1.45% 回落但主要是基数翻倍所致；近 30 天 PR 734→2,484、issue 103→242，open issues 87→290 积压同步上升；README 由 16,694 增至 22,234 字符。",
-      "suitableFor": "适合已在 Claude Code、Codex、Cursor 工作流里需要视频输出的教程与营销内容团队；也适合想复用 HTML/GSAP 技能做动态视觉、又要求产出可复现 MP4 的开发者，可先用本地 CLI 小范围试点。",
-      "notSuitableFor": "不适合追求影视特效、非线性剪辑或复杂音画同步的用户；也不适合缺少 Node/ffmpeg 环境与 agent 配置经验的团队；若需云端多人协作，先确认 HeyGen 托管服务条款，不要把本地渲染直接当生产交付。",
-      "risk": "渲染 HTML 与媒体本质是在本机执行不可信代码，必须放隔离沙箱；GSAP/ffmpeg 参数注入可能造成资源耗尽或远程执行；Agent 自动调用 skills 时需检查 hook 权限、依赖来源与素材版权；公司主导项目，开源版与托管/私有化能力差异需核实；AI 生成视频还需满足平台标注与广告审核要求。",
-      "bestPractice": "选一个真实营销短视频需求，让 agent 在隔离目录中用 /hyperframes 完成分镜、编写 HTML 动画并渲染 MP4；由两名人工验收文案与节奏后入库，并把渲染用 HTML、素材与 prompt 提交版本库，使内容可复现、可追责。",
+      "positioning": "面向用编码代理批量产出短视频的内容技术团队与开发者：把 HTML、CSS、GSAP 与媒体渲染成可复现 MP4，入口包括浏览器 Studio、本地 CLI 与 Agent skills。边界是不承担非线性剪辑与影视特效，需 Node 与 ffmpeg，开源 Apache-2.0 版与 HeyGen 托管版之间的能力切分仍须自行核实。",
+      "whyWatch": "今日 3,193 星、占总星 2.99%，在 10.6 万星基数上仍属高位；release 由 v0.10.44 推进到 v0.10.46，1 天前有提交，近 30 天 PR 更新 2,459、issue 240，README 22,234 字符 / 33 标题、含安装与示例，是三榜治理信号最完整的一条。反向信号：open issues 继续抬升，公司主导下开源与商业线可能分化。",
+      "changedSinceLast": "上次记录总星 104,096、release 为 v0.10.44（12-14）、open issues 290、日增 2,627 占比 1.45%；本次总星 106,677、release 推进到 v0.10.46（12-15），日增回升至 3,193、占比升至 2.99%，open issues 升至 313，PR 更新 2,484→2,459 基本持平。定位未变，仍是 agent skills 加 HTML 渲染。",
+      "suitableFor": "适合已在 Claude Code、Codex、Cursor 工作流里需要视频产出的教程、营销与知识类内容团队；也适合熟悉 HTML/GSAP、希望改字幕改节奏时只改代码不重剪的开发者，可先用本地 CLI 在隔离目录小范围试点再决定是否接托管。",
+      "notSuitableFor": "不适合需要影视级特效、非线性多轨剪辑或复杂音画同步的专业后期；也不适合没有 Node/ffmpeg 环境、缺少沙箱隔离与 agent 权限管理经验的团队；若依赖云端多人协作与 SLA，应直接核实 HeyGen 商业版条款与数据条款。",
+      "risk": "渲染 HTML 与外部媒体本质是执行不受信内容，必须在容器或低权限账号沙箱内运行，并限制 ffmpeg 参数与网络出口；agent 自动调用 skills 时需审查 hook 权限与依赖来源；素材与配音版权、AI 生成内容的平台标注与广告审核义务由使用者承担；公司主导项目，开源版与托管版功能差异需核实。",
+      "bestPractice": "选一条真实营销短视频需求，让 agent 在隔离仓库里用 HyperFrames skill 生成分镜与 HTML 动画并渲染 MP4，由两名人工验收文案、节奏与版权；把 HTML、素材、prompt 与渲染命令一并提交版本库，确保任意版本可重放、可追责。",
       "trialPlan": {
-        "install": "在 Node 18+ 与可用 ffmpeg 的隔离环境中执行 skills add 与 init，锁定版本并核对依赖来源。",
-        "pilot": "取 1 个真实需求（约 10 秒产品片头），让 agent 生成至少 2 个 HTML 版本并渲染对比。",
-        "evaluation": "看渲染耗时、内存占用、画面与字幕准确度、人工返修次数，以及 open issues 修复速度。",
-        "exit": "若沙箱外写入、素材版权不清或返修成本高于手动制作，则停止在生产链路使用该方案。"
+        "install": "在独立容器内按官方 Quickstart 安装 Node 与 ffmpeg，将 CLI/包版本固定到 v0.10.46，仅在隔离目录放样例 HTML 与授权素材，agent skill 只读挂载该项目。",
+        "pilot": "先做 2~3 支 30~60 秒样例（教程片头、产品卖点、字幕改版），记录每次渲染的输入文件、命令与耗时，对比人工剪辑的轮次。",
+        "evaluation": "评估渲染成功率与耗时、单条视频人工修改轮次、MP4 与预览一致性、依赖与网络权限是否越界，以及相对人工剪辑基线的节省比例。",
+        "exit": "若渲染结果不可复现、必须绕过沙箱运行、人工返工超过两轮，或所需功能仅在托管服务提供，则停止试点并评估迁移与锁定成本。"
       },
       "signals": {
-        "recentCommit": "2026-12-14",
-        "issuesUpdated30d": 242,
-        "prsUpdated30d": 2484,
-        "latestRelease": "v0.10.44（2026-12-14）",
+        "recentCommit": "2026-12-15",
+        "issuesUpdated30d": 240,
+        "prsUpdated30d": 2459,
+        "latestRelease": "v0.10.46（2026-12-15）",
         "readmeMaturity": "成熟",
         "readmeSignals": "22,234 字符 / 33 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
+      }
+    },
+    {
+      "rank": 2,
+      "repo": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "tags": [
+        "Consumer App",
+        "内容聚合",
+        "隐私控制"
+      ],
+      "tagsCn": [
+        "Consumer App",
+        "内容聚合",
+        "隐私控制"
+      ],
+      "tagline": "跨站成人内容聚合客户端，主打检索、追更与离线",
+      "starsToday": 2654,
+      "totalStars": 17270,
+      "starTodayRatio": 15.37,
+      "rankingStatus": "连续 4 次日报 TOP3",
+      "rankingTrack": "12-13#1 -> 12-14#1 -> 12-15#1 -> 12-16#2",
+      "activity": "1 天前有提交",
+      "license": "AGPL-3.0",
+      "maintainer": "个人项目；官方性未见强信号",
+      "positioning": "面向能自备站点登录、代理与年龄验证环境的成年个人用户，尤其是 Android 手机用户：把分散在多站点的小说、图集、视频、音声与游戏做统一检索、收藏、追更与离线下载。边界是不托管内容、不提供账号，各端无自动同步，仅 Android 手机版经真机打磨，桌面与 iOS 仍属原型验证。",
+      "whyWatch": "今日 2,654 星、占总星 15.37%，换手率仍是榜内最高，属题材驱动型爆发；1 天前有提交，近 30 天 issue 更新 92、PR 40，反馈仍在流转。反向信号：open issues 由 17 升至 33，README 仍 3,316 字符属中等、安装说明不明显，发布页稳定版仍停在 v0.15.6（12-05），工程成熟度弱于话题度。",
+      "changedSinceLast": "上次记录日增 3,377、占比 22.67%、总星约 1.49 万、open issues 17；本次日增回落至 2,654、占比 15.37%、总星 17,270，open issues 回升至 33，近 30 天 issue 79→92、PR 36→40。最值得注意的是 README 新增 v0.17.1 体验版入口与 PLATFORMS 分平台说明，而正式 release 仍标注 v0.15.6、仅 Android 手机版推荐的边界未变。",
+      "suitableFor": "适合主要用 Android 手机、能自行处理站点登录、代理与年龄确认的成年个人用户，用于跨站检索、追更提醒与离线备份；也适合愿意接受多端数据不互通、桌面与 iOS 仍粗糙、部分站点需手动验证的使用者。",
+      "notSuitableFor": "不适合未成年人或所在地区法律不允许此类内容的用户；也不适合需要内容托管、多端同步、企业合规审计或稳定客服的团队。iOS 需自行签名安装，macOS 尚无发布包，平板与桌面布局仍在验证，生产化使用风险高。",
+      "risk": "内容全部来自第三方站点，版权与地区合法性由使用者自行承担，AGPL-3.0 与“不托管内容”声明不构成合规背书；第三方插件未经审核，可能夹带窃密或注入；应用锁、无痕与防截屏只是本机功能，手动登录时密码与 Cookie 仍可能泄露；备份文件未必加密且可能携带登录态，另需注意体验版与稳定版版本号错位。",
+      "bestPractice": "在隔离备用机上以无痕模式只做个人检索与离线阅读：默认开启应用锁与封面模糊，站点登录使用一次性凭据，导出备份前先确认是否含 Cookie；不批量抓取、不镜像二次分发，也不安装来源不明的第三方插件。",
+      "trialPlan": {
+        "install": "仅从官方 releases 下载 Android arm64-v8a 的 v0.15.6 稳定版并核对签名指纹，先装在备用机或模拟器；如要试 v0.17.1 体验版，与稳定版分开安装并单独记录问题。",
+        "pilot": "选 3~5 个常用站点各跑一轮搜索、收藏、追更与离线下载，记录是否触发年龄确认、站点验证或代理失败，同时验证应用锁与防截屏是否真生效。",
+        "evaluation": "评估崩溃率、登录与验证成功率、离线文件完整性与可恢复性、各端是否如文档所述无自动同步，以及导出备份是否携带敏感登录态。",
+        "exit": "若出现登录态外泄迹象、离线文件损坏率高、目标站点频繁封禁，或无法确认内容合法性，立即卸载并清理备份、缓存与已下载文件。"
+      },
+      "signals": {
+        "recentCommit": "2026-12-15",
+        "issuesUpdated30d": 92,
+        "prsUpdated30d": 40,
+        "latestRelease": "v0.15.6（2026-12-05）",
+        "readmeMaturity": "中等",
+        "readmeSignals": "3,316 字符 / 8 个标题 / 安装说明不明显 / 有 Demo/示例 / 有文档入口"
+      }
+    },
+    {
+      "rank": 3,
+      "repo": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "tags": [
+        "Security",
+        "AI Agent",
+        "Red Team"
+      ],
+      "tagsCn": [
+        "Security",
+        "AI Agent",
+        "Red Team"
+      ],
+      "tagline": "自主红队 agent：把侦察、验证与报告串成工作流",
+      "starsToday": 1685,
+      "totalStars": 15979,
+      "starTodayRatio": 10.55,
+      "rankingStatus": "非连续；上次 12-10 第3",
+      "rankingTrack": "12-10#3 -> 12-16#3",
+      "activity": "0 天前有提交",
+      "license": "Apache-2.0",
+      "maintainer": "组织/公司/社区项目（Bitter Security）；有主页/组织资料，可进一步核实官方性",
+      "positioning": "面向持有书面授权的红队与安全测试人员：在 CLI 与自托管工作区里把侦察、信息汇总、漏洞验证与报告编排成 agent 流程，可按需调用浏览器、Ghidra、BloodHound 等工具并切换攻防模式。边界是仅限授权目标，项目正整体迁移到 Rust、桌面端未完成，输出只是候选线索，不替代人工复现与合规判定。",
+      "whyWatch": "今日 1,685 星、占总星 10.55%，较上次 601 星/6.06% 明显提速，是榜内升温斜率最陡的一条；0 天前仍有提交，近 30 天 PR 更新 156、issue 43，README 13,728 字符 / 19 标题含安装、示例与自托管工作区预览。反向信号：最新 release 仍是 2026-10-28 的 v2.2.2，主分支与发布版落差大。",
+      "changedSinceLast": "上次记录日增 601、占比 6.06%、总星约 9.9k、open issues 25、近 30 天 PR 312/issue 27；本次日增升至 1,685、占比 10.55%、总星 15,979，open issues 升至 48，PR 更新回落至 156、issue 升至 43，最近提交由 12-09 变为当天，release 仍停在 v2.2.2。热度更快但未消化 issue 同步增加。",
+      "suitableFor": "持有明确书面授权范围、希望把重复侦察与初步验证自动化的红队与内部安全团队；已在用 LangGraph 与 LLM 编排、想补攻防 agent 能力的安全工程师；以及做防御验证并愿意全程留痕、逐条人工复核的紫队评估者。",
+      "notSuitableFor": "没有授权书就想对线上资产跑扫描的个人；把 agent 输出直接当作漏洞结论、不做人工复现的团队；需要稳定商业支持与长期维护承诺的生产采购；以及必须满足等保、取证与责任主体要求的机构场景。",
+      "risk": "双用途工具，误用即涉违法：必须在书面授权内限定目标清单与时间窗，全程录屏留痕并设人工闸门；自主 agent 可能触发破坏性动作，需网络隔离与一次性凭据；组织账号但 README 以个人口吻描述，官方性与后续维护需核实；Rust 重写期间发布版与文档可能不一致，自托管工作区镜像需核对来源。",
+      "bestPractice": "在隔离靶场或被测系统的授权副本中，只用 Decepticon 跑“侦察—信息汇总—低风险验证”，关闭 exploit 与 C2 类技能，产出候选问题清单交人工复现后再决定是否进入正式流程，并归档命令、目标范围与时间窗口。",
+      "trialPlan": {
+        "install": "在隔离测试网专用主机按官方 Docker Compose 启动，锁定 v2.2.2 镜像标签，配置独立模型 Key 与只读目标清单，默认路由不对外网段开放。",
+        "pilot": "仅对靶场或授权副本运行侦察与信息收集，观察 agent 的计划与工具调用是否越界，逐条核对调用目标地址与日志完整性。",
+        "evaluation": "统计有效发现数、误报率、越界访问尝试次数、日志与录屏完整度、人工复现耗时，并与纯人工流程做同靶标对照。",
+        "exit": "一旦出现越界目标访问、无法完整留痕、破坏性动作，或发现质量低于人工基线，立即停机断网并清理靶场环境与临时凭据。"
+      },
+      "signals": {
+        "recentCommit": "2026-12-16",
+        "issuesUpdated30d": 43,
+        "prsUpdated30d": 156,
+        "latestRelease": "v2.2.2（2026-10-28）",
+        "readmeMaturity": "成熟",
+        "readmeSignals": "13,728 字符 / 19 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
       }
     }
   ]

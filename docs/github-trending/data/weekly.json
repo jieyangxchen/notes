@@ -1,7 +1,20 @@
 {
-  "generatedAt": "2026-12-15T08:00:57.420537+08:00",
-  "window": "2026-12-09..2026-12-15",
+  "generatedAt": "2026-12-16T08:04:13.583995+08:00",
+  "window": "2026-12-10..2026-12-16",
   "topProjects": [
+    {
+      "repo": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "tagsCn": [
+        "Consumer App",
+        "内容聚合",
+        "隐私控制"
+      ],
+      "appearances": 4,
+      "bestRank": 1,
+      "latestDate": "2026-12-16",
+      "judgement": "近 7 次记录中出现 4 次，最佳排名第 1，适合优先复盘详情。"
+    },
     {
       "repo": "hindsightai/hindsight",
       "url": "https://github.com/hindsightai/hindsight",
@@ -13,32 +26,6 @@
       "appearances": 3,
       "bestRank": 1,
       "latestDate": "2026-12-12",
-      "judgement": "近 7 次记录中出现 3 次，最佳排名第 1，适合优先复盘详情。"
-    },
-    {
-      "repo": "magnitudedev/magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "tagsCn": [
-        "本地推理",
-        "Dev Tool",
-        "AI Agent"
-      ],
-      "appearances": 3,
-      "bestRank": 1,
-      "latestDate": "2026-12-11",
-      "judgement": "近 7 次记录中出现 3 次，最佳排名第 1，适合优先复盘详情。"
-    },
-    {
-      "repo": "twobirdsfly/Hentai-Park",
-      "url": "https://github.com/twobirdsfly/Hentai-Park",
-      "tagsCn": [
-        "Dev Tool",
-        "Client",
-        "隐私"
-      ],
-      "appearances": 3,
-      "bestRank": 1,
-      "latestDate": "2026-12-15",
       "judgement": "近 7 次记录中出现 3 次，最佳排名第 1，适合优先复盘详情。"
     },
     {
@@ -55,29 +42,42 @@
       "judgement": "近 7 次记录中出现 3 次，最佳排名第 2，适合优先复盘详情。"
     },
     {
-      "repo": "XiaomingX/ai-money-maker-handbook",
-      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "repo": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
       "tagsCn": [
-        "金融",
-        "Content",
-        "Awesome List"
+        "AI Agent",
+        "Dev Tool",
+        "视频渲染"
       ],
       "appearances": 2,
-      "bestRank": 2,
-      "latestDate": "2026-12-12",
-      "judgement": "近 7 次记录中出现 2 次，最佳排名第 2，适合优先复盘详情。"
+      "bestRank": 1,
+      "latestDate": "2026-12-16",
+      "judgement": "近 7 次记录中出现 2 次，最佳排名第 1，适合优先复盘详情。"
+    },
+    {
+      "repo": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "tagsCn": [
+        "本地推理",
+        "Dev Tool",
+        "AI Agent"
+      ],
+      "appearances": 2,
+      "bestRank": 1,
+      "latestDate": "2026-12-11",
+      "judgement": "近 7 次记录中出现 2 次，最佳排名第 1，适合优先复盘详情。"
     }
   ],
   "streaks": [
     {
+      "repo": "twobirdsfly/Hentai-Park",
+      "days": 4,
+      "track": "12-13#1 -> 12-14#1 -> 12-15#1 -> 12-16#2"
+    },
+    {
       "repo": "hindsightai/hindsight",
       "days": 3,
       "track": "12-10#2 -> 12-11#1 -> 12-12#3"
-    },
-    {
-      "repo": "magnitudedev/magnitude",
-      "days": 3,
-      "track": "12-09#2 -> 12-10#1 -> 12-11#2"
     },
     {
       "repo": "mksglu/context-mode",
@@ -85,14 +85,19 @@
       "track": "12-13#3 -> 12-14#3 -> 12-15#2"
     },
     {
-      "repo": "twobirdsfly/Hentai-Park",
-      "days": 3,
-      "track": "12-13#1 -> 12-14#1 -> 12-15#1"
-    },
-    {
       "repo": "XiaomingX/ai-money-maker-handbook",
       "days": 2,
       "track": "12-11#3 -> 12-12#2"
+    },
+    {
+      "repo": "heygen-com/hyperframes",
+      "days": 2,
+      "track": "12-15#3 -> 12-16#1"
+    },
+    {
+      "repo": "magnitudedev/magnitude",
+      "days": 2,
+      "track": "12-10#1 -> 12-11#2"
     }
   ]
 }

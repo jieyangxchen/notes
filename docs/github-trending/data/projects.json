@@ -1,17 +1,41 @@
 {
-  "generatedAt": "2026-12-15T08:00:57.420537+08:00",
+  "generatedAt": "2026-12-16T08:04:13.583995+08:00",
   "projects": [
+    {
+      "repo": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "latestDate": "2026-12-16",
+      "latestRank": 1,
+      "tagsCn": [
+        "AI Agent",
+        "Dev Tool",
+        "视频渲染"
+      ],
+      "lastTagline": "HTML 动画直出确定性 MP4 的开源 AI 视频编辑器"
+    },
     {
       "repo": "twobirdsfly/Hentai-Park",
       "url": "https://github.com/twobirdsfly/Hentai-Park",
-      "latestDate": "2026-12-15",
-      "latestRank": 1,
+      "latestDate": "2026-12-16",
+      "latestRank": 2,
       "tagsCn": [
-        "Dev Tool",
-        "Client",
-        "隐私"
+        "Consumer App",
+        "内容聚合",
+        "隐私控制"
       ],
-      "lastTagline": "跨站聚合成人图集视频音声小说，支持追更与离线下载"
+      "lastTagline": "跨站成人内容聚合客户端，主打检索、追更与离线"
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "latestDate": "2026-12-16",
+      "latestRank": 3,
+      "tagsCn": [
+        "Security",
+        "AI Agent",
+        "Red Team"
+      ],
+      "lastTagline": "自主红队 agent：把侦察、验证与报告串成工作流"
     },
     {
       "repo": "mksglu/context-mode",
@@ -24,18 +48,6 @@
         "隐私"
       ],
       "lastTagline": "把工具输出留在本地沙箱与索引，代理只按需检索片段"
-    },
-    {
-      "repo": "heygen-com/hyperframes",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "latestDate": "2026-12-15",
-      "latestRank": 3,
-      "tagsCn": [
-        "AI Agent",
-        "Dev Tool",
-        "Video"
-      ],
-      "lastTagline": "写 HTML 渲染确定性 MP4，供编码代理与 Studio 调用"
     },
     {
       "repo": "DietrichGebert/ponytail",
@@ -110,18 +122,6 @@
         "AI Agent"
       ],
       "lastTagline": "把模型权重分摊到 GPU、内存与 SSD 的本地推理引擎"
-    },
-    {
-      "repo": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "latestDate": "2026-12-10",
-      "latestRank": 3,
-      "tagsCn": [
-        "Security",
-        "AI Agent",
-        "Pentest"
-      ],
-      "lastTagline": "面向红队的自主渗透 agent：命令行编排侦察、验证与报告"
     },
     {
       "repo": "RinDig/icm-architect",
