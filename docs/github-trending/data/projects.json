@@ -1,17 +1,41 @@
 {
-  "generatedAt": "2026-12-16T08:04:13.583995+08:00",
+  "generatedAt": "2026-12-17T08:00:43.164976+08:00",
   "projects": [
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "latestDate": "2026-12-17",
+      "latestRank": 1,
+      "tagsCn": [
+        "Security",
+        "AI Agent",
+        "Red Team"
+      ],
+      "lastTagline": "把红队侦察与低风险验证编排成代理流程的命令行工具"
+    },
     {
       "repo": "heygen-com/hyperframes",
       "url": "https://github.com/heygen-com/hyperframes",
-      "latestDate": "2026-12-16",
-      "latestRank": 1,
+      "latestDate": "2026-12-17",
+      "latestRank": 2,
+      "tagsCn": [
+        "AI Agent",
+        "AI Video",
+        "Dev Tool"
+      ],
+      "lastTagline": "用 HTML 写动画、交给编码代理渲染成 MP4 的开源视频编辑框架"
+    },
+    {
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "latestDate": "2026-12-17",
+      "latestRank": 3,
       "tagsCn": [
         "AI Agent",
         "Dev Tool",
-        "视频渲染"
+        "Prompt"
       ],
-      "lastTagline": "HTML 动画直出确定性 MP4 的开源 AI 视频编辑器"
+      "lastTagline": "把需求澄清与任务拆解沉淀为可审阅技能文件的代理工作流"
     },
     {
       "repo": "twobirdsfly/Hentai-Park",
@@ -24,18 +48,6 @@
         "隐私控制"
       ],
       "lastTagline": "跨站成人内容聚合客户端，主打检索、追更与离线"
-    },
-    {
-      "repo": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "latestDate": "2026-12-16",
-      "latestRank": 3,
-      "tagsCn": [
-        "Security",
-        "AI Agent",
-        "Red Team"
-      ],
-      "lastTagline": "自主红队 agent：把侦察、验证与报告串成工作流"
     },
     {
       "repo": "mksglu/context-mode",
@@ -184,19 +196,6 @@
         "Resource"
       ],
       "lastTagline": "把品牌设计规范写成 DESIGN.md，供编码 agent 直接读取生成 UI"
-    },
-    {
-      "repo": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
-      "latestDate": "2026-12-06",
-      "latestRank": 2,
-      "tagsCn": [
-        "AI Agent",
-        "Dev Tool",
-        "Workflow",
-        "Prompt"
-      ],
-      "lastTagline": "把需求澄清与任务拆分写成小份技能文件，供编码代理按需组合调用"
     },
     {
       "repo": "andrewyng/openworker",
