@@ -1,17 +1,41 @@
 {
-  "generatedAt": "2026-12-17T08:00:43.164976+08:00",
+  "generatedAt": "2026-12-18T08:01:18.211828+08:00",
   "projects": [
     {
       "repo": "BitterSecurity/Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
-      "latestDate": "2026-12-17",
+      "latestDate": "2026-12-18",
       "latestRank": 1,
       "tagsCn": [
         "Security",
         "AI Agent",
         "Red Team"
       ],
-      "lastTagline": "把红队侦察与低风险验证编排成代理流程的命令行工具"
+      "lastTagline": "授权红队可用的自主侦察代理，输出候选线索而不代替人工复现"
+    },
+    {
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "latestDate": "2026-12-18",
+      "latestRank": 2,
+      "tagsCn": [
+        "AI Agent",
+        "Dev Tool",
+        "Prompt"
+      ],
+      "lastTagline": "可组合的小颗粒代理技能文件，替代重型流程框架并保留掌控权"
+    },
+    {
+      "repo": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "latestDate": "2026-12-18",
+      "latestRank": 3,
+      "tagsCn": [
+        "AI Agent",
+        "Dev Tool",
+        "Docs"
+      ],
+      "lastTagline": "Claude Code 子代理、命令、技能与钩子的实践与实现对照合集"
     },
     {
       "repo": "heygen-com/hyperframes",
@@ -24,18 +48,6 @@
         "Dev Tool"
       ],
       "lastTagline": "用 HTML 写动画、交给编码代理渲染成 MP4 的开源视频编辑框架"
-    },
-    {
-      "repo": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
-      "latestDate": "2026-12-17",
-      "latestRank": 3,
-      "tagsCn": [
-        "AI Agent",
-        "Dev Tool",
-        "Prompt"
-      ],
-      "lastTagline": "把需求澄清与任务拆解沉淀为可审阅技能文件的代理工作流"
     },
     {
       "repo": "twobirdsfly/Hentai-Park",

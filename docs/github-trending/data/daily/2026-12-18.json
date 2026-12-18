@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T08:01:18.211828+08:00",
+  "source": "https://github.com/trending?since=daily",
+  "tags": [
+    "Security",
+    "AI Agent",
+    "Red Team",
+    "Dev Tool",
+    "Prompt",
+    "Docs"
+  ],
+  "observation": "今日 TOP3 的叙事趋同：三个项目都围绕 AI 代理工作流，输出物以提示词、文档与代理脚本为主，而不是重型软件。差异在于 Decepticon 是唯一具备执行能力的双用途安全代理，7.41% 的日增占比最高，但正从此前 14.61% 的日增占比回落，且 release 仍停在 v2.2.2；mattpocock/skills 靠 0.38% 的较小日增占比，在 35 万星基数上继续回热，open issues 仍多但略有清理；shanraisshan 的 Claude Code 实践合集新进榜，README 近 5.7 万字符，却没有 release，issue 响应也很低。共同风险是热度先行，质量与治理滞后。",
+  "projects": [
+    {
+      "rank": 1,
+      "repo": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "tags": [
+        "Security",
+        "AI Agent",
+        "Red Team"
+      ],
+      "tagsCn": [
+        "Security",
+        "AI Agent",
+        "Red Team"
+      ],
+      "tagline": "授权红队可用的自主侦察代理，输出候选线索而不代替人工复现",
+      "starsToday": 1419,
+      "totalStars": 19155,
+      "starTodayRatio": 7.41,
+      "rankingStatus": "连续 3 次日报 TOP3",
+      "rankingTrack": "12-16#3 -> 12-17#1 -> 12-18#1",
+      "activity": "1 天前有提交",
+      "license": "Apache-2.0",
+      "maintainer": "组织/公司/社区项目（Bitter Security）；有主页/组织资料，可进一步核实官方性",
+      "positioning": "面向持有书面授权的红队与内部安全团队：用 LangGraph 把侦察、信息汇总、低风险验证与报告串成可留痕的代理流程；能力边界是只产出候选线索，不替代人工复现与合规判定，Rust 运行时仍为源码预览，桌面端与自托管工作区不在当前开源安装包内。",
+      "whyWatch": "今日新增 1,419 星、占总星 7.41%，仍是榜内日增占比最高的项目之一；1 天前有提交，近 30 天 PR 更新 358、issue 更新 71，open issues 从 91 降到 85，README 扩到 13,634 字符。反向信号是 release 仍停在 v2.2.2（10-28），主分支与发布版落的差距尚未缩小。",
+      "changedSinceLast": "上次记录为 2026-12-16 第 3 名，日增 2,614、占比 14.61%、总星 17,896；本次日增回落至 1,419、占比 7.41%、总星升至 19,155，属高速增长后的自然降温。同时 open issues 由 91 降至 85、PR 更新由 265 升至 358，积压略有消化，但 release 仍未更新。",
+      "suitableFor": "持有明确书面授权、想把重复侦察与初步信息汇总自动化的红队与内部安全团队；已在用 LangGraph/LLM 编排、需要补攻防代理能力的安全工程师；要求全程留痕、逐条人工复核并配隔离靶场的紫队评估者。",
+      "notSuitableFor": "无授权即扫描线上资产的个人；把代理输出直接当漏洞结论的团队；需要商业 SLA 与长期维护承诺的生产采购；必须满足等保、取证与明确责任主体，却缺少隔离环境和审计能力的组织。",
+      "risk": "双用途工具，越权即涉违法：须在书面授权内限定目标清单与时间窗，全程录屏留痕并设人工确认闸门；自主代理可能触发破坏性动作，需网络隔离与一次性凭据；release 停在 v2.2.2 而主分支活跃，镜像来源与 Apache-2.0 许可合规需自行核对，浏览器等工具调用限定授权域名。",
+      "bestPractice": "在隔离靶场或被授权系统的副本中只跑侦察、信息汇总与低风险验证，关闭 exploit 与 C2 类技能，产出候选问题清单交人工复现后再决定是否进入正式流程，并归档命令、目标范围与时间窗口等证据。",
+      "trialPlan": {
+        "install": "在隔离测试网的专用主机上按官方 Docker Compose 流程安装 v2.2.2，核对镜像来源与 Apache-2.0 许可，只授予测试网段凭据，不接入生产账号或真实外部目标。",
+        "pilot": "选 5–10 个授权靶标跑两周，只用侦察与信息汇总类技能，关闭 exploit、C2 与自更新能力，每个高风险动作前设人工确认闸门并全程录屏。",
+        "evaluation": "看候选线索的人工复核命中率、误报与噪声量、单轮耗时、需人工接管的次数，以及 open issues 与 release 停滞是否明显影响日常使用。",
+        "exit": "出现越权触碰非授权资产、代理执行未确认的破坏性动作、镜像或许可证无法核实，或连续两轮人工复核命中率低于内部阈值，即下线停用。"
+      },
+      "signals": {
+        "recentCommit": "2026-12-17",
+        "issuesUpdated30d": 71,
+        "prsUpdated30d": 358,
+        "latestRelease": "v2.2.2（2026-10-28）",
+        "readmeMaturity": "成熟",
+        "readmeSignals": "13,634 字符 / 18 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
+      }
+    },
+    {
+      "rank": 2,
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "tags": [
+        "AI Agent",
+        "Dev Tool",
+        "Prompt"
+      ],
+      "tagsCn": [
+        "AI Agent",
+        "Dev Tool",
+        "Prompt"
+      ],
+      "tagline": "可组合的小颗粒代理技能文件，替代重型流程框架并保留掌控权",
+      "starsToday": 1347,
+      "totalStars": 350822,
+      "starTodayRatio": 0.38,
+      "rankingStatus": "连续 2 次日报 TOP3",
+      "rankingTrack": "12-17#3 -> 12-18#2",
+      "activity": "1 天前有提交",
+      "license": "MIT",
+      "maintainer": "个人项目（维护者资料公司：AI Hero）；有主页/组织资料，可进一步核实官方性",
+      "positioning": "写给已在 Claude Code、Codex、Copilot、Gemini CLI 做真实工程的团队：用一小套可组合、可改造、可版本化的技能文件替代重型流程框架，流程控制权留在自己手里；能力边界是这些文件本质为提示词，不含执行引擎与强制门禁，效果取决于模型遵循度，不支持 skill/plugin 的代理无法使用。",
+      "whyWatch": "今日新增 1,347 星、占比 0.38%，在约 35.08 万星基数上属老项目回热；1 天前有提交，近 30 天 issue 更新 167、PR 更新 74，README 14,862 字符含安装说明与示例，MIT 许可便于内化为自有资产。反向信号是 open issues 仍在 229 高位、release 停在 v1.3.2（10-29）且为个人维护。",
+      "changedSinceLast": "上次记录为 2026-12-06 第 2 名，日增 1,125、占比 0.33%、open issues 245、PR 更新 51；本次日增升至 1,347、占比 0.38%、总星约 35.08 万，open issues 降至 229、PR 更新升至 74，issue 更新仍为 167。热度继续小幅抬升，但版本节奏没有变化。",
+      "suitableFor": "已有代理工作流、在 git 中管理规范并设有 code review 的团队；愿意逐条审计提示词、只用 2–3 个轻量技能替代重型流程的工程组；能自行完成版本锁定、权限配置与回滚机制的组织。",
+      "notSuitableFor": "期待开箱即用、无人复核的个人开发者；所用代理不支持 skill/plugin 的环境；涉密或强合规场景下外发提示词风险偏高；把个人维护仓库放在关键路径上、对响应时效有硬性要求的团队。",
+      "risk": "技能本质是提示词，仓库被污染或版本未锁定可能诱导代理执行越权命令，须从官方渠道获取并固定 commit；自更新插件与 npx skills 手动复制两条安装路径只能选一条，否则技能重复、版本混乱；个人维护且 release 停在 10-29，权限边界、人工复核与回滚方案需使用方自理。",
+      "bestPractice": "把评审通过的 2–3 个技能复制进自有仓库并固定 commit，在非关键迭代先用需求澄清技能产出结论、再让代理拆任务，改动全部走 code review，记录哪些技能真正减少了返工并定期淘汰无效项。",
+      "trialPlan": {
+        "install": "只选一条安装路径，即自更新插件或 npx skills 复制可编辑文件；安装后核对技能清单与来源，把选定版本固定到自有仓库的 commit 上。",
+        "pilot": "挑 1 个非关键迭代，只用 2–3 个技能覆盖需求澄清与任务拆解，记录每次产出与人工修改量，禁止在主干与生产分支上直接执行。",
+        "evaluation": "看需求返工次数、评审驳回率、代理尝试执行越权命令的次数、技能维护工时，以及 open issues 积压是否拖慢你提交的修复。",
+        "exit": "若出现技能重复或版本错乱、代理执行未授权命令、评审返工不降反升，或关键修复长期无人响应，即回退到固定 commit 并停用相关技能。"
+      },
+      "signals": {
+        "recentCommit": "2026-12-17",
+        "issuesUpdated30d": 167,
+        "prsUpdated30d": 74,
+        "latestRelease": "v1.3.2（2026-10-29）",
+        "readmeMaturity": "成熟",
+        "readmeSignals": "14,862 字符 / 14 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
+      }
+    },
+    {
+      "rank": 3,
+      "repo": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "tags": [
+        "AI Agent",
+        "Dev Tool",
+        "Docs"
+      ],
+      "tagsCn": [
+        "AI Agent",
+        "Dev Tool",
+        "Docs"
+      ],
+      "tagline": "Claude Code 子代理、命令、技能与钩子的实践与实现对照合集",
+      "starsToday": 1265,
+      "totalStars": 72484,
+      "starTodayRatio": 1.75,
+      "rankingStatus": "新进 TOP3",
+      "rankingTrack": "新上榜",
+      "activity": "1 天前有提交",
+      "license": "MIT",
+      "maintainer": "个人项目（维护者资料公司：disrupt.com）；有主页/组织资料，可进一步核实官方性",
+      "positioning": "写给想从氛围编程转向代理工程实践的 Claude Code 使用者：把子代理、命令、技能、钩子、MCP、设置等能力的官方文档、社区经验与可运行示例整理成对照目录，便于照抄改造；边界是文档型聚合仓库，不含可执行引擎，示例需自行核对官方文档与版本兼容性。",
+      "whyWatch": "今日新增 1,265 星、占比 1.75%，在 72,484 总星基数上属老项目回热；1 天前有提交，README 57,409 字符、21 个标题且含安装说明与示例，内容随 Claude Code 新特性持续增补。反向信号是近 30 天 issue 更新仅 5、open issues 67 长期悬置，且无任何公开 release。",
+      "changedSinceLast": "今日新进 TOP3，暂无昨日同榜对比；首日信号是 72,484 总星基数上日增 1,265、占比 1.75%，README 内标注更新于 2026-12-16，属内容驱动而非工程质量驱动。后续需观察是否补 release、版本策略，以及 issue 积压是否开始清理。",
+      "suitableFor": "正在用 Claude Code 搭子代理、命令、技能与钩子体系，并希望对照官方文档快速落地的工程团队；需要体系化梳理代理能力清单、给团队做内部培训或制定规范的平台与技术负责人。",
+      "notSuitableFor": "不用 Claude Code 或只用其他代理、示例难以迁移的团队；期待开箱即用软件包与版本发布说明的使用者；需要明确维护承诺、响应 SLA 或强合规审计依据的生产采购方。",
+      "risk": "内容多为整理他人推文与官方文档的合集，可能与官方文档漂移，示例须逐条回到官方文档核对并做审计；无公开 release 与版本号策略，近 30 天 issue 更新仅 5、open issues 67，问题易长期无人回应；个人账号维护、主页指向个人社交链接，采用前应冻结副本并配人工复核。",
+      "bestPractice": "选 1–2 个最贴近自身流程的章节（如子代理与钩子），把示例复制进沙箱仓库并按官方文档逐行核对后小范围试用，只保留评审通过的能力，把结论沉淀为团队自有规范，不直接引用该仓库作为权威依据。",
+      "trialPlan": {
+        "install": "无需安装可执行依赖；克隆仓库并记录当前 commit，把要参考的章节复制到内部文档，同时打开 Claude Code 官方文档作为对照基准。",
+        "pilot": "在沙箱仓库选一个章节（如子代理或钩子）落地，只影响一个非关键分支，示例命令先以只读方式试跑，全程保留变更前后的对比记录。",
+        "evaluation": "看示例与官方文档的一致率、落地后的返工与误配次数、团队查阅与维护成本，以及 issue 长期无响应对依赖决策的影响。",
+        "exit": "若示例与官方文档不一致且长期未修正、open issues 持续无人回应，或仓库更新节奏明显跟不上 Claude Code 版本变化，即改用官方文档加自建规范。"
+      },
+      "signals": {
+        "recentCommit": "2026-12-17",
+        "issuesUpdated30d": 5,
+        "prsUpdated30d": 35,
+        "latestRelease": "暂无公开 release",
+        "readmeMaturity": "成熟",
+        "readmeSignals": "57,409 字符 / 21 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
+      }
+    }
+  ]
+}

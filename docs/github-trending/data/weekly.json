@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T08:00:43.164976+08:00",
-  "window": "2026-12-11..2026-12-17",
+  "generatedAt": "2026-12-18T08:01:18.211828+08:00",
+  "window": "2026-12-12..2026-12-18",
   "topProjects": [
     {
       "repo": "twobirdsfly/Hentai-Park",
@@ -14,6 +14,19 @@
       "bestRank": 1,
       "latestDate": "2026-12-16",
       "judgement": "近 7 次记录中出现 4 次，最佳排名第 1，适合优先复盘详情。"
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "tagsCn": [
+        "Security",
+        "AI Agent",
+        "Red Team"
+      ],
+      "appearances": 3,
+      "bestRank": 1,
+      "latestDate": "2026-12-18",
+      "judgement": "近 7 次记录中出现 3 次，最佳排名第 1，适合优先复盘详情。"
     },
     {
       "repo": "heygen-com/hyperframes",
@@ -42,30 +55,17 @@
       "judgement": "近 7 次记录中出现 3 次，最佳排名第 2，适合优先复盘详情。"
     },
     {
-      "repo": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "tagsCn": [
-        "Security",
-        "AI Agent",
-        "Red Team"
-      ],
-      "appearances": 2,
-      "bestRank": 1,
-      "latestDate": "2026-12-17",
-      "judgement": "近 7 次记录中出现 2 次，最佳排名第 1，适合优先复盘详情。"
-    },
-    {
-      "repo": "hindsightai/hindsight",
-      "url": "https://github.com/hindsightai/hindsight",
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
       "tagsCn": [
         "AI Agent",
-        "学术研究",
-        "记忆"
+        "Dev Tool",
+        "Prompt"
       ],
       "appearances": 2,
-      "bestRank": 1,
-      "latestDate": "2026-12-12",
-      "judgement": "近 7 次记录中出现 2 次，最佳排名第 1，适合优先复盘详情。"
+      "bestRank": 2,
+      "latestDate": "2026-12-18",
+      "judgement": "近 7 次记录中出现 2 次，最佳排名第 2，适合优先复盘详情。"
     }
   ],
   "streaks": [
@@ -73,6 +73,11 @@
       "repo": "twobirdsfly/Hentai-Park",
       "days": 4,
       "track": "12-13#1 -> 12-14#1 -> 12-15#1 -> 12-16#2"
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "days": 3,
+      "track": "12-16#3 -> 12-17#1 -> 12-18#1"
     },
     {
       "repo": "heygen-com/hyperframes",
@@ -85,19 +90,9 @@
       "track": "12-13#3 -> 12-14#3 -> 12-15#2"
     },
     {
-      "repo": "BitterSecurity/Decepticon",
+      "repo": "mattpocock/skills",
       "days": 2,
-      "track": "12-16#3 -> 12-17#1"
-    },
-    {
-      "repo": "XiaomingX/ai-money-maker-handbook",
-      "days": 2,
-      "track": "12-11#3 -> 12-12#2"
-    },
-    {
-      "repo": "hindsightai/hindsight",
-      "days": 2,
-      "track": "12-11#1 -> 12-12#3"
+      "track": "12-17#3 -> 12-18#2"
     }
   ]
 }
