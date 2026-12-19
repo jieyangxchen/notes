@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T08:01:18.211828+08:00",
-  "window": "2026-12-12..2026-12-18",
+  "generatedAt": "2026-12-19T08:06:41.336423+08:00",
+  "window": "2026-12-13..2026-12-19",
   "topProjects": [
     {
       "repo": "twobirdsfly/Hentai-Park",
@@ -42,6 +42,19 @@
       "judgement": "近 7 次记录中出现 3 次，最佳排名第 1，适合优先复盘详情。"
     },
     {
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "tagsCn": [
+        "AI Agent",
+        "Dev Tool",
+        "Skills"
+      ],
+      "appearances": 3,
+      "bestRank": 1,
+      "latestDate": "2026-12-19",
+      "judgement": "近 7 次记录中出现 3 次，最佳排名第 1，适合优先复盘详情。"
+    },
+    {
       "repo": "mksglu/context-mode",
       "url": "https://github.com/mksglu/context-mode",
       "tagsCn": [
@@ -53,19 +66,6 @@
       "bestRank": 2,
       "latestDate": "2026-12-15",
       "judgement": "近 7 次记录中出现 3 次，最佳排名第 2，适合优先复盘详情。"
-    },
-    {
-      "repo": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
-      "tagsCn": [
-        "AI Agent",
-        "Dev Tool",
-        "Prompt"
-      ],
-      "appearances": 2,
-      "bestRank": 2,
-      "latestDate": "2026-12-18",
-      "judgement": "近 7 次记录中出现 2 次，最佳排名第 2，适合优先复盘详情。"
     }
   ],
   "streaks": [
@@ -85,14 +85,19 @@
       "track": "12-15#3 -> 12-16#1 -> 12-17#2"
     },
     {
+      "repo": "mattpocock/skills",
+      "days": 3,
+      "track": "12-17#3 -> 12-18#2 -> 12-19#1"
+    },
+    {
       "repo": "mksglu/context-mode",
       "days": 3,
       "track": "12-13#3 -> 12-14#3 -> 12-15#2"
     },
     {
-      "repo": "mattpocock/skills",
+      "repo": "shanraisshan/claude-code-best-practice",
       "days": 2,
-      "track": "12-17#3 -> 12-18#2"
+      "track": "12-18#3 -> 12-19#2"
     }
   ]
 }

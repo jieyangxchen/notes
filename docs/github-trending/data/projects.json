@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-18T08:01:18.211828+08:00",
+  "generatedAt": "2026-12-19T08:06:41.336423+08:00",
   "projects": [
+    {
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "latestDate": "2026-12-19",
+      "latestRank": 1,
+      "tagsCn": [
+        "AI Agent",
+        "Dev Tool",
+        "Skills"
+      ],
+      "lastTagline": "可改造的代理技能文件集，覆盖需求澄清到任务拆解"
+    },
+    {
+      "repo": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "latestDate": "2026-12-19",
+      "latestRank": 2,
+      "tagsCn": [
+        "AI Agent",
+        "Dev Tool",
+        "Docs"
+      ],
+      "lastTagline": "把 Claude Code 子代理、命令、技能与钩子整理成对照目录"
+    },
+    {
+      "repo": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "latestDate": "2026-12-19",
+      "latestRank": 3,
+      "tagsCn": [
+        "AI Agent",
+        "Dev Tool",
+        "Codex"
+      ],
+      "lastTagline": "OpenAI 官方 Codex 插件示例集，含清单与 marketplace 约定"
+    },
     {
       "repo": "BitterSecurity/Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
@@ -12,30 +48,6 @@
         "Red Team"
       ],
       "lastTagline": "授权红队可用的自主侦察代理，输出候选线索而不代替人工复现"
-    },
-    {
-      "repo": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
-      "latestDate": "2026-12-18",
-      "latestRank": 2,
-      "tagsCn": [
-        "AI Agent",
-        "Dev Tool",
-        "Prompt"
-      ],
-      "lastTagline": "可组合的小颗粒代理技能文件，替代重型流程框架并保留掌控权"
-    },
-    {
-      "repo": "shanraisshan/claude-code-best-practice",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "latestDate": "2026-12-18",
-      "latestRank": 3,
-      "tagsCn": [
-        "AI Agent",
-        "Dev Tool",
-        "Docs"
-      ],
-      "lastTagline": "Claude Code 子代理、命令、技能与钩子的实践与实现对照合集"
     },
     {
       "repo": "heygen-com/hyperframes",
