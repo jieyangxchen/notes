@@ -1,149 +1,147 @@
 {
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T08:06:41.336423+08:00",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T08:04:14.618959+08:00",
   "source": "https://github.com/trending?since=daily",
   "tags": [
     "AI Agent",
     "Dev Tool",
-    "Skills",
-    "Docs",
-    "Codex"
+    "Motion Design",
+    "Local-first",
+    "Privacy"
   ],
-  "observation": "三个项目同日上榜，共同指向代理工程“配置层”的竞争：前两名都以提示词与文档形态定义 agent 工作流，一个提供可改造的技能文件，一个整理 Claude Code 最佳实践目录，都没有强制性的执行约束或检查机制；第三名 openai/plugins 转向插件清单与 marketplace 约定，由组织账号提供身份可信度，但 README 简略、无许可证与 release。差异在成熟度与来源：skills 靠 MIT 许可与高频协作维持，claude-code-best-practice 靠内容增补推动排名，plugins 靠官方身份快速获得关注。三项的共同风险是权限边界、版本锁定与人工复核都需要使用方自行处理。",
+  "observation": "今日 TOP3 全部归入 AI Agent，但各自切入点不同：cinetic 让编码代理产出可编辑的影片代码，mattpocock/skills 用轻量提示词技能回归工程流程，anarlog 把会议记录做成本地 SQLite 桌面应用。共同点是把最终产出变成用户可读、可改、可回滚的本地文件；差异在成熟度路径：cinetic 日增 1319、占比近 25% 属新项目爆发，anarlog 日增 595、占比 5.37% 靠版本迭代稳定升温，skills 在 35 万星体量上仅 0.33% 属老项目回热。星数增长速度不等于质量，权限与隐私边界仍需自行验证。",
   "projects": [
     {
       "rank": 1,
-      "repo": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
+      "repo": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
       "tags": [
         "AI Agent",
         "Dev Tool",
-        "Skills"
+        "Motion Design"
       ],
       "tagsCn": [
         "AI Agent",
         "Dev Tool",
-        "Skills"
+        "Motion Design"
       ],
-      "tagline": "可改造的代理技能文件集，覆盖需求澄清到任务拆解",
-      "starsToday": 1243,
-      "totalStars": 352023,
-      "starTodayRatio": 0.35,
-      "rankingStatus": "连续 3 次日报 TOP3",
-      "rankingTrack": "12-17#3 -> 12-18#2 -> 12-19#1",
+      "tagline": "让编码代理把发布需求写成脚本、动画并渲染成带音乐的影片代码",
+      "starsToday": 1319,
+      "totalStars": 5283,
+      "starTodayRatio": 24.97,
+      "rankingStatus": "新进 TOP3",
+      "rankingTrack": "新上榜",
+      "activity": "1 天前有提交",
+      "license": "MIT",
+      "maintainer": "个人项目；官方性未见强信号",
+      "positioning": "面向自己做产品发布、功能演示或科普短片的小团队与独立开发者：用 Codex、Claude Code 等编码代理把一句 brief 变成脚本、动画、配乐与可编辑源码，省去在剪辑软件里来回调整。边界是它输出的是 Remotion 风格的代码工程与素材，不替代品牌设计、素材版权审核与最终成片人审，也不能替你拍实景。",
+      "whyWatch": "今日新增 1,319 星、占总星 24.97%，属新项目集中增长；1 天前仍有提交，近 30 天 PR 更新 18、issue 更新仅 2、open issues 14，说明讨论刚起，协作以作者推动为主。README 5,395 字符，含安装说明、Demo 与文档入口；v3.0.0 于 12-16 发布，MIT 便于内部采用。但为个人账号项目，官方性与长期维护没有承诺。",
+      "changedSinceLast": "今日新进 TOP3，暂无昨日同榜对比",
+      "suitableFor": "需要高频产出产品发布片、功能演示与无解说科普短片的工程或增长团队；愿意写脚本、能跑 Python 与 FFmpeg、接受成片再人工审核一遍的创作者。",
+      "notSuitableFor": "需要实景拍摄、外部配音演员或严格品牌视觉规范的大型营销项目；以及对素材、字体与音乐授权零容忍、无人做终端审核的合规团队。",
+      "risk": "个人账号项目，未见官方身份或公司背书，v3 刚发布且 open issues 14，稳定性待观察；渲染依赖 Python 3.10+ 与带 libx264 的 FFmpeg，环境不齐会直接失败；自动配乐、字体与素材授权需自行确认，对外发布的宣传片必须由人定稿、署名与终审，不能让代理直接发布。",
+      "bestPractice": "先用现有产品文档做一支 15–20 秒的静音功能演示（如 README 的无声音日食示例），把 brief、生成脚本与版本记录一并固定到自有仓库的 commit；让代理只改配色、时长与文案参数，再由人审终稿，沉淀可复用的发布片模板，而不是每次从零提示。",
+      "trialPlan": {
+        "install": "二选一：通过 Codex 或 Claude Code 插件安装 Studio，或把 skills/cinetic-studio 复制进代理的 skills 目录；同时预装 Python 3.10+ 与带 libx264、ffprobe 的 FFmpeg，安装后核对版本为 v3.0.0 并固定到独立测试仓库。",
+        "pilot": "以 1080p60、20 秒以内的功能演示为试点，先渲染单帧检查配色再渲染整片；只在一支片子、一个代理上试用，输出放独立分支，不改动现有设计资源。",
+        "evaluation": "考核四项：从 brief 到可看初版的耗时、单次渲染失败率与返工轮次、成片人审通过率与可对外发布性、生成脚本的可读性与改动成本；同时记录渲染占用的本地算力。",
+        "exit": "若两次试点都需要人工重写主体动画脚本、渲染开销超过内部剪辑工时，或无法确认音乐与字体授权，即停止推广，仅保留为可选的演示片实验。"
+      },
+      "signals": {
+        "recentCommit": "2026-12-19",
+        "issuesUpdated30d": 2,
+        "prsUpdated30d": 18,
+        "latestRelease": "v3.0.0（2026-12-16）",
+        "readmeMaturity": "成熟",
+        "readmeSignals": "5,395 字符 / 9 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
+      }
+    },
+    {
+      "rank": 2,
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "tags": [
+        "AI Agent",
+        "Dev Tool"
+      ],
+      "tagsCn": [
+        "AI Agent",
+        "Dev Tool"
+      ],
+      "tagline": "把日常工程流程写成可改写的轻量技能文件，搭配任意代理与模型使用",
+      "starsToday": 1170,
+      "totalStars": 353050,
+      "starTodayRatio": 0.33,
+      "rankingStatus": "连续 4 次日报 TOP3",
+      "rankingTrack": "12-17#3 -> 12-18#2 -> 12-19#1 -> 12-20#2",
       "activity": "1 天前有提交",
       "license": "MIT",
       "maintainer": "个人项目（维护者资料公司：AI Hero）；有主页/组织资料，可进一步核实官方性",
-      "positioning": "写给已在 Claude Code、Codex、Copilot、Gemini CLI 上做真实工程的团队：用一小套可组合、可改写、可版本化的技能文件替代重型流程框架，把流程控制权留在自己仓库；能力边界是这些文件本质为提示词，不含执行引擎与强制门禁，效果取决于模型遵循度，不支持 skill/plugin 的代理无法使用。",
-      "whyWatch": "今日新增 1,243 星、占总星 0.35%，在约 35.2 万星体量上仍属老项目回热；1 天前有提交，近 30 天 issue 更新 173、PR 更新 78，README 14,862 字符含安装说明与示例，MIT 许可便于内化。反向信号是 open issues 229 处于高位、release 仍停在 v1.3.2（10-29）且为个人维护，响应时效没有承诺。",
-      "changedSinceLast": "上次记录为 2026-12-17 第 3 名，日增 1,347、占比 0.38%、PR 更新 74、open issues 229；今天日增回落至 1,243、占比 0.35%，总星约 35.2 万，PR 更新升至 78、issue 更新升至 173，open issues 持平，release 仍未更新。热度略降温但协作活跃度微升，版本节奏与使用方自行评审权限边界的设计没有变化。",
-      "suitableFor": "已有代理工作流、把规范放在 git 并设有 code review 的团队；愿意逐条审计提示词、只用 2–3 个轻量技能替代重型流程的工程组；能自行完成版本锁定、权限配置与回滚机制的组织。",
-      "notSuitableFor": "期待开箱即用、无人复核的个人开发者；所用代理不支持 skill/plugin 的环境；涉密或强合规场景下外发提示词风险偏高；把个人维护仓库放在关键路径、对响应时效有硬性要求的团队。",
-      "risk": "技能本质是提示词，仓库被污染或版本未锁定可能诱导代理执行越权命令，须从官方渠道获取并固定 commit；自更新插件与 npx skills 复制两条安装路径只能选一条，否则技能重复、版本混乱；个人维护且 release 停在 10-29、open issues 229，权限边界、人工复核与回滚方案需使用方自理。",
-      "bestPractice": "把评审通过的 2–3 个技能复制进自有仓库并固定 commit，在非关键迭代先用需求澄清技能产出结论，再让代理拆任务，所有改动走 code review；只保留确实减少返工的技能，其余定期淘汰，并把技能清单、权限配置与回滚步骤写入团队规范。",
+      "positioning": "写给已在 Claude Code、Codex、Copilot、Gemini CLI 上做真实工程、又不想被重型流程框架接管的团队：用少量可改写、可版本化的技能文件替代“框架接管流程”，把控制权留在自己仓库。边界是这些文件本质为提示词，不含执行引擎与强制门禁，也没有官方响应时效承诺，效果取决于模型遵循度与仓库评审约束。",
+      "whyWatch": "今日新增 1,170 星、占总星 0.33%，在约 35.3 万星体量上属老项目回热；1 天前有提交，近 30 天 issue 更新 176、PR 更新 76，协作活跃，但 open issues 230 处于高位。README 14,862 字符，含安装说明与示例，MIT 便于内部采用，官网与组织资料可进一步核实官方性；release 仍停在 v1.3.2（10-29）。",
+      "changedSinceLast": "相对上次记录，日增由 1,243 回落至 1,170、占比 0.35%→0.33%，PR 更新 78→76，issue 更新 173→176，open issues 229→230，release 仍停在 v1.3.2（10-29）。热度小幅降温但议题讨论略升，说明协作活跃来自社区问题堆积而非版本发布；个人维护与使用方自担权限边界、人工复核和回滚的基本判断不变。",
+      "suitableFor": "已有代理工作流、把规范与提示词放进 git、并有 code review 把关的团队；只想用 2–3 个轻量技能替代重型流程，且能自行锁定版本、配置权限与回滚的工程组。",
+      "notSuitableFor": "期待开箱即用、无人复核的个人开发者；所用代理不支持 skill 或 plugin 的环境；涉密或强合规场景下外发提示词风险偏高；把个人维护仓库放入关键路径、对响应时效有硬性要求的团队。",
+      "risk": "技能本质是提示词，仓库若被改写或版本未锁定，可能诱导代理执行越权命令，须从官方渠道获取并固定 commit；自更新插件与 npx 复制两条安装路径只能选一条，否则技能重复、版本混乱；个人维护、release 停在 10-29、open issues 230，权限边界、人工复核与回滚方案须使用方自理。",
+      "bestPractice": "把评审通过的 2–3 个技能（如需求澄清、任务拆分）复制进自有仓库并固定 commit，在非关键迭代先跑需求澄清产出结论再拆任务，所有代理产出走 PR 与 code review；把技能清单、权限配置与回退步骤写进团队规范，未经验证的技能不得进入主干。",
       "trialPlan": {
-        "install": "只选一条安装路径（自更新插件或 npx skills 复制可编辑文件），安装后核对技能清单与来源，把选定版本固定到自有仓库的 commit 上，并保留旧版本以便回滚。",
-        "pilot": "挑 1 个非关键迭代，只用 2–3 个技能覆盖需求澄清与任务拆解，禁止在主干分支与涉密仓库运行，所有代理输出先经人工确认再采纳。",
-        "evaluation": "观察人工修改量、返工次数、代理越权或误操作次数、技能维护与同步成本，以及每轮实际节省的时间是否稳定。",
-        "exit": "若出现未授权命令执行、技能与模型不兼容导致反复返工，或维护者长期停更，即停用该技能集并回滚到固定 commit 前的状态。"
+        "install": "每个代理只选一条路径：官方插件自更新，或用 npx skills 复制可编辑文件（两条同装会出现重复技能）；安装后列出技能清单、核对来源与版本，并把选定 commit 固定到自有仓库。",
+        "pilot": "挑 1 个非关键需求，只启用 2–3 个技能，先做需求澄清再拆任务，改动全部走 PR 评审；设一周窗口，期间不改生产默认配置，不接入发布流水线。",
+        "evaluation": "对比同规模需求的返工轮次、评审发现的越权或越界改动数、需求澄清结论的采纳率、成员能否读懂并手改提示词，以及每周因技能过时产生的误操作次数。",
+        "exit": "若出现未经审批的文件写入或命令执行、澄清产出被团队判定无用、或维护响应与版本更新跟不上使用节奏，即回滚到上一 commit，并把该技能移出默认流程。"
       },
       "signals": {
-        "recentCommit": "2026-12-18",
-        "issuesUpdated30d": 173,
-        "prsUpdated30d": 78,
+        "recentCommit": "2026-12-19",
+        "issuesUpdated30d": 176,
+        "prsUpdated30d": 76,
         "latestRelease": "v1.3.2（2026-10-29）",
         "readmeMaturity": "成熟",
         "readmeSignals": "14,862 字符 / 14 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
       }
     },
     {
-      "rank": 2,
-      "repo": "shanraisshan/claude-code-best-practice",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "tags": [
-        "AI Agent",
-        "Dev Tool",
-        "Docs"
-      ],
-      "tagsCn": [
-        "AI Agent",
-        "Dev Tool",
-        "Docs"
-      ],
-      "tagline": "把 Claude Code 子代理、命令、技能与钩子整理成对照目录",
-      "starsToday": 1184,
-      "totalStars": 73553,
-      "starTodayRatio": 1.61,
-      "rankingStatus": "连续 2 次日报 TOP3",
-      "rankingTrack": "12-18#3 -> 12-19#2",
-      "activity": "1 天前有提交",
-      "license": "MIT",
-      "maintainer": "个人项目（维护者资料公司：disrupt.com）；有主页/组织资料，可进一步核实官方性",
-      "positioning": "写给正从氛围编程转向代理工程实践的 Claude Code 使用者：把子代理、命令、技能、钩子、MCP 与设置的官方文档、社区经验与可运行示例整理成对照目录，便于照抄改造；能力边界是文档型聚合仓库，不含可执行引擎与版本保障，示例需自行回官方文档核对兼容性。",
-      "whyWatch": "今日新增 1,184 星、占总星 1.61%，在约 7.36 万星基数上属老项目回热；1 天前有提交，README 扩至 57,643 字符、21 个标题并含安装说明与示例，内容随 Claude Code 新特性持续增补。反向信号是近 30 天 issue 更新仅 8、open issues 升至 74，且仍无任何公开 release 与版本号策略，质量依赖整理者个人节奏。",
-      "changedSinceLast": "上次记录日增 1,265、占比 1.75%、总星 72,484、open issues 67、PR 更新 35、issue 更新 5；本次日增降至 1,184、占比 1.61%，总星升至 73,553，open issues 增至 74，issue 更新增至 8、PR 更新增至 39，README 从 57,409 增至 57,643 字符并标注更新至 2026-12-18。仍属内容驱动，未补 release 与版本策略。",
-      "suitableFor": "正在用 Claude Code 搭子代理、命令、技能与钩子体系，并希望对照官方文档快速落地的工程团队；需要体系化梳理代理能力清单、给团队做内部培训或制定规范的平台与技术负责人。",
-      "notSuitableFor": "不用 Claude Code 或只用其他代理、示例难以迁移的团队；期待开箱即用软件包与版本发布说明的使用者；需要明确维护承诺、响应 SLA 或强合规审计依据的生产采购方。",
-      "risk": "内容多为整理他人推文与官方文档的合集，可能与官方文档漂移，示例须逐条回官方核对并做审计；无公开 release 与版本号策略，近 30 天 issue 更新仅 8、open issues 74，问题易长期无人回应；个人账号维护，采用前应冻结副本、限定授权范围并配人工复核。",
-      "bestPractice": "选 1–2 个最贴近自身流程的章节（如子代理与钩子），把示例复制进沙箱仓库，按 Claude Code 官方文档逐行核对后只在一个非关键分支试用，仅保留评审通过的能力，把结论沉淀为团队内部规范，不把该仓库当作权威依据。",
-      "trialPlan": {
-        "install": "无需安装可执行依赖；克隆仓库并记录当前 commit，把要参考的章节复制到内部文档，同时打开 Claude Code 官方文档作为对照基准。",
-        "pilot": "在沙箱仓库选一个章节（如子代理或钩子）落地，只影响一个非关键分支，示例命令先以只读方式试跑，全程保留变更前后的对比记录。",
-        "evaluation": "评估示例与官方文档的一致率、落地后的返工与误配次数、团队查阅与维护成本，以及 issue 长期无响应对依赖决策的影响。",
-        "exit": "若示例与官方文档不一致且长期未修正、open issues 持续无人回应，或仓库更新节奏停滞，即停用该仓库并改以官方文档为唯一依据。"
-      },
-      "signals": {
-        "recentCommit": "2026-12-18",
-        "issuesUpdated30d": 8,
-        "prsUpdated30d": 39,
-        "latestRelease": "暂无公开 release",
-        "readmeMaturity": "成熟",
-        "readmeSignals": "57,643 字符 / 21 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
-      }
-    },
-    {
       "rank": 3,
-      "repo": "openai/plugins",
-      "url": "https://github.com/openai/plugins",
+      "repo": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
       "tags": [
         "AI Agent",
-        "Dev Tool",
-        "Codex"
+        "Local-first",
+        "Privacy"
       ],
       "tagsCn": [
         "AI Agent",
-        "Dev Tool",
-        "Codex"
+        "Local-first",
+        "隐私"
       ],
-      "tagline": "OpenAI 官方 Codex 插件示例集，含清单与 marketplace 约定",
-      "starsToday": 1136,
-      "totalStars": 11993,
-      "starTodayRatio": 9.47,
+      "tagline": "不派机器人入会的本地优先会议记录本，转写与笔记落在本机 SQLite",
+      "starsToday": 595,
+      "totalStars": 11082,
+      "starTodayRatio": 5.37,
       "rankingStatus": "新进 TOP3",
       "rankingTrack": "新上榜",
-      "activity": "1 天前有提交",
-      "license": "未声明",
-      "maintainer": "组织/公司/社区项目（OpenAI）；有主页/组织资料，可进一步核实官方性",
-      "positioning": "写给已用 Codex、希望把技能、MCP、钩子与命令打包成可分发插件的团队：仓库以 plugins/<name>/ 加 .codex-plugin/plugin.json 清单为规范，附 figma、notion、iOS 等示例与默认 marketplace 路径，解决插件结构与入口不统一的问题；边界是示例集合而非产品，缺安装说明与正式文档，未声明许可证。",
-      "whyWatch": "今日新增 1,136 星、占总星 9.47%，在约 1.2 万星基数上属快速获得关注，OpenAI 组织身份带来可信度加成；1 天前有提交，近 30 天 PR 更新 80 而 issue 更新为 0，README 仅 1,272 字符、无安装说明与清晰文档入口，也无公开 release 与许可证声明。信号偏向示例与生态布局，工程成熟度尚低。",
-      "changedSinceLast": "今日新进 TOP3，暂无昨日同榜对比；首日信号是 1.2 万星基数上日增 1,136、占比 9.47% 的快速获得关注，1 天前有提交、PR 更新 80，但 issue 更新 30 天内为 0。后续需观察是否补许可证、安装说明与 release，以及 111 个 open issues 的零更新状况是否改善。",
-      "suitableFor": "已在用 Codex、想把团队自研技能与 MCP 工具统一打包分发的平台或工具链团队；需要对照官方插件清单格式做内部 marketplace 建设、并有沙箱与人审流程的组织。",
-      "notSuitableFor": "未声明许可证情况下直接复制生产的环境；期待完整文档、安装指南与支持承诺的使用者；无沙箱、无 API key 隔离与无数据外发审计能力的个人或小团队。",
-      "risk": "仓库未声明许可证，默认保留所有权利，直接复制示例到产品存在授权不明风险；虽为 OpenAI 组织账号，但内容是示例集而非官方支持承诺；插件涉及 MCP、钩子与 API key marketplace 路径，启用即可能授予外部工具读写权限，须在沙箱与人审下逐项确认数据外发范围。",
-      "bestPractice": "选一个与自身流程最接近的示例（如 notion 或 figma），在隔离沙箱与独立 API key 下按其 plugin.json 清单复刻最小版本，逐项核对所引用 MCP 服务的权限范围与数据外发点，只启用只读能力，评审通过后再决定是否接入内部 marketplace。",
+      "activity": "0 天前有提交",
+      "license": "MIT",
+      "maintainer": "组织/公司/社区项目（Fastrepl）；有主页/组织资料，可进一步核实官方性",
+      "positioning": "面向需要保留会议原始信息、又不愿把录音交给第三方会务机器人的团队与个人：直接采集本机音频，可选本机转写，笔记存本地 SQLite 并可导出 Markdown，支持自带 API Key 或本地模型。边界是它只做记录与摘要，不承担合规备案；实时转写仅限受支持的 Apple Silicon Mac，Windows 与 Linux 仍为 Beta。",
+      "whyWatch": "今日新增 595 星、占总星 5.37%，属稳定升温；当天有提交，12-18 发布 desktop_v2.0.20，版本节奏正常。README 14,154 字符，含安装说明、下载与文档入口，MIT 可审计自建。需留意反差信号：近 30 天 issue 更新为 0 而 PR 更新高达 955、open issues 21，PR 数量需核实是否含批量机器提交，维护响应不能据此推断。",
+      "changedSinceLast": "今日新进 TOP3，暂无昨日同榜对比",
+      "suitableFor": "需处理敏感客户或内部会议、又不愿让外部机器人加入通话的团队；偏好本地存储与 Markdown 导出、愿意用自行提供 API Key 或本地模型控制成本的工程与产品人员。",
+      "notSuitableFor": "全员 Windows 或 Linux 且要求开箱实时转写的团队（相关能力仍 Beta 或需自配转写服务）；需要多人远程协同编辑、自动派发任务，以及把会议内容直接接入正式业务系统的组织。",
+      "risk": "会议录音涉及与会者知情同意与属地隐私合规，须会前告知并留存授权记录；README 说明 Pro 默认开启 CloudSync 且云端位于美国，签核前应关闭同步或评估数据出境；实时转写仅支持特定 Apple Silicon Mac；近 30 天 issue 更新 0、PR 955 的反差说明维护信号需自查，Windows/Linux 仍为 Beta，不宜承载关键会议。",
+      "bestPractice": "在内部选一个试点小组，用本机 Whisper 或本地模型服务并关闭云同步相关项，会前通过议程邮件取得录音同意；会后把本地 SQLite 导出为 Markdown 存入团队知识库，行动项由人工校对，摘要只作初稿，不直接推送进项目管理系统。",
       "trialPlan": {
-        "install": "无需安装依赖；克隆仓库并记录 commit，通读 .codex-plugin/plugin.json 与 marketplace.json 结构，暂不把任何 marketplace 接入常用环境。",
-        "pilot": "在隔离沙箱复刻 1 个最小插件，仅接入只读 MCP 能力并使用独立 API key，禁止指向生产数据、内部知识库与真实凭据。",
-        "evaluation": "看清单字段与官方规范的一致率、插件加载失败次数、权限请求范围是否超出预期、审计日志能否回溯每次工具调用。",
-        "exit": "若许可证或授权长期不明确、插件要求超出只读的权限范围，或清单与 Codex 版本不兼容且无更新说明，即卸载并清理相关凭证。"
+        "install": "macOS 15+ 用 brew install --cask anarlog 或官网 DMG；Debian、Ubuntu 用签名 APT 仓库；Windows 用安装包或 Store（Beta）；安装后校验 Release 页 SHA-256，并在设置中确认同步已关闭。",
+        "pilot": "在 3–5 场内部非涉密会议试点：先完成录音告知与同意留档，用本机转写或本地模型生成摘要，数据只留本机 SQLite；一周内不启用 Pro 云同步与共享功能。",
+        "evaluation": "看转写准确率与说话人区分可用度、摘要耗时与人工改稿比例、离线状态下能否全程无需账号、CPU 与内存占用及崩溃次数，以及导出 Markdown 进知识库的顺畅度。",
+        "exit": "若录音授权无法合规落地或存在数据出境需求、转写质量需大量人工重写、或因 Beta 平台反复崩溃导致会议记录不可用，即停止试点并回到原有合规记录流程。"
       },
       "signals": {
-        "recentCommit": "2026-12-18",
+        "recentCommit": "2026-12-20",
         "issuesUpdated30d": 0,
-        "prsUpdated30d": 80,
-        "latestRelease": "暂无公开 release",
-        "readmeMaturity": "简略",
-        "readmeSignals": "1,272 字符 / 1 个标题 / 安装说明不明显 / 有 Demo/示例 / 文档入口不明显"
+        "prsUpdated30d": 955,
+        "latestRelease": "desktop_v2.0.20（2026-12-18）",
+        "readmeMaturity": "成熟",
+        "readmeSignals": "14,154 字符 / 16 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
       }
     }
   ]

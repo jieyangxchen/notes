@@ -1,17 +1,40 @@
 {
-  "generatedAt": "2026-12-19T08:06:41.336423+08:00",
+  "generatedAt": "2026-12-20T08:04:14.618959+08:00",
   "projects": [
     {
-      "repo": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
-      "latestDate": "2026-12-19",
+      "repo": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "latestDate": "2026-12-20",
       "latestRank": 1,
       "tagsCn": [
         "AI Agent",
         "Dev Tool",
-        "Skills"
+        "Motion Design"
       ],
-      "lastTagline": "可改造的代理技能文件集，覆盖需求澄清到任务拆解"
+      "lastTagline": "让编码代理把发布需求写成脚本、动画并渲染成带音乐的影片代码"
+    },
+    {
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "latestDate": "2026-12-20",
+      "latestRank": 2,
+      "tagsCn": [
+        "AI Agent",
+        "Dev Tool"
+      ],
+      "lastTagline": "把日常工程流程写成可改写的轻量技能文件，搭配任意代理与模型使用"
+    },
+    {
+      "repo": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "latestDate": "2026-12-20",
+      "latestRank": 3,
+      "tagsCn": [
+        "AI Agent",
+        "Local-first",
+        "隐私"
+      ],
+      "lastTagline": "不派机器人入会的本地优先会议记录本，转写与笔记落在本机 SQLite"
     },
     {
       "repo": "shanraisshan/claude-code-best-practice",

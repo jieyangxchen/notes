@@ -1,18 +1,17 @@
 {
-  "generatedAt": "2026-12-19T08:06:41.336423+08:00",
-  "window": "2026-12-13..2026-12-19",
+  "generatedAt": "2026-12-20T08:04:14.618959+08:00",
+  "window": "2026-12-14..2026-12-20",
   "topProjects": [
     {
-      "repo": "twobirdsfly/Hentai-Park",
-      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
       "tagsCn": [
-        "Consumer App",
-        "内容聚合",
-        "隐私控制"
+        "AI Agent",
+        "Dev Tool"
       ],
       "appearances": 4,
       "bestRank": 1,
-      "latestDate": "2026-12-16",
+      "latestDate": "2026-12-20",
       "judgement": "近 7 次记录中出现 4 次，最佳排名第 1，适合优先复盘详情。"
     },
     {
@@ -42,16 +41,16 @@
       "judgement": "近 7 次记录中出现 3 次，最佳排名第 1，适合优先复盘详情。"
     },
     {
-      "repo": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
+      "repo": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
       "tagsCn": [
-        "AI Agent",
-        "Dev Tool",
-        "Skills"
+        "Consumer App",
+        "内容聚合",
+        "隐私控制"
       ],
       "appearances": 3,
       "bestRank": 1,
-      "latestDate": "2026-12-19",
+      "latestDate": "2026-12-16",
       "judgement": "近 7 次记录中出现 3 次，最佳排名第 1，适合优先复盘详情。"
     },
     {
@@ -62,17 +61,17 @@
         "Dev Tool",
         "隐私"
       ],
-      "appearances": 3,
+      "appearances": 2,
       "bestRank": 2,
       "latestDate": "2026-12-15",
-      "judgement": "近 7 次记录中出现 3 次，最佳排名第 2，适合优先复盘详情。"
+      "judgement": "近 7 次记录中出现 2 次，最佳排名第 2，适合优先复盘详情。"
     }
   ],
   "streaks": [
     {
-      "repo": "twobirdsfly/Hentai-Park",
+      "repo": "mattpocock/skills",
       "days": 4,
-      "track": "12-13#1 -> 12-14#1 -> 12-15#1 -> 12-16#2"
+      "track": "12-17#3 -> 12-18#2 -> 12-19#1 -> 12-20#2"
     },
     {
       "repo": "BitterSecurity/Decepticon",
@@ -85,14 +84,14 @@
       "track": "12-15#3 -> 12-16#1 -> 12-17#2"
     },
     {
-      "repo": "mattpocock/skills",
+      "repo": "twobirdsfly/Hentai-Park",
       "days": 3,
-      "track": "12-17#3 -> 12-18#2 -> 12-19#1"
+      "track": "12-14#1 -> 12-15#1 -> 12-16#2"
     },
     {
       "repo": "mksglu/context-mode",
-      "days": 3,
-      "track": "12-13#3 -> 12-14#3 -> 12-15#2"
+      "days": 2,
+      "track": "12-14#3 -> 12-15#2"
     },
     {
       "repo": "shanraisshan/claude-code-best-practice",
