@@ -1,17 +1,44 @@
 {
-  "generatedAt": "2026-12-20T08:04:14.618959+08:00",
+  "generatedAt": "2026-12-21T08:02:41.762971+08:00",
   "projects": [
     {
       "repo": "Leonxlnx/cinetic",
       "url": "https://github.com/Leonxlnx/cinetic",
-      "latestDate": "2026-12-20",
+      "latestDate": "2026-12-21",
       "latestRank": 1,
       "tagsCn": [
         "AI Agent",
-        "Dev Tool",
-        "Motion Design"
+        "Motion Design",
+        "Remotion",
+        "Agent Skills"
       ],
-      "lastTagline": "让编码代理把发布需求写成脚本、动画并渲染成带音乐的影片代码"
+      "lastTagline": "用编码代理把发布 brief 变成可编辑 Remotion 动画代码"
+    },
+    {
+      "repo": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "latestDate": "2026-12-21",
+      "latestRank": 2,
+      "tagsCn": [
+        "3D建模",
+        "Digital Human",
+        "学术研究",
+        "Computer Vision"
+      ],
+      "lastTagline": "Google 开源参数化人头模型与单目图像/视频拟合工具链"
+    },
+    {
+      "repo": "immich-app/immich",
+      "url": "https://github.com/immich-app/immich",
+      "latestDate": "2026-12-21",
+      "latestRank": 3,
+      "tagsCn": [
+        "Self-hosted",
+        "照片管理",
+        "隐私",
+        "备份"
+      ],
+      "lastTagline": "自托管照片视频管理，提供移动端备份、相册与 AI 搜索"
     },
     {
       "repo": "mattpocock/skills",

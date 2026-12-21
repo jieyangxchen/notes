@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T08:02:41.762971+08:00",
+  "source": "https://github.com/trending?since=daily",
+  "tags": [
+    "AI Agent",
+    "Motion Design",
+    "Remotion",
+    "Agent Skills",
+    "3D建模",
+    "Digital Human"
+  ],
+  "observation": "今日 TOP3 呈现两种节奏：cinetic 与 google/GNM 均为新项目爆发，今日新增占总星 20.05% 与 29.64%，分别把编码代理引向发布短片和单目人脸重建；immich 属老项目回热，122,945 星仅增 682，占比 0.55%，但近 30 天 PR 更新 554、issue 更新 339，社区协作最成熟。共同点是都提供可复用的代码或模型资产，差异在维护主体与合规边界：个人 MIT、Google Apache-2.0 与社区 AGPL-3.0。高星与今日增量只能说明关注度，不能替代许可证、维护承诺和人审要求。",
+  "projects": [
+    {
+      "rank": 1,
+      "repo": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "tags": [
+        "AI Agent",
+        "Motion Design",
+        "Remotion",
+        "Agent Skills"
+      ],
+      "tagsCn": [
+        "AI Agent",
+        "Motion Design",
+        "Remotion",
+        "Agent Skills"
+      ],
+      "tagline": "用编码代理把发布 brief 变成可编辑 Remotion 动画代码",
+      "starsToday": 1369,
+      "totalStars": 6827,
+      "starTodayRatio": 20.05,
+      "rankingStatus": "连续 2 次日报 TOP3",
+      "rankingTrack": "12-20#1 -> 12-21#1",
+      "activity": "2 天前有提交",
+      "license": "MIT",
+      "maintainer": "个人项目；官方性未见强信号",
+      "positioning": "面向需要高频产出发布片、功能演示的独立开发者与小团队：用 Codex/Claude Code 把 brief 变成脚本、动画、配乐和可编辑源码，减少剪辑软件来回修改。边界是交付代码工程与素材，不替代品牌设计、素材版权审核和成片人审，也不能拍实景。",
+      "whyWatch": "今日新增 1,369 星、总星 6,827，单日占比 20.05%，仍属新项目集中增长；2 天前有提交，近 30 天 PR 更新 25、issue 更新 4，open issues 升至 22，讨论与协作在升温。README 成熟，含安装、Demo 与文档入口；最新仍为 12-16 的 v3.0.0，MIT 便于试用，但个人账号项目缺少官方维护承诺。",
+      "changedSinceLast": "较上次记录，今日新增 1,369 星（上次 1,319），但单日占比从 24.97% 降至 20.05%；当前 open issues 22，高于上次记录的 14；近 30 天 PR 更新从 18 升至 25，最近提交由 1 天前变为 2 天前；v3.0.0 仍是当前 release。",
+      "suitableFor": "适合需要高频产出产品发布片、功能演示与无解说短片的工程或增长团队，以及能写脚本、跑 Python/FFmpeg、接受成片人工终审的独立开发者。",
+      "notSuitableFor": "不适合需要实景拍摄、外部配音演员或严格品牌视觉规范的大型营销项目，也不适合对字体、音乐与素材授权零容忍、无人做终端审核的合规团队。",
+      "risk": "个人账号项目，未见公司或官方背书；v3 刚发布且 open issues 22，稳定性待观察。渲染依赖 Python 3.10+ 与带 libx264/ffprobe 的 FFmpeg；自动配乐、字体和素材授权需自行确认，对外宣传片必须由人定稿、署名和终审，不能让代理直接发布。",
+      "bestPractice": "用现有产品文档做一支 15–20 秒静音功能演示，把 brief、生成脚本和版本记录固定到自有仓库 commit；让代理只改配色、时长和文案参数，再由人审终稿，沉淀为可复用发布片模板，避免每次从零提示。",
+      "trialPlan": {
+        "install": "二选一：通过 Codex/Claude Code 插件安装 Studio，或复制 skills/cinetic-studio 到代理 skills 目录；预装 Python 3.10+ 与含 libx264、ffprobe 的 FFmpeg，核对版本为 v3.0.0 并固定到独立测试仓库。",
+        "pilot": "以 1080p60、20 秒内功能演示试点，先渲染单帧检查配色再渲染整片；只在一支片子、一个代理上试用，输出放独立分支，不改现有设计资源。",
+        "evaluation": "考核从 brief 到可看初版的耗时、单次渲染失败率与返工轮次、成片人审通过率和可对外发布性、生成脚本可读性与改动成本，并记录本地算力占用。",
+        "exit": "若两次试点都需人工重写主体动画脚本，或渲染开销明显超过内部剪辑流程、成片无法稳定通过人审，则停止扩大使用，保留原剪辑/模板方案。"
+      },
+      "signals": {
+        "recentCommit": "2026-12-19",
+        "issuesUpdated30d": 4,
+        "prsUpdated30d": 25,
+        "latestRelease": "v3.0.0（2026-12-16）",
+        "readmeMaturity": "成熟",
+        "readmeSignals": "5,395 字符 / 9 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
+      }
+    },
+    {
+      "rank": 2,
+      "repo": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "tags": [
+        "3D建模",
+        "Digital Human",
+        "Research",
+        "Computer Vision"
+      ],
+      "tagsCn": [
+        "3D建模",
+        "Digital Human",
+        "学术研究",
+        "Computer Vision"
+      ],
+      "tagline": "Google 开源参数化人头模型与单目图像/视频拟合工具链",
+      "starsToday": 1240,
+      "totalStars": 4183,
+      "starTodayRatio": 29.64,
+      "rankingStatus": "新进 TOP3",
+      "rankingTrack": "新上榜",
+      "activity": "1 天前有提交",
+      "license": "Apache-2.0",
+      "maintainer": "组织/公司/社区项目（Google）；有主页/组织资料，可进一步核实官方性",
+      "positioning": "面向计算机视觉、图形学与数字人研发团队：提供 GNM Head 参数化人头统计模型和 GNM Prediction 单目推理拟合，可接入 NumPy、JAX、PyTorch、TensorFlow。边界是当前开源包聚焦头部几何与姿态/表情控制，不是完整人体、动作捕捉或可直接商用的身份系统，需自建数据与合规流程。",
+      "whyWatch": "Google 组织账号发布，今日新增 1,240 星、总星 4,183，单日占比 29.64%，是三项目中最高的集中增长；1 天前仍有提交，近 30 天 PR 更新 183、issue 更新 11，open issues 65。README 含安装、Demo 与文档入口，Apache-2.0 便于商用评估；但目前无公开 release，版本稳定性需观察。",
+      "changedSinceLast": "今日新进 TOP3，暂无昨日同榜对比",
+      "suitableFor": "适合做人脸/头部重建、表情驱动、数字人管线预研的视觉与图形团队，以及能在 PyTorch/JAX 中验证模型、接受 Apache-2.0 条款并自行处理数据合规的研发者。",
+      "notSuitableFor": "不适合需要开箱即用完整人体模型、实时动作捕捉或生产级 SLA 的团队；也不适合未经被摄者授权就做人脸采集、身份识别或深度伪造应用的场景。",
+      "risk": "涉及人脸与生物特征：训练/推理数据、被摄者肖像与知情同意、深度伪造和身份识别合规必须由使用方审查，不能默认模型输出可商用或可用于监控。项目暂无公开 release，open issues 65，接口和精度可能变化；Apache-2.0 不等于数据与肖像授权。",
+      "bestPractice": "先在离线沙箱用公开许可的合成人脸或已授权样本跑 GNM Head 参数采样与 GNM Prediction 拟合，记录重建误差和表情解耦效果；只做研究原型，不接入真实客户人脸库，输出需经人工核验与授权审计。",
+      "trialPlan": {
+        "install": "按 README 在 Linux 或 macOS 创建隔离 Python 环境，安装 GNM Head/Prediction 及所选后端（NumPy/JAX/PyTorch/TensorFlow），固定 commit 与依赖版本，先跑 CI/示例脚本确认环境可用。",
+        "pilot": "选 5–10 个已授权或合成人脸样本，做单目图像/短视频到头部网格的拟合；在独立分支记录参数、输入来源与人工审核结果，不接入生产数据。",
+        "evaluation": "评估重建误差与表情/姿态解耦、跨后端一致性、单样本推理耗时和显存占用；同时检查拟合结果是否可解释、是否需大量人工修模，以及授权链路是否完整。",
+        "exit": "若重建质量达不到原型阈值、跨后端结果不稳定，或无法建立被摄者授权与数据留存审计，则停止扩大试点，改用私有数据或商用方案。"
+      },
+      "signals": {
+        "recentCommit": "2026-12-20",
+        "issuesUpdated30d": 11,
+        "prsUpdated30d": 183,
+        "latestRelease": "暂无公开 release",
+        "readmeMaturity": "成熟",
+        "readmeSignals": "6,347 字符 / 10 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
+      }
+    },
+    {
+      "rank": 3,
+      "repo": "immich-app/immich",
+      "url": "https://github.com/immich-app/immich",
+      "tags": [
+        "Self-hosted",
+        "照片管理",
+        "隐私",
+        "备份"
+      ],
+      "tagsCn": [
+        "Self-hosted",
+        "照片管理",
+        "隐私",
+        "备份"
+      ],
+      "tagline": "自托管照片视频管理，提供移动端备份、相册与 AI 搜索",
+      "starsToday": 682,
+      "totalStars": 122945,
+      "starTodayRatio": 0.55,
+      "rankingStatus": "新进 TOP3",
+      "rankingTrack": "新上榜",
+      "activity": "1 天前有提交",
+      "license": "AGPL-3.0",
+      "maintainer": "组织/公司/社区项目（Immich）；有主页/组织资料，可进一步核实官方性",
+      "positioning": "面向希望摆脱云相册、自己掌控照片视频的个人、家庭和小团队：提供移动端自动备份、相册共享、EXIF/地图、人脸聚类和 CLIP 搜索。边界是它只负责管理与服务端部署，不提供云厂商级容灾；存储、备份、升级和安全加固要由自建者承担。",
+      "whyWatch": "今日新增 682 星、总星 122,945，单日占比仅 0.55%，属成熟老项目回热；1 天前有提交，近 30 天 PR 更新 554、issue 更新 339，社区协作非常活跃，最新 release 为 12-18 的 v4.0.0。README 提供安装、Demo 与文档入口，但 AGPL-3.0 对二次分发和网络服务有约束，需评估合规。",
+      "changedSinceLast": "今日新进 TOP3，暂无昨日同榜对比",
+      "suitableFor": "适合愿意维护服务器、重视照片隐私的家庭或小团队，以及需要移动端自动备份、多用户相册、EXIF/人脸/CLIP 搜索，并能自行做 3-2-1 备份和升级验证的自建用户。",
+      "notSuitableFor": "不适合没有运维能力、期望开箱即用云服务或 SLA 的个人；也不适合需要直接闭源二次分发、无法接受 AGPL-3.0 义务，或照片量超出单机存储规划的场景。",
+      "risk": "自托管不等于自动安全：公网暴露、弱口令、未及时升级和错误备份都可能造成照片泄露或丢失，README 也强调 3-2-1 备份。AGPL-3.0 对网络服务与二次分发有源码开放义务；人脸识别与位置元数据涉及隐私，需取得家庭成员同意并限制访问权限。",
+      "bestPractice": "先在家庭内网用独立主机部署 Immich v4.0.0，导入少量已备份照片；开启定期备份与升级前快照，验证移动端自动备份、共享相册和搜索，再逐步迁移主库，避免把唯一副本交给新系统。",
+      "trialPlan": {
+        "install": "在独立虚拟机或 NAS 上按官方文档部署 v4.0.0，使用独立域名/反向代理与强口令，先不暴露公网；配置外部存储和 3-2-1 备份，记录版本与恢复步骤。",
+        "pilot": "选 1 个家庭用户、约 500–1,000 张已备份照片试跑自动备份、相册共享、EXIF 地图和人脸/CLIP 搜索；同时演练一次恢复和升级回滚。",
+        "evaluation": "评估导入成功率与重复检测、移动端备份稳定性、搜索与相册响应、CPU/内存/存储增长、恢复演练是否成功，以及权限与公网暴露面是否可控。",
+        "exit": "若备份/恢复演练失败、升级导致不可回滚，或维护成本超过云相册节省的费用与隐私收益，则停止迁移，保留原方案并仅做只读归档。"
+      },
+      "signals": {
+        "recentCommit": "2026-12-20",
+        "issuesUpdated30d": 339,
+        "prsUpdated30d": 554,
+        "latestRelease": "v4.0.0（2026-12-18）",
+        "readmeMaturity": "成熟",
+        "readmeSignals": "2,704 字符 / 7 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
+      }
+    }
+  ]
+}

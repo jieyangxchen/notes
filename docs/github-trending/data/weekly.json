@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T08:04:14.618959+08:00",
-  "window": "2026-12-14..2026-12-20",
+  "generatedAt": "2026-12-21T08:02:41.762971+08:00",
+  "window": "2026-12-15..2026-12-21",
   "topProjects": [
     {
       "repo": "mattpocock/skills",
@@ -41,6 +41,20 @@
       "judgement": "近 7 次记录中出现 3 次，最佳排名第 1，适合优先复盘详情。"
     },
     {
+      "repo": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "tagsCn": [
+        "AI Agent",
+        "Motion Design",
+        "Remotion",
+        "Agent Skills"
+      ],
+      "appearances": 2,
+      "bestRank": 1,
+      "latestDate": "2026-12-21",
+      "judgement": "近 7 次记录中出现 2 次，最佳排名第 1，适合优先复盘详情。"
+    },
+    {
       "repo": "twobirdsfly/Hentai-Park",
       "url": "https://github.com/twobirdsfly/Hentai-Park",
       "tagsCn": [
@@ -48,23 +62,10 @@
         "内容聚合",
         "隐私控制"
       ],
-      "appearances": 3,
+      "appearances": 2,
       "bestRank": 1,
       "latestDate": "2026-12-16",
-      "judgement": "近 7 次记录中出现 3 次，最佳排名第 1，适合优先复盘详情。"
-    },
-    {
-      "repo": "mksglu/context-mode",
-      "url": "https://github.com/mksglu/context-mode",
-      "tagsCn": [
-        "AI Agent",
-        "Dev Tool",
-        "隐私"
-      ],
-      "appearances": 2,
-      "bestRank": 2,
-      "latestDate": "2026-12-15",
-      "judgement": "近 7 次记录中出现 2 次，最佳排名第 2，适合优先复盘详情。"
+      "judgement": "近 7 次记录中出现 2 次，最佳排名第 1，适合优先复盘详情。"
     }
   ],
   "streaks": [
@@ -84,19 +85,19 @@
       "track": "12-15#3 -> 12-16#1 -> 12-17#2"
     },
     {
-      "repo": "twobirdsfly/Hentai-Park",
-      "days": 3,
-      "track": "12-14#1 -> 12-15#1 -> 12-16#2"
-    },
-    {
-      "repo": "mksglu/context-mode",
+      "repo": "Leonxlnx/cinetic",
       "days": 2,
-      "track": "12-14#3 -> 12-15#2"
+      "track": "12-20#1 -> 12-21#1"
     },
     {
       "repo": "shanraisshan/claude-code-best-practice",
       "days": 2,
       "track": "12-18#3 -> 12-19#2"
+    },
+    {
+      "repo": "twobirdsfly/Hentai-Park",
+      "days": 2,
+      "track": "12-15#1 -> 12-16#2"
     }
   ]
 }
