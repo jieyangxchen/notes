@@ -1,31 +1,42 @@
 {
-  "generatedAt": "2026-12-21T08:02:41.762971+08:00",
+  "generatedAt": "2026-12-22T08:00:59.459808+08:00",
   "projects": [
     {
       "repo": "Leonxlnx/cinetic",
       "url": "https://github.com/Leonxlnx/cinetic",
-      "latestDate": "2026-12-21",
+      "latestDate": "2026-12-22",
       "latestRank": 1,
       "tagsCn": [
         "AI Agent",
-        "Motion Design",
-        "Remotion",
-        "Agent Skills"
+        "Dev Tool",
+        "Motion Design"
       ],
-      "lastTagline": "用编码代理把发布 brief 变成可编辑 Remotion 动画代码"
+      "lastTagline": "用编码代理把 brief 变成发布片脚本、动画和可改源码"
     },
     {
       "repo": "google/GNM",
       "url": "https://github.com/google/GNM",
-      "latestDate": "2026-12-21",
+      "latestDate": "2026-12-22",
       "latestRank": 2,
       "tagsCn": [
-        "3D建模",
-        "Digital Human",
         "学术研究",
-        "Computer Vision"
+        "3D Vision",
+        "Digital Human"
       ],
-      "lastTagline": "Google 开源参数化人头模型与单目图像/视频拟合工具链"
+      "lastTagline": "Google 开源参数化人头、人体预览模型与单目拟合套件"
+    },
+    {
+      "repo": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "latestDate": "2026-12-22",
+      "latestRank": 3,
+      "tagsCn": [
+        "AI",
+        "Audio",
+        "Local First",
+        "Dev Tool"
+      ],
+      "lastTagline": "本地优先的开源语音工作室：克隆、配音、听写与有声书"
     },
     {
       "repo": "immich-app/immich",
@@ -741,18 +752,6 @@
         "Security"
       ],
       "lastTagline": "开箱即用、可跨设备接手任务的 AI Agent 工作台"
-    },
-    {
-      "repo": "debpalash/VoiceStudio",
-      "url": "https://github.com/debpalash/VoiceStudio",
-      "latestDate": "2026-10-27",
-      "latestRank": 1,
-      "tagsCn": [
-        "AI 语音",
-        "本地优先",
-        "AGPL"
-      ],
-      "lastTagline": "本地跑语音克隆、配音与转写，自带 API 与 MCP 接入"
     },
     {
       "repo": "NVIDIA/OpenShell",

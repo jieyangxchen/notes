@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T08:02:41.762971+08:00",
-  "window": "2026-12-15..2026-12-21",
+  "generatedAt": "2026-12-22T08:00:59.459808+08:00",
+  "window": "2026-12-16..2026-12-22",
   "topProjects": [
     {
       "repo": "mattpocock/skills",
@@ -28,6 +28,19 @@
       "judgement": "近 7 次记录中出现 3 次，最佳排名第 1，适合优先复盘详情。"
     },
     {
+      "repo": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "tagsCn": [
+        "AI Agent",
+        "Dev Tool",
+        "Motion Design"
+      ],
+      "appearances": 3,
+      "bestRank": 1,
+      "latestDate": "2026-12-22",
+      "judgement": "近 7 次记录中出现 3 次，最佳排名第 1，适合优先复盘详情。"
+    },
+    {
       "repo": "heygen-com/hyperframes",
       "url": "https://github.com/heygen-com/hyperframes",
       "tagsCn": [
@@ -35,37 +48,23 @@
         "AI Video",
         "Dev Tool"
       ],
-      "appearances": 3,
+      "appearances": 2,
       "bestRank": 1,
       "latestDate": "2026-12-17",
-      "judgement": "近 7 次记录中出现 3 次，最佳排名第 1，适合优先复盘详情。"
-    },
-    {
-      "repo": "Leonxlnx/cinetic",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "tagsCn": [
-        "AI Agent",
-        "Motion Design",
-        "Remotion",
-        "Agent Skills"
-      ],
-      "appearances": 2,
-      "bestRank": 1,
-      "latestDate": "2026-12-21",
       "judgement": "近 7 次记录中出现 2 次，最佳排名第 1，适合优先复盘详情。"
     },
     {
-      "repo": "twobirdsfly/Hentai-Park",
-      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "repo": "google/GNM",
+      "url": "https://github.com/google/GNM",
       "tagsCn": [
-        "Consumer App",
-        "内容聚合",
-        "隐私控制"
+        "学术研究",
+        "3D Vision",
+        "Digital Human"
       ],
       "appearances": 2,
-      "bestRank": 1,
-      "latestDate": "2026-12-16",
-      "judgement": "近 7 次记录中出现 2 次，最佳排名第 1，适合优先复盘详情。"
+      "bestRank": 2,
+      "latestDate": "2026-12-22",
+      "judgement": "近 7 次记录中出现 2 次，最佳排名第 2，适合优先复盘详情。"
     }
   ],
   "streaks": [
@@ -80,24 +79,24 @@
       "track": "12-16#3 -> 12-17#1 -> 12-18#1"
     },
     {
-      "repo": "heygen-com/hyperframes",
+      "repo": "Leonxlnx/cinetic",
       "days": 3,
-      "track": "12-15#3 -> 12-16#1 -> 12-17#2"
+      "track": "12-20#1 -> 12-21#1 -> 12-22#1"
     },
     {
-      "repo": "Leonxlnx/cinetic",
+      "repo": "google/GNM",
       "days": 2,
-      "track": "12-20#1 -> 12-21#1"
+      "track": "12-21#2 -> 12-22#2"
+    },
+    {
+      "repo": "heygen-com/hyperframes",
+      "days": 2,
+      "track": "12-16#1 -> 12-17#2"
     },
     {
       "repo": "shanraisshan/claude-code-best-practice",
       "days": 2,
       "track": "12-18#3 -> 12-19#2"
-    },
-    {
-      "repo": "twobirdsfly/Hentai-Park",
-      "days": 2,
-      "track": "12-15#1 -> 12-16#2"
     }
   ]
 }
