@@ -1,29 +1,42 @@
 {
-  "generatedAt": "2026-12-22T08:00:59.459808+08:00",
+  "generatedAt": "2026-12-23T08:02:40.226501+08:00",
   "projects": [
+    {
+      "repo": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "latestDate": "2026-12-23",
+      "latestRank": 1,
+      "tagsCn": [
+        "AI Agent",
+        "浏览器",
+        "Security",
+        "学术研究"
+      ],
+      "lastTagline": "在隔离沙箱中跑桌面、浏览器与终端任务的计算机使用代理 CLI"
+    },
+    {
+      "repo": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "latestDate": "2026-12-23",
+      "latestRank": 2,
+      "tagsCn": [
+        "学术研究",
+        "Digital Human",
+        "Graphics"
+      ],
+      "lastTagline": "Google 开源的参数化人头、人体统计模型与单目拟合工具链"
+    },
     {
       "repo": "Leonxlnx/cinetic",
       "url": "https://github.com/Leonxlnx/cinetic",
-      "latestDate": "2026-12-22",
-      "latestRank": 1,
+      "latestDate": "2026-12-23",
+      "latestRank": 3,
       "tagsCn": [
         "AI Agent",
         "Dev Tool",
         "Motion Design"
       ],
-      "lastTagline": "用编码代理把 brief 变成发布片脚本、动画和可改源码"
-    },
-    {
-      "repo": "google/GNM",
-      "url": "https://github.com/google/GNM",
-      "latestDate": "2026-12-22",
-      "latestRank": 2,
-      "tagsCn": [
-        "学术研究",
-        "3D Vision",
-        "Digital Human"
-      ],
-      "lastTagline": "Google 开源参数化人头、人体预览模型与单目拟合套件"
+      "lastTagline": "让编码代理用代码产出发布片与动效，同时交付可编辑工程"
     },
     {
       "repo": "debpalash/VoiceStudio",

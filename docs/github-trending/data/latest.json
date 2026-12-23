@@ -1,19 +1,111 @@
 {
-  "date": "2026-12-22",
-  "generatedAt": "2026-12-22T08:00:59.459808+08:00",
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T08:02:40.226501+08:00",
   "source": "https://github.com/trending?since=daily",
   "tags": [
     "AI Agent",
-    "Dev Tool",
-    "Motion Design",
+    "Browser",
+    "Security",
     "Research",
-    "3D Vision",
-    "Digital Human"
+    "Digital Human",
+    "Graphics"
   ],
-  "observation": "三项目今日同榜的共同点是把本地算力与代理工作流接进创作/研发：编码代理出片、参数化人体模型做感知、离线语音工作室。差异明显：cinetic 与 GNM 属新项目爆发，单日新增占总星约 22%–28%，PR 与 issue 迅速堆积；VoiceStudio 属 13 万总星的老项目回热，占比仅 1.23%。前两者用 MIT 与 Apache-2.0 降低试用门槛，VoiceStudio 的 AGPL-3.0 与声音克隆授权需更严合规审查；三者成片或输出都需人工终审。",
+  "observation": "三项目同属新项目爆发，单日新增占总星 18.7%–29.0%，共同点是都在把代理或模型推向“直接操作环境、产出物料”：NVIDIA NOCA 让代理在隔离沙箱操控桌面、浏览器与终端并录制动作，Google GNM 提供参数化人头、人体模型与单目拟合，cinetic 让编码代理产出可编辑发布片工程。差异在主体与成熟度：NOCA 与 GNM 为组织账号但版本极早期（v0.0.1、无公开 release），cinetic 为个人项目且 open issues 由 39 升至 59。三者都需人工审批与授权边界，不可当作生产交付。",
   "projects": [
     {
       "rank": 1,
+      "repo": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "tags": [
+        "AI Agent",
+        "Browser",
+        "Security",
+        "Research"
+      ],
+      "tagsCn": [
+        "AI Agent",
+        "浏览器",
+        "Security",
+        "学术研究"
+      ],
+      "tagline": "在隔离沙箱中跑桌面、浏览器与终端任务的计算机使用代理 CLI",
+      "starsToday": 2518,
+      "totalStars": 8677,
+      "starTodayRatio": 29.02,
+      "rankingStatus": "新进 TOP3",
+      "rankingTrack": "新上榜",
+      "activity": "1 天前有提交",
+      "license": "Apache-2.0",
+      "maintainer": "组织/公司/社区项目（NVIDIA Corporation）；有主页/组织资料，可进一步核实官方性",
+      "positioning": "面向做计算机使用代理安全与评测的研究团队：把自然语言目标下发到独立目标机，比较不同规划/执行模型，并检查工具审批、动作录制与结果。边界是实验工具包——沙箱由 NVIDIA OpenShell 提供，目标机与代理沙箱分离，控制器通过目标用户会话操作；不提供生产级 SLA，也不是开箱即用的桌面自动化产品。",
+      "whyWatch": "今日新增 2,518 星、总星 8,677，单日占比 29.02% 为三项最高；1 天前仍有提交，近 30 天 issue 更新 57、PR 更新 42，README 16,111 字符含安装、Demo 与文档入口，并公开 OSWorld、WebArena 等基准表。但版本仅 v0.0.1（12-16）、open issues 57，属典型早期爆发，需自行复现其自报结果。",
+      "changedSinceLast": "今日新进 TOP3，暂无昨日同榜对比",
+      "suitableFor": "适合研究 AI 代理安全与计算机使用能力的高校或企业实验室，以及已有虚拟机、沙箱运维能力，能固定测试账号与假凭据、愿意逐条复核工具审批与动作日志的工程团队。",
+      "notSuitableFor": "不适合想直接用它操作真实办公电脑、处理客户账号或财务系统的生产团队；也不适合缺乏虚拟化与沙箱运维能力、无人负责日志审计与合规检查的小团队，或要求稳定 API 与 SLA 的集成方。",
+      "risk": "代理会操控屏幕、浏览器与终端，存在越权、凭据泄露与沙箱逃逸风险，必须限定目标机与网络出口、隔离凭据并保留审批与人审。项目处实验阶段（v0.0.1），基准数字为自报结果需自行复现；Apache-2.0 只覆盖代码，不含模型与数据授权，也不构成厂商官方支持承诺。",
+      "bestPractice": "在一次性隔离 VM 中用可重复示例任务跑对照实验：固定任务集与假凭据，分别用两套规划/执行模型运行，导出动作录制与审批日志，统计成功率、人工接管次数与被拦截的越权尝试，形成失败案例清单后再决定是否扩大范围。",
+      "trialPlan": {
+        "install": "按 Quick Start 在独立机器准备 CLI（Go）与 agent（Python），启用 OpenShell 沙箱，配置一次性测试账号、假凭据与受限网络出口。",
+        "pilot": "从 examples/demos 选 3–5 个可重复任务，同一模型跑两次、换一套模型再跑一次，逐步记录每次工具审批提示与人工接管点。",
+        "evaluation": "任务成功率、需人工接管比例、被沙箱策略拦截的越权访问次数、动作日志可回放与可审计程度、单任务耗时与调用成本。",
+        "exit": "若出现凭据外泄、沙箱外访问、日志不可追溯，或成功率长期低于基线且人工接管频繁，则停止试点并退回纯 CLI 或脚本实验。"
+      },
+      "signals": {
+        "recentCommit": "2026-12-22",
+        "issuesUpdated30d": 57,
+        "prsUpdated30d": 42,
+        "latestRelease": "v0.0.1（2026-12-16）",
+        "readmeMaturity": "成熟",
+        "readmeSignals": "16,111 字符 / 18 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
+      }
+    },
+    {
+      "rank": 2,
+      "repo": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "tags": [
+        "Research",
+        "Digital Human",
+        "Graphics"
+      ],
+      "tagsCn": [
+        "学术研究",
+        "Digital Human",
+        "Graphics"
+      ],
+      "tagline": "Google 开源的参数化人头、人体统计模型与单目拟合工具链",
+      "starsToday": 2312,
+      "totalStars": 8187,
+      "starTodayRatio": 28.24,
+      "rankingStatus": "连续 3 次日报 TOP3",
+      "rankingTrack": "12-21#2 -> 12-22#2 -> 12-23#2",
+      "activity": "2 天前有提交",
+      "license": "Apache-2.0",
+      "maintainer": "组织/公司/社区项目（Google）；有主页/组织资料，可进一步核实官方性",
+      "positioning": "面向视觉、图形学与数字人预研团队：用 GNM Head 参数化人头统计模型与 GNM Body 预览做几何表示，用 GNM Head Prediction 做单目拟合，支持 NumPy/JAX/PyTorch 等框架。边界是人体模型仍为预览、暂无公开 release，不含身份识别、实时动捕或生产级 SLA；训练与推理数据的肖像与知情同意需由使用方自建。",
+      "whyWatch": "今日新增 2,312 星、总星 8,187，单日占比 28.24% 居第二；近 30 天 PR 更新 200、issue 更新 16，迭代密度在三个项目中最高，README 的安装、示例与文档入口齐备。但 open issues 由 62 增至 71，最近提交从 1 天前变为 2 天前，至今仍无公开 release，接口与精度稳定性需持续观察。",
+      "changedSinceLast": "上次记录为 2026-12-21 第 2 名，今日仍居第 2 名。日增 1,839→2,312、总星 6,569→8,187，单日占比 28.0%→28.24%；open issues 62→71 上升，近 30 天 issue 更新 10→16、PR 196→200；最近提交由 1 天前变为 2 天前，仍无公开 release，README 无显著新增内容。",
+      "suitableFor": "适合做头部与人体重建、表情驱动、数字人管线预研的视觉与图形团队，以及能在 PyTorch/JAX 下验证精度、接受 Apache-2.0 条款并愿意自建数据合规与授权流程的研发者与学术复现者。",
+      "notSuitableFor": "不适合需要开箱即用完整人体模型、实时动作捕捉或生产级 SLA 的产品团队；也不适合未取得被摄者授权就采集人脸、做身份识别、监控或深度伪造的应用，以及无力承担生物特征数据留存审计的小团队。",
+      "risk": "涉及人脸与生物特征：训练推理数据来源、被摄者知情同意、肖像与深度伪造合规须由使用方审查，Apache-2.0 只覆盖代码不等于数据授权。项目无公开 release、GNM Body 仅为预览、open issues 由 62 升至 71，接口与精度可能变动，不可默认输出可直接商用。",
+      "bestPractice": "在离线环境用合成人脸或已书面授权的样本跑 GNM Head 参数采样与 Head Prediction 单目拟合，对照自有基线记录重建误差、表情与姿态解耦效果；只做研究原型，不接入真实客户人脸库，输出经人工核验并留存授权与数据使用记录。",
+      "trialPlan": {
+        "install": "在 Linux/macOS 建隔离 Python 虚拟环境，按 README 及 Body、Prediction 指南安装 GNM Shape 与 GNM Head Prediction，锁定提交号与依赖版本。",
+        "pilot": "准备合成人脸与已授权样本各 20–50 例，先复现 README 示例，再跑参数采样与单目拟合，逐例记录失败原因。",
+        "evaluation": "重建与拟合误差、跨表情与姿态稳定性、不同框架实现结果一致性、推理耗时，以及数据授权与留档是否可审计。",
+        "exit": "若精度无法支撑目标场景、Body 预览接口变动频繁导致管线返工，或无法完成被摄者授权与数据留存审计，则暂停并仅保留论文级复现。"
+      },
+      "signals": {
+        "recentCommit": "2026-12-21",
+        "issuesUpdated30d": 16,
+        "prsUpdated30d": 200,
+        "latestRelease": "暂无公开 release",
+        "readmeMaturity": "成熟",
+        "readmeSignals": "6,821 字符 / 10 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
+      }
+    },
+    {
+      "rank": 3,
       "repo": "Leonxlnx/cinetic",
       "url": "https://github.com/Leonxlnx/cinetic",
       "tags": [
@@ -26,127 +118,35 @@
         "Dev Tool",
         "Motion Design"
       ],
-      "tagline": "用编码代理把 brief 变成发布片脚本、动画和可改源码",
-      "starsToday": 1926,
-      "totalStars": 8781,
-      "starTodayRatio": 21.93,
-      "rankingStatus": "连续 3 次日报 TOP3",
-      "rankingTrack": "12-20#1 -> 12-21#1 -> 12-22#1",
-      "activity": "3 天前有提交",
+      "tagline": "让编码代理用代码产出发布片与动效，同时交付可编辑工程",
+      "starsToday": 1949,
+      "totalStars": 10414,
+      "starTodayRatio": 18.72,
+      "rankingStatus": "连续 4 次日报 TOP3",
+      "rankingTrack": "12-20#1 -> 12-21#1 -> 12-22#1 -> 12-23#3",
+      "activity": "4 天前有提交",
       "license": "MIT",
       "maintainer": "个人项目；官方性未见强信号",
-      "positioning": "面向需要高频产出发布片、功能演示的独立开发者与小团队：由 Codex/Claude Code 把 brief 转成脚本、动画、配乐与可编辑工程，减少剪辑软件来回修改。边界是交付代码工程与素材，不替代品牌视觉规范、素材版权审核与成片人审，也不能拍实景或替代专业调色混音。",
-      "whyWatch": "今日新增 1,926 星、总星 8,781，单日占比 21.93%，仍属新项目集中增长；3 天前有提交，近 30 天 PR 更新 41、issue 更新 6，协作热度高于多数新榜项目。README 成熟，含安装、Demo 与文档入口，MIT 便于试用；但 open issues 升至 39，v3.0.0 之后尚无新版本，个人账号维护节奏需持续观察。",
-      "changedSinceLast": "上次记录为 2026-12-20 第 1 名。日增 1,369→1,926，单日占比 20.05%→21.93%；open issues 由 22 升至 39，近 30 天 PR 更新 25→41、issue 更新 4→6；最近提交由 2 天前变为 3 天前，release 仍为 v3.0.0（12-16）。",
-      "suitableFor": "适合需要高频产出产品发布片、功能演示与无解说短片的工程或增长团队，以及能写脚本、跑 Python/FFmpeg、接受成片人工终审并愿意维护自有渲染环境的独立开发者。",
-      "notSuitableFor": "不适合需要实景拍摄、外部配音演员或严格品牌视觉规范的大型营销项目；也不适合对字体、音乐与素材授权零容忍、无人做终端审核的合规团队，或无法排查 Python 与 FFmpeg 环境问题的用户。",
-      "risk": "个人账号项目，无公司或官方维护承诺；v3.0.0 发布后 open issues 由 22 升至 39，稳定性待观察。渲染依赖 Python 3.10+ 与带 libx264/ffprobe 的 FFmpeg，环境差异易失败。自动配乐、字体与素材授权需自行核实；对外发布片必须人工定稿、署名与终审，不能让代理直接发布或暗示品牌官方背书。",
-      "bestPractice": "用现有产品文档做一支 15–20 秒静音功能演示：把 brief、生成脚本与版本固定写入自有仓库 commit，代理只改配色、时长与文案参数，先渲染单帧确认再出整片，由人审终稿后沉淀为可复用发布片模板，避免每次从零提示并留下可回溯的变更记录。",
+      "positioning": "面向需高频产出发布片、功能演示与无解说短片的开发与增长团队：由 Codex 或 Claude Code 依 brief 写脚本、做动画、配乐并自检导出，同时交付可编辑代码工程。边界是产出代码与素材，不替代品牌视觉规范、素材版权审核与成片终审，也无法拍实景或替代专业调色与混音。",
+      "whyWatch": "今日新增 1,949 星、总星 10,414 为三项最高，但单日占比 18.72% 已由上次 21.93% 回落；近 30 天 PR 更新 58、issue 更新 9，协作仍活跃，README 含安装、Demo 与文档入口，MIT 便于试用。隐忧是 open issues 由 39 升至 59、最近提交退到 4 天前，v3.0.0 之后无新版本。",
+      "changedSinceLast": "上次记录为 2026-12-21 第 1 名，今日降至第 3 名。日增 1,926→1,949、总星 8,781→10,414，但单日占比 21.93%→18.72% 明显回落；open issues 39→59 继续上升，近 30 天 PR 41→58、issue 6→9；最近提交由 3 天前变为 4 天前，release 仍为 v3.0.0（12-16）。",
+      "suitableFor": "适合能写脚本、熟悉 Python 与 FFmpeg、需高频产出产品演示与静音短片的小团队或独立开发者；成片须经人工终审，并愿意把 brief、脚本与渲染版本纳入自有仓库管理以保证可回溯。",
+      "notSuitableFor": "不适合需要实景拍摄、外部配音演员或严格品牌视觉规范的大型营销项目；也不适合对字体、音乐与素材授权零容忍、无人做终端审核的合规团队，或无法自行排查 Python 与 FFmpeg 环境问题的用户。",
+      "risk": "个人账号项目，无公司或官方维护承诺；v3.0.0 之后无新版本且 open issues 由 39 升至 59，稳定性待观察。渲染依赖 Python 3.10+ 与含 libx264、ffprobe 的 FFmpeg，环境差异易失败。自动配乐、字体与素材授权需自行核实，对外发布必须人工定稿、署名与终审，不可让代理直接发布或暗示品牌官方背书。",
+      "bestPractice": "用现有产品文档做一支 15–20 秒静音功能演示：把 brief、生成脚本与版本号固定在自有仓库提交中，代理只改配色、时长与文案参数，先渲染单帧确认再出整片，人工终审后沉淀为可复用发布片模板，保留可回溯变更记录。",
       "trialPlan": {
-        "install": "二选一：通过 Codex/Claude Code 插件安装 Studio，或复制 skills/cinetic-studio 到代理 skills 目录；预装 Python 3.10+ 与含 libx264、ffprobe 的 FFmpeg，固定 v3.0.0 到独立测试仓库。",
-        "pilot": "以 1080p60、20 秒内功能演示试点，只在一支片子和一个代理上跑，先出单帧核查配色再整片渲染，输出放独立分支，不动现有设计资源。",
-        "evaluation": "记录 brief 到可看初版的耗时、渲染失败率与返工轮次、人工终审通过率、素材与配乐授权可核查性，并跟踪 open issues 是否继续攀升。",
-        "exit": "若单次渲染反复失败、成片需大量手工修补、授权链路无法确认，或团队无人承担终端审核，则停止扩大试点，回到人工剪辑流程。"
+        "install": "在独立测试仓库二选一安装：通过 Codex/Claude Code 插件装 Studio，或复制 skills/cinetic-studio 到代理 skills 目录；预装 Python 3.10+ 与含 libx264、ffprobe 的 FFmpeg，锁定 v3.0.0。",
+        "pilot": "以 1080p60、20 秒内的单支静音短片为目标，先渲染单帧确认版式与文案，再出整片，记录返工轮次与每处人工修改点。",
+        "evaluation": "渲染一次通过率、人工修改轮次、单支制作与渲染耗时、失败原因分布，以及字体/音乐/素材授权是否全部可追溯。",
+        "exit": "若渲染环境反复失败、成片需大量人工返工、素材授权无法追溯，或只有让代理直接对外发布才能交付，则停止并回到人工剪辑流程。"
       },
       "signals": {
         "recentCommit": "2026-12-19",
-        "issuesUpdated30d": 6,
-        "prsUpdated30d": 41,
+        "issuesUpdated30d": 9,
+        "prsUpdated30d": 58,
         "latestRelease": "v3.0.0（2026-12-16）",
         "readmeMaturity": "成熟",
         "readmeSignals": "5,395 字符 / 9 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
-      }
-    },
-    {
-      "rank": 2,
-      "repo": "google/GNM",
-      "url": "https://github.com/google/GNM",
-      "tags": [
-        "Research",
-        "3D Vision",
-        "Digital Human"
-      ],
-      "tagsCn": [
-        "学术研究",
-        "3D Vision",
-        "Digital Human"
-      ],
-      "tagline": "Google 开源参数化人头、人体预览模型与单目拟合套件",
-      "starsToday": 1839,
-      "totalStars": 6569,
-      "starTodayRatio": 28.0,
-      "rankingStatus": "连续 2 次日报 TOP3",
-      "rankingTrack": "12-21#2 -> 12-22#2",
-      "activity": "1 天前有提交",
-      "license": "Apache-2.0",
-      "maintainer": "组织/公司/社区项目（Google）；有主页/组织资料，可进一步核实官方性",
-      "positioning": "面向视觉、图形学与数字人研发团队：按最新 README 可用 GNM Head 参数化人头统计模型、GNM Body 人体与手部预览、GNM Head Prediction 单目拟合，支持 NumPy/JAX/PyTorch/TensorFlow。边界是人体模型仅为预览、无公开 release，不含身份识别与生产级 SLA，数据与肖像合规需使用方自建。",
-      "whyWatch": "Google 组织账号发布，今日新增 1,839 星、总星 6,569，单日占比 28.0%，为三项中最高集中度；1 天前仍有提交，近 30 天 PR 更新 196、issue 更新 10，open issues 由 65 降至 62。README 扩至 6,821 字符并新增 12-21 的 GNM Body 预览公告，示例与文档齐备，但至今无公开 release，版本稳定性需观察。",
-      "changedSinceLast": "上次记录为 2026-12-20 第 3 名。日增 1,240→1,839，但单日占比由 29.64% 略降至 28.0%，总星 4,183→6,569；open issues 65→62 小幅收敛，30 天 PR 更新 183→196、issue 更新 11→10；README 6,347→6,821 字符，新增 12-21 的人体模型预览公告，仍无公开 release。",
-      "suitableFor": "适合做头部/人体重建、表情驱动与数字人管线预研的视觉与图形团队，以及能在 PyTorch/JAX 中验证精度、接受 Apache-2.0 条款并自建数据合规流程的研发者；也适合学术基线复现与合成数据实验。",
-      "notSuitableFor": "不适合需要开箱即用完整人体模型、实时动作捕捉或生产级 SLA 的产品团队；也不适合未经被摄者授权就采集人脸、做身份识别、监控或深度伪造应用的场景，以及无力承担生物特征数据留存审计的小团队。",
-      "risk": "涉及人脸与生物特征：训练与推理数据、被摄者知情同意、肖像与深度伪造合规须由使用方审查，Apache-2.0 只覆盖代码，不等于数据与肖像授权。项目暂无公开 release，GNM Body 仅为预览，接口与精度可能变化；open issues 62 仍属早期，不可默认输出可直接商用。",
-      "bestPractice": "先在离线沙箱中用合成人脸或已授权样本跑 GNM Head 参数采样与 GNM Prediction 单目拟合，记录重建误差与表情/姿态解耦效果；只做研究原型，不接入真实客户人脸库，输出经人工核验与授权审计后再决定是否扩展范围。",
-      "trialPlan": {
-        "install": "按 README 在 Linux/macOS 建隔离 Python 环境，安装 GNM Shape 与 Prediction 及所选后端（NumPy/JAX/PyTorch/TensorFlow），固定 commit 与依赖版本，先跑示例脚本确认环境可用。",
-        "pilot": "选 5–10 个合成或已授权人脸样本做单目图像/短视频拟合；Body 预览另开分支试用，不与人头结果混用，逐条记录输入来源与人工审核结论。",
-        "evaluation": "评估重建误差与表情/姿态解耦、跨后端数值一致性、单样本耗时与显存占用；核查结果可解释性、人工修模量，以及授权与数据留存链路是否完整。",
-        "exit": "若重建质量低于原型阈值、跨后端结果不稳定，或无法建立被摄者授权与数据留存审计，则停止扩大试点，改用私有数据或商用方案。"
-      },
-      "signals": {
-        "recentCommit": "2026-12-21",
-        "issuesUpdated30d": 10,
-        "prsUpdated30d": 196,
-        "latestRelease": "暂无公开 release",
-        "readmeMaturity": "成熟",
-        "readmeSignals": "6,821 字符 / 10 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
-      }
-    },
-    {
-      "rank": 3,
-      "repo": "debpalash/VoiceStudio",
-      "url": "https://github.com/debpalash/VoiceStudio",
-      "tags": [
-        "AI",
-        "Audio",
-        "Local First",
-        "Dev Tool"
-      ],
-      "tagsCn": [
-        "AI",
-        "Audio",
-        "Local First",
-        "Dev Tool"
-      ],
-      "tagline": "本地优先的开源语音工作室：克隆、配音、听写与有声书",
-      "starsToday": 1640,
-      "totalStars": 133111,
-      "starTodayRatio": 1.23,
-      "rankingStatus": "非连续；上次 10-27 第1",
-      "rankingTrack": "10-27#1 -> 12-22#3",
-      "activity": "1 天前有提交",
-      "license": "AGPL-3.0",
-      "maintainer": "个人项目；有主页/组织资料，可进一步核实官方性",
-      "positioning": "面向有本机 GPU/Apple Silicon、要求音频不出内网的播客、课程与本地化小组：用桌面客户端加 Model Manager 组织音色克隆、声音设计、视频配音、听写转写与有声书批量队列，并暴露本地 API/MCP 与 watch folder 供代理调用，官方另有 Pro/Cloud 分层。边界是 646 语言只是目录而非质量承诺，各引擎与模型许可由上游决定，客户端仍标 BETA，成品需人工试听与授权确认。",
-      "whyWatch": "今日新增 1,640 星、总星 133,111，单日占比仅 1.23%，属大体量老项目回热；1 天前有提交，近 30 天 PR 更新 393、issue 更新 196，open issues 由 129 收敛到 68，协作与评审压力明显缓解。README 扩至 12,916 字符 / 12 个标题，安装、Demo、文档齐备，release 已推进到 v0.6.1（12-12），版本节奏跟上了讨论量。",
-      "changedSinceLast": "上次记录为 2026-10-26 第 2 名，间隔较长：日增 2,292→1,640，占比 2.57%→1.23%，但总星基盘显著变大；open issues 129→68、30 天 PR 更新 757→393、issue 更新 399→196，仍属高协作量；release 由 v0.5.7 推进到 v0.6.1（12-12），README 6,908→12,916 字符，新增 ACE Music 音乐生成入口与多语言界面说明。",
-      "suitableFor": "适合有独立显卡或 Apple Silicon、音频不便出内网的播客、课程与本地化小组，需要离线批量 TTS/ASR、视频配音与有声书，并愿意自调引擎、为每个克隆音色留存书面授权与合成标注的人。",
-      "notSuitableFor": "不适合没有独立显卡或 Apple Silicon、也不接受 Docker 的普通用户；不适合需要 SLA、长期兼容承诺与完整审计能力的生产系统；任何未取得声音所有者明示同意就复刻真人声纹并对外发布的场景都应排除。",
-      "risk": "语音克隆处于深度伪造与人格权争议中心，工具本身不做授权校验，须留存书面同意并显著标注合成；AGPL-3.0 在以在线服务形式对外提供时存在传染性义务，Pro/Cloud 与自托管条款需分开核对；646 语言与各引擎质量差异大，音乐与语音模型许可须逐版本确认。",
-      "bestPractice": "内部课程后期：先用已获书面授权的自有录音克隆一个音色，离线批量生成章节朗读与片头，人工逐段试听校对并显式标注为合成音，同时归档授权记录、引擎版本与模型许可清单，内部验收通过后再评估是否对外发布。",
-      "trialPlan": {
-        "install": "macOS/Linux 跑官方一键脚本，Windows 用 irm 命令或安装包；准备 GPU 或 Apple Silicon 与足够显存，先只启用默认 OmniVoice 引擎，固定 v0.6.1 与模型版本，避免一次拉满。",
-        "pilot": "选 10 分钟自有授权录音做一次克隆，配 5 分钟视频配音与一段听写；全程离线运行，输出放独立目录，不接入对外发布流程，同步归档授权文件。",
-        "evaluation": "评估合成自然度、音色相似度、时间轴对齐与字幕准确率、单分钟生成耗时和显存占用；核查授权与合成标注是否齐全、引擎与模型许可是否可商用。",
-        "exit": "若相似度或可懂度不达内部阈值、显存与耗时不可接受，或无法完成授权与许可清单核对，则停在内部试用，改用付费云服务或人工配音。"
-      },
-      "signals": {
-        "recentCommit": "2026-12-21",
-        "issuesUpdated30d": 196,
-        "prsUpdated30d": 393,
-        "latestRelease": "v0.6.1（2026-12-12）",
-        "readmeMaturity": "成熟",
-        "readmeSignals": "12,916 字符 / 12 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
       }
     }
   ]
