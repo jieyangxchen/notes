@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T08:02:40.226501+08:00",
-  "window": "2026-12-17..2026-12-23",
+  "generatedAt": "2026-12-24T08:06:15.545432+08:00",
+  "window": "2026-12-18..2026-12-24",
   "topProjects": [
     {
       "repo": "Leonxlnx/cinetic",
@@ -22,10 +22,10 @@
         "AI Agent",
         "Dev Tool"
       ],
-      "appearances": 4,
+      "appearances": 3,
       "bestRank": 1,
       "latestDate": "2026-12-20",
-      "judgement": "近 7 次记录中出现 4 次，最佳排名第 1，适合优先复盘详情。"
+      "judgement": "近 7 次记录中出现 3 次，最佳排名第 1，适合优先复盘详情。"
     },
     {
       "repo": "google/GNM",
@@ -41,16 +41,16 @@
       "judgement": "近 7 次记录中出现 3 次，最佳排名第 2，适合优先复盘详情。"
     },
     {
-      "repo": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
+      "repo": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
       "tagsCn": [
-        "Security",
         "AI Agent",
-        "Red Team"
+        "Security",
+        "学术研究"
       ],
       "appearances": 2,
       "bestRank": 1,
-      "latestDate": "2026-12-18",
+      "latestDate": "2026-12-24",
       "judgement": "近 7 次记录中出现 2 次，最佳排名第 1，适合优先复盘详情。"
     },
     {
@@ -74,19 +74,19 @@
       "track": "12-20#1 -> 12-21#1 -> 12-22#1 -> 12-23#3"
     },
     {
-      "repo": "mattpocock/skills",
-      "days": 4,
-      "track": "12-17#3 -> 12-18#2 -> 12-19#1 -> 12-20#2"
-    },
-    {
       "repo": "google/GNM",
       "days": 3,
       "track": "12-21#2 -> 12-22#2 -> 12-23#2"
     },
     {
-      "repo": "BitterSecurity/Decepticon",
+      "repo": "mattpocock/skills",
+      "days": 3,
+      "track": "12-18#2 -> 12-19#1 -> 12-20#2"
+    },
+    {
+      "repo": "NVIDIA/NOCA",
       "days": 2,
-      "track": "12-17#1 -> 12-18#1"
+      "track": "12-23#1 -> 12-24#1"
     },
     {
       "repo": "shanraisshan/claude-code-best-practice",

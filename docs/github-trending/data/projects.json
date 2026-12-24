@@ -1,18 +1,41 @@
 {
-  "generatedAt": "2026-12-23T08:02:40.226501+08:00",
+  "generatedAt": "2026-12-24T08:06:15.545432+08:00",
   "projects": [
     {
       "repo": "NVIDIA/NOCA",
       "url": "https://github.com/NVIDIA/NOCA",
-      "latestDate": "2026-12-23",
+      "latestDate": "2026-12-24",
       "latestRank": 1,
       "tagsCn": [
         "AI Agent",
-        "浏览器",
         "Security",
         "学术研究"
       ],
-      "lastTagline": "在隔离沙箱中跑桌面、浏览器与终端任务的计算机使用代理 CLI"
+      "lastTagline": "多机并行运行桌面/浏览器代理，录制动作与审批的隔离实验工具包"
+    },
+    {
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "latestDate": "2026-12-24",
+      "latestRank": 2,
+      "tagsCn": [
+        "AI Agent",
+        "Dev Tool",
+        "UI/UX"
+      ],
+      "lastTagline": "给编码代理注入设计规则的技能库，覆盖 194 类行业与 22 种技术栈"
+    },
+    {
+      "repo": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "latestDate": "2026-12-24",
+      "latestRank": 3,
+      "tagsCn": [
+        "浏览器",
+        "AI Agent",
+        "Dev Tool"
+      ],
+      "lastTagline": "让代理浏览网站并抓 HAR，自动生成带类型的 API 客户端代码"
     },
     {
       "repo": "google/GNM",
