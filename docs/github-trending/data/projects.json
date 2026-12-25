@@ -1,29 +1,42 @@
 {
-  "generatedAt": "2026-12-24T08:06:15.545432+08:00",
+  "generatedAt": "2026-12-25T08:00:55.934657+08:00",
   "projects": [
     {
-      "repo": "NVIDIA/NOCA",
-      "url": "https://github.com/NVIDIA/NOCA",
-      "latestDate": "2026-12-24",
+      "repo": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "latestDate": "2026-12-25",
       "latestRank": 1,
       "tagsCn": [
         "AI Agent",
-        "Security",
-        "学术研究"
+        "Dev Tool",
+        "Orchestration"
       ],
-      "lastTagline": "多机并行运行桌面/浏览器代理，录制动作与审批的隔离实验工具包"
+      "lastTagline": "自备订阅，在桌面、手机与远程主机上编排多代理干活的 ADE"
+    },
+    {
+      "repo": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "latestDate": "2026-12-25",
+      "latestRank": 2,
+      "tagsCn": [
+        "学术研究",
+        "AI Agent",
+        "Security",
+        "浏览器"
+      ],
+      "lastTagline": "英伟达开源实验工具：在隔离目标机上研究桌面与浏览器代理的安全边界"
     },
     {
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "latestDate": "2026-12-24",
-      "latestRank": 2,
+      "latestDate": "2026-12-25",
+      "latestRank": 3,
       "tagsCn": [
         "AI Agent",
         "Dev Tool",
-        "UI/UX"
+        "UI Design"
       ],
-      "lastTagline": "给编码代理注入设计规则的技能库，覆盖 194 类行业与 22 种技术栈"
+      "lastTagline": "给编程代理补设计判断的规则库，产出配色、字体与行业 UX 清单"
     },
     {
       "repo": "kalil0321/reverse-api-engineer",
@@ -812,18 +825,6 @@
         "学术研究"
       ],
       "lastTagline": "把代码库与文档解析成边可解释的本地知识图谱"
-    },
-    {
-      "repo": "stablyai/orca",
-      "url": "https://github.com/stablyai/orca",
-      "latestDate": "2026-10-22",
-      "latestRank": 3,
-      "tagsCn": [
-        "AI Agent",
-        "Dev Tool",
-        "Multi-Agent"
-      ],
-      "lastTagline": "多代理编排桌面端，每个代理独立 worktree 并行对比择优"
     },
     {
       "repo": "MadsLorentzen/ai-job-search",

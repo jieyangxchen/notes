@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T08:06:15.545432+08:00",
-  "window": "2026-12-18..2026-12-24",
+  "generatedAt": "2026-12-25T08:00:55.934657+08:00",
+  "window": "2026-12-19..2026-12-25",
   "topProjects": [
     {
       "repo": "Leonxlnx/cinetic",
@@ -16,15 +16,17 @@
       "judgement": "近 7 次记录中出现 4 次，最佳排名第 1，适合优先复盘详情。"
     },
     {
-      "repo": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
+      "repo": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
       "tagsCn": [
+        "学术研究",
         "AI Agent",
-        "Dev Tool"
+        "Security",
+        "浏览器"
       ],
       "appearances": 3,
       "bestRank": 1,
-      "latestDate": "2026-12-20",
+      "latestDate": "2026-12-25",
       "judgement": "近 7 次记录中出现 3 次，最佳排名第 1，适合优先复盘详情。"
     },
     {
@@ -41,29 +43,28 @@
       "judgement": "近 7 次记录中出现 3 次，最佳排名第 2，适合优先复盘详情。"
     },
     {
-      "repo": "NVIDIA/NOCA",
-      "url": "https://github.com/NVIDIA/NOCA",
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
       "tagsCn": [
         "AI Agent",
-        "Security",
-        "学术研究"
+        "Dev Tool"
       ],
       "appearances": 2,
       "bestRank": 1,
-      "latestDate": "2026-12-24",
+      "latestDate": "2026-12-20",
       "judgement": "近 7 次记录中出现 2 次，最佳排名第 1，适合优先复盘详情。"
     },
     {
-      "repo": "shanraisshan/claude-code-best-practice",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "tagsCn": [
         "AI Agent",
         "Dev Tool",
-        "Docs"
+        "UI Design"
       ],
       "appearances": 2,
       "bestRank": 2,
-      "latestDate": "2026-12-19",
+      "latestDate": "2026-12-25",
       "judgement": "近 7 次记录中出现 2 次，最佳排名第 2，适合优先复盘详情。"
     }
   ],
@@ -74,24 +75,24 @@
       "track": "12-20#1 -> 12-21#1 -> 12-22#1 -> 12-23#3"
     },
     {
+      "repo": "NVIDIA/NOCA",
+      "days": 3,
+      "track": "12-23#1 -> 12-24#1 -> 12-25#2"
+    },
+    {
       "repo": "google/GNM",
       "days": 3,
       "track": "12-21#2 -> 12-22#2 -> 12-23#2"
     },
     {
       "repo": "mattpocock/skills",
-      "days": 3,
-      "track": "12-18#2 -> 12-19#1 -> 12-20#2"
+      "days": 2,
+      "track": "12-19#1 -> 12-20#2"
     },
     {
-      "repo": "NVIDIA/NOCA",
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "days": 2,
-      "track": "12-23#1 -> 12-24#1"
-    },
-    {
-      "repo": "shanraisshan/claude-code-best-practice",
-      "days": 2,
-      "track": "12-18#3 -> 12-19#2"
+      "track": "12-24#2 -> 12-25#3"
     }
   ]
 }
