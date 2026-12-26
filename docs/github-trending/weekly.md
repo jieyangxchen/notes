@@ -1,6 +1,6 @@
 # GitHub Trending 近 7 次周报
 
-> 更新时间：2026-12-25。
+> 更新时间：2026-12-26。
 > 口径：最近 7 篇日报中进入 TOP3 的项目，按上榜次数、最佳排名和项目名排序。
 
 ## 最值得关注的 5 个项目
@@ -10,15 +10,15 @@
 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 4 | 1 | 2026-12-23 第 3 名 | 连续高频上榜，值得跟踪真实落地反馈 |
 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | 3 | 1 | 2026-12-25 第 2 名 | 连续高频上榜，值得跟踪真实落地反馈 |
 | [google/GNM](https://github.com/google/GNM) | 3 | 2 | 2026-12-23 第 2 名 | 连续高频上榜，值得跟踪真实落地反馈 |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | 2 | 1 | 2026-12-20 第 2 名 | 短期爆发，适合先小范围试用验证 |
-| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 2 | 2 | 2026-12-25 第 3 名 | 短期爆发，适合先小范围试用验证 |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 3 | 2 | 2026-12-26 第 2 名 | 连续高频上榜，值得跟踪真实落地反馈 |
+| [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | 2 | 3 | 2026-12-26 第 3 名 | 短期爆发，适合先小范围试用验证 |
 
 ## 最近 7 次记录
 
+- [2026-12-26](/github-trending/2026-12-26.md)
 - [2026-12-25](/github-trending/2026-12-25.md)
 - [2026-12-24](/github-trending/2026-12-24.md)
 - [2026-12-23](/github-trending/2026-12-23.md)
 - [2026-12-22](/github-trending/2026-12-22.md)
 - [2026-12-21](/github-trending/2026-12-21.md)
 - [2026-12-20](/github-trending/2026-12-20.md)
-- [2026-12-19](/github-trending/2026-12-19.md)

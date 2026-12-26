@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T08:00:55.934657+08:00",
-  "window": "2026-12-19..2026-12-25",
+  "generatedAt": "2026-12-26T08:04:15.965023+08:00",
+  "window": "2026-12-20..2026-12-26",
   "topProjects": [
     {
       "repo": "Leonxlnx/cinetic",
@@ -43,29 +43,30 @@
       "judgement": "近 7 次记录中出现 3 次，最佳排名第 2，适合优先复盘详情。"
     },
     {
-      "repo": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
-      "tagsCn": [
-        "AI Agent",
-        "Dev Tool"
-      ],
-      "appearances": 2,
-      "bestRank": 1,
-      "latestDate": "2026-12-20",
-      "judgement": "近 7 次记录中出现 2 次，最佳排名第 1，适合优先复盘详情。"
-    },
-    {
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "tagsCn": [
         "AI Agent",
         "Dev Tool",
-        "UI Design"
+        "Design"
+      ],
+      "appearances": 3,
+      "bestRank": 2,
+      "latestDate": "2026-12-26",
+      "judgement": "近 7 次记录中出现 3 次，最佳排名第 2，适合优先复盘详情。"
+    },
+    {
+      "repo": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "tagsCn": [
+        "浏览器",
+        "AI Agent",
+        "Dev Tool"
       ],
       "appearances": 2,
-      "bestRank": 2,
-      "latestDate": "2026-12-25",
-      "judgement": "近 7 次记录中出现 2 次，最佳排名第 2，适合优先复盘详情。"
+      "bestRank": 3,
+      "latestDate": "2026-12-26",
+      "judgement": "近 7 次记录中出现 2 次，最佳排名第 3，适合优先复盘详情。"
     }
   ],
   "streaks": [
@@ -85,14 +86,9 @@
       "track": "12-21#2 -> 12-22#2 -> 12-23#2"
     },
     {
-      "repo": "mattpocock/skills",
-      "days": 2,
-      "track": "12-19#1 -> 12-20#2"
-    },
-    {
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "days": 2,
-      "track": "12-24#2 -> 12-25#3"
+      "days": 3,
+      "track": "12-24#2 -> 12-25#3 -> 12-26#2"
     }
   ]
 }

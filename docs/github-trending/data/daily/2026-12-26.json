@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T08:04:15.965023+08:00",
+  "source": "https://github.com/trending?since=daily",
+  "tags": [
+    "AI Agent",
+    "Dev Tool",
+    "Mobile",
+    "Design",
+    "Browser"
+  ],
+  "observation": "三个项目都把编程代理当作入口，但三者的路线分化明显：dsh-Go 把多种 agent 装进手机并接管桌面，属于在存量高星基础上稳定升温（日增占比 3.06%），代价是 2,149 个 open issue 积压；ui-ux-pro-max-skill 是设计规则型技能资产，日增占比从 0.74% 回升到 1.14%，属于老项目回热，外部 PR 与 open issue 同步上升；reverse-api-engineer 日增占比 13.09%，继续快速破圈，靠浏览器抓取 HAR 流量生成类型化客户端。共同边界是：生成结果和自动化动作都必须先经过授权、限流与人工复核，不能直接投入生产；许可证则分为 AGPL-3.0 与 MIT 两类。",
+  "projects": [
+    {
+      "rank": 1,
+      "repo": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "tags": [
+        "AI Agent",
+        "Dev Tool",
+        "Mobile"
+      ],
+      "tagsCn": [
+        "AI Agent",
+        "Dev Tool",
+        "Mobile"
+      ],
+      "tagline": "手机端运行并遥控多代理的社区客户端，含队列与权限控制",
+      "starsToday": 2375,
+      "totalStars": 77592,
+      "starTodayRatio": 3.06,
+      "rankingStatus": "新进 TOP3",
+      "rankingTrack": "新上榜",
+      "activity": "2 天前有提交",
+      "license": "AGPL-3.0",
+      "maintainer": "个人项目；官方性未见强信号",
+      "positioning": "面向需要在手机、平板或外出途中随时查看并接管编码代理的个人开发者与小团队：把 DSH、Claude Code、Codex、Antigravity、Gemini CLI 等收进同一个 UI，本机打包运行时或经 SSH 连远程机器，并提供 MCP、插件市场与会话命令队列。边界是社区客户端而非官方发行，不提供模型能力，多端编排与手机自动化依赖系统无障碍、Shizuku、CoreDevice 等授权，敏感操作默认拦截但不等同安全审计。",
+      "whyWatch": "总星 77,592、今日 +2,375，日增占比 3.06%，属于高基数下的稳定升温而非单日爆发；2 天前有提交，release v2.3.3（2026-12-23）还在更新，README 8,374 字符含安装、示例与架构文档，六平台均有构建产物。反向信号是 open issue 2,149、近 30 天 issue 更新 1,421、PR 更新 1,025，反馈速度远高于修复速度，社区客户端定位与官方性未见强信号。",
+      "changedSinceLast": "今日新进 TOP3，暂无昨日同榜对比",
+      "suitableFor": "适合手里已经并行使用多个编码代理、经常在通勤或外出时查看并接管长任务的个人开发者与小团队；使用者需要能接受自签名 IPA/HAP 侧载，愿意审阅插件与 MCP 来源，并为 SSH 与 API key 做最小权限配置。",
+      "notSuitableFor": "不适合需要官方支持、SLA 或合规审计的企业团队；也不适合把密码、支付、企业账号交给手机自动化代跑的用户，以及无法承担 AGPL-3.0 网络分发义务的闭源产品场景。",
+      "risk": "社区项目且非官方发行，README 自述会捆绑 DSH 0.3.0-rc.2 等 RC 版本；Android 无障碍、Shizuku、iOS CoreDevice 自动化以及端到端加密的历史回放都会触及本机凭据与设备权限。2,149 个 open issue 说明已知缺陷可能长期未修；AGPL-3.0 对通过网络提供的服务有额外义务；自签名安装包必须自行核对来源、校验和签名。",
+      "bestPractice": "在团队内部建一个 Agent Hive 房间，只把只读查询类任务（日志汇总、文档检索、代码解释）交给手机端代理，写操作与发布类命令全部进入人工审批队列；API key 用独立低权限账号，插件与 MCP 采用白名单并记录版本，SSH 只连可回滚的测试机。",
+      "trialPlan": {
+        "install": "从 GitHub Releases 取对应平台包（Android arm64 APK、iOS 自签名 IPA、HarmonyOS HAP 或桌面安装包），核对校验值，用独立低权限 API key 配置模型渠道，SSH 目标限定为可回滚测试机。",
+        "pilot": "在测试机接入一个代理，跑 2-3 个只读任务（日志检索、文档整理），期间开启命令队列，所有写操作设为需要人工确认，观察手机自动化步骤是否触发敏感权限或读取凭据。",
+        "evaluation": "任务一次完成率、人工确认拦截次数、命令队列响应延迟、插件与 MCP 是否越权读取文件或密钥、崩溃与已知 issue 命中情况、单任务 token 消耗。",
+        "exit": "出现凭据越权访问、自动化绕过人工确认、关键任务反复失败且相关 issue 长期无响应，或组织无法接受 AGPL-3.0 义务时停止使用，退回桌面端官方 CLI。"
+      },
+      "signals": {
+        "recentCommit": "2026-12-24",
+        "issuesUpdated30d": 1421,
+        "prsUpdated30d": 1025,
+        "latestRelease": "v2.3.3（2026-12-23）",
+        "readmeMaturity": "成熟",
+        "readmeSignals": "8,374 字符 / 5 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
+      }
+    },
+    {
+      "rank": 2,
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "tags": [
+        "AI Agent",
+        "Dev Tool",
+        "Design"
+      ],
+      "tagsCn": [
+        "AI Agent",
+        "Dev Tool",
+        "Design"
+      ],
+      "tagline": "为编程代理注入设计推理规则，产出配色字体与 UX 清单的技能",
+      "starsToday": 1962,
+      "totalStars": 171737,
+      "starTodayRatio": 1.14,
+      "rankingStatus": "连续 3 次日报 TOP3",
+      "rankingTrack": "12-24#2 -> 12-25#3 -> 12-26#2",
+      "activity": "1 天前有提交",
+      "license": "MIT",
+      "maintainer": "组织/公司/社区项目（Next Level Builder）；有主页/组织资料，可进一步核实官方性",
+      "positioning": "面向用 Claude Code、Cursor、Codex 等代理快速产出界面的前端与全栈开发者：把行业推理规则、配色与字体搭配、UX 检查清单作为提示资产喂给模型，把风格与布局决策提前完成，减少反复改稿。边界是规则文档加示例代码的技能包，不做渲染引擎、不交付可维护的生产组件库，也不提供无障碍认证、品牌合规审核或可用性验证，最终视觉与交互仍须人工评审。",
+      "whyWatch": "总星 171,737、今日 +1,962，日增占比由上一档 0.74% 抬到 1.14%，热度形态从低占比回热转为明显放量；1 天前有提交，近 30 天 PR 更新 192、issue 更新 37，外部贡献与反馈同步走高，README 21,613 字符、82 个标题，安装、示例与多语言文档齐全。反向信号是 open issue 由 138 升至 183，最新 release 仍停在 v2.15.0（2026-08-13），版本节奏落后于热度与积压增长。",
+      "changedSinceLast": "相比上次记录（总星 169,979、日增 1,251、占比 0.74%、open issue 138、PR 更新 144），今日总星 171,737、日增增至 1,962、占比 1.14%，热度由回热转为放量；open issue 138→183、PR 更新 144→192，反馈积压继续抬高；release 仍为 v2.15.0（2026-08-13），最近提交保持 1 天前，规则体系与功能定位无公开变化。",
+      "suitableFor": "适合用编程代理搭管理后台、营销落地页或移动端原型的开发者，以及具备基本设计评审能力、希望把配色与布局决策提前、减少改稿轮次的中小团队；也适合作为团队内部设计规范条目的候选起点。",
+      "notSuitableFor": "不适合已有强品牌规范、需要设计系统治理或无障碍合规审计的大型组织；也不适合没有设计评审人、把生成界面直接上线的团队，或期望直接获得可维护生产级组件库的使用者。",
+      "risk": "README 含大量自我推广与关联项目链接，演示素材自述为视觉灵感、非基准测试、历史录像，效果不能当作真实产出证据；基于规则的推荐容易让不同产品界面同质化；配色、字体与示例资源的商用授权需逐项核查。17 万星与 1.14% 的日增占比只反映关注度，不等于设计质量，必须人工评审并做对比度、键盘可达性检查，避免生成代码带入授权不明的资源。",
+      "bestPractice": "立项阶段先用技能产出 2-3 套候选设计方向（配色、字体、间距 token 与布局建议），与现有组件库对齐后只采纳 token 层建议，提交设计评审并做对比度与键盘可达性检查，通过后固化为团队文档规则条目，生成的页面代码仅作草稿。",
+      "trialPlan": {
+        "install": "按仓库安装说明将技能接入所用代理（Claude Code、Cursor、Codex、Copilot 等），在示例项目上确认技能被正确触发并能读取行业规则与清单。",
+        "pilot": "选一个低风险真实需求（内部看板或营销落地页），让代理基于技能生成一套设计与实现草稿，记录生成范围、被采纳的 token 与人工修改处。",
+        "evaluation": "设计评审通过率、返工轮次、对比度与键盘可达性检查结果、生成代码与现有组件库的一致度、是否引入授权不明素材或外部资源引用。",
+        "exit": "若生成结果反复偏离品牌规范、返工成本高于手写，或团队无法安排设计评审与可访问性检查，则停用技能并回退到既有设计规范。"
+      },
+      "signals": {
+        "recentCommit": "2026-12-25",
+        "issuesUpdated30d": 37,
+        "prsUpdated30d": 192,
+        "latestRelease": "v2.15.0（2026-08-13）",
+        "readmeMaturity": "成熟",
+        "readmeSignals": "21,613 字符 / 82 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
+      }
+    },
+    {
+      "rank": 3,
+      "repo": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "tags": [
+        "Browser",
+        "AI Agent",
+        "Dev Tool"
+      ],
+      "tagsCn": [
+        "浏览器",
+        "AI Agent",
+        "Dev Tool"
+      ],
+      "tagline": "抓取浏览器网络流量为 HAR，用模型生成类型化 API 客户端",
+      "starsToday": 1504,
+      "totalStars": 11492,
+      "starTodayRatio": 13.09,
+      "rankingStatus": "非连续；上次 12-24 第3",
+      "rankingTrack": "12-24#3 -> 12-26#3",
+      "activity": "1 天前有提交",
+      "license": "MIT",
+      "maintainer": "个人项目；有主页/组织资料，可进一步核实官方性",
+      "positioning": "面向需要把站点数据接进自建流水线的开发者与自动化工程师：由人手动或代理自主浏览目标站点，网络流量捕获成 HAR，再由配置的模型读取流量并生成 Python、TypeScript、Go 等多语言客户端，省去手抄 cURL 与拼接请求。边界是复用前端真实调用的接口，不绕过登录、付费墙或验证码，生成代码不保证正确，也不承担限流与条款合规责任。",
+      "whyWatch": "总星 11,492、今日 +1,504，日增占比 13.09%，连续第二天快速破圈且占比继续抬升；1 天前有提交，近 30 天 PR 更新 144、issue 更新 24，open issue 从 7 升至 14，外部贡献明显多于问题讨论；README 23,348 字符含安装、Demo 与平台限制说明，release 仍为 v0.19.0（2026-12-23）。需注意快速迭代期间 CLI 行为与浏览器依赖易变，合并速度可能快于审计。",
+      "changedSinceLast": "相比上次记录（总星 8,562、日增 851、占比 9.94%、open issue 7、PR 更新 122、README 17,625 字符），总星升至 11,492、日增 1,504、占比 13.09%，关注度继续加速增长；open issue 7→14、PR 更新 122→144，问题反馈开始累积；README 扩至 23,348 字符并新增桌面端录制 Demo；release 仍为 v0.19.0（2026-12-23），最近提交保持 1 天前。",
+      "suitableFor": "适合做内部数据集成、公开信息看板或原型验证的开发者：目标站点条款允许访问、使用自建或经授权账号、能逐接口审阅生成代码并补分页、重试与限流，团队中有人负责条款、隐私与频率合规判断。",
+      "notSuitableFor": "不适合用于绕过登录、付费墙、验证码或批量抓取受限数据的场景；也不适合没有条款与隐私审查流程、或打算把生成客户端不经 code review 直接上生产的团队，以及需要稳定 API 接口约定的企业集成。",
+      "risk": "合规与授权是首要边界：复用站点内部接口可能违反服务条款与 robots 约定，Demo 演示第三方平台抓取不等于已获授权；chrome-mcp 模式复用本机浏览器会话会触及既有 cookie 与账号安全；生成代码可能硬编码密钥、写错端点或缺少错误处理。个人项目高频迭代且已放弃 Intel macOS 与 32 位 Windows 支持，依赖与 CLI 行为易变，必须授权、限频并人工审计后使用。",
+      "bestPractice": "用可控测试账号在条款允许的站点跑 agent 模式，把 HAR 与生成客户端一并纳入仓库，逐接口对照 DevTools 校验字段、分页与鉴权头，补齐重试、限流与错误处理，密钥一律走环境变量，并将生成代码标记为草稿进入 code review 与抓取频率监控。",
+      "trialPlan": {
+        "install": "按 README 在 Linux、Apple Silicon macOS 或 64 位 Windows 安装 CLI，配置模型提供方与 Chrome MCP 或 Playwright 浏览器工具，不通过降级 cryptography 恢复旧平台支持。",
+        "pilot": "选一个条款允许、数据非敏感站点，用测试账号先跑 manual 模式抓包生成客户端，再用 agent 模式跑同一目标对比差异，全程记录捕获流量、账号使用与模型调用。",
+        "evaluation": "客户端一次跑通率、字段与分页正确率、需人工修补接口占比、是否复用真实账号 cookie、单次运行模型成本与耗时、抓取频率是否触发站点限流。",
+        "exit": "若目标站点条款禁止该用法、抓包暴露真实凭据或诱发二次验证、生成代码错误率长期高于手写成本，则停止使用并改用官方 API 或人工授权渠道。"
+      },
+      "signals": {
+        "recentCommit": "2026-12-25",
+        "issuesUpdated30d": 24,
+        "prsUpdated30d": 144,
+        "latestRelease": "v0.19.0（2026-12-23）",
+        "readmeMaturity": "成熟",
+        "readmeSignals": "23,348 字符 / 18 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
+      }
+    }
+  ]
+}

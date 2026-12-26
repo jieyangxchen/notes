@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-25T08:00:55.934657+08:00",
+  "generatedAt": "2026-12-26T08:04:15.965023+08:00",
   "projects": [
+    {
+      "repo": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "latestDate": "2026-12-26",
+      "latestRank": 1,
+      "tagsCn": [
+        "AI Agent",
+        "Dev Tool",
+        "Mobile"
+      ],
+      "lastTagline": "手机端运行并遥控多代理的社区客户端，含队列与权限控制"
+    },
+    {
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "latestDate": "2026-12-26",
+      "latestRank": 2,
+      "tagsCn": [
+        "AI Agent",
+        "Dev Tool",
+        "Design"
+      ],
+      "lastTagline": "为编程代理注入设计推理规则，产出配色字体与 UX 清单的技能"
+    },
+    {
+      "repo": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "latestDate": "2026-12-26",
+      "latestRank": 3,
+      "tagsCn": [
+        "浏览器",
+        "AI Agent",
+        "Dev Tool"
+      ],
+      "lastTagline": "抓取浏览器网络流量为 HAR，用模型生成类型化 API 客户端"
+    },
     {
       "repo": "stablyai/orca",
       "url": "https://github.com/stablyai/orca",
@@ -25,30 +61,6 @@
         "浏览器"
       ],
       "lastTagline": "英伟达开源实验工具：在隔离目标机上研究桌面与浏览器代理的安全边界"
-    },
-    {
-      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "latestDate": "2026-12-25",
-      "latestRank": 3,
-      "tagsCn": [
-        "AI Agent",
-        "Dev Tool",
-        "UI Design"
-      ],
-      "lastTagline": "给编程代理补设计判断的规则库，产出配色、字体与行业 UX 清单"
-    },
-    {
-      "repo": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "latestDate": "2026-12-24",
-      "latestRank": 3,
-      "tagsCn": [
-        "浏览器",
-        "AI Agent",
-        "Dev Tool"
-      ],
-      "lastTagline": "让代理浏览网站并抓 HAR，自动生成带类型的 API 客户端代码"
     },
     {
       "repo": "google/GNM",
