@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-26T08:04:15.965023+08:00",
+  "generatedAt": "2026-12-27T08:04:11.715990+08:00",
   "projects": [
+    {
+      "repo": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "latestDate": "2026-12-27",
+      "latestRank": 1,
+      "tagsCn": [
+        "浏览器",
+        "Dev Tool",
+        "AI Agent"
+      ],
+      "lastTagline": "把站点真实流量转成多语言 API 客户端，省去手抄 cURL"
+    },
+    {
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "latestDate": "2026-12-27",
+      "latestRank": 2,
+      "tagsCn": [
+        "AI Agent",
+        "Frontend",
+        "Dev Tool"
+      ],
+      "lastTagline": "给编程代理提供设计规则，快速产出多平台 UI/UX 方案"
+    },
+    {
+      "repo": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "latestDate": "2026-12-27",
+      "latestRank": 3,
+      "tagsCn": [
+        "AI Agent",
+        "学术研究",
+        "Personal Assistant"
+      ],
+      "lastTagline": "自建 AI 新闻雷达，每天生成中英文双语简报"
+    },
     {
       "repo": "ccch1mneyyy/dsh-Go",
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
@@ -12,30 +48,6 @@
         "Mobile"
       ],
       "lastTagline": "手机端运行并遥控多代理的社区客户端，含队列与权限控制"
-    },
-    {
-      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "latestDate": "2026-12-26",
-      "latestRank": 2,
-      "tagsCn": [
-        "AI Agent",
-        "Dev Tool",
-        "Design"
-      ],
-      "lastTagline": "为编程代理注入设计推理规则，产出配色字体与 UX 清单的技能"
-    },
-    {
-      "repo": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "latestDate": "2026-12-26",
-      "latestRank": 3,
-      "tagsCn": [
-        "浏览器",
-        "AI Agent",
-        "Dev Tool"
-      ],
-      "lastTagline": "抓取浏览器网络流量为 HAR，用模型生成类型化 API 客户端"
     },
     {
       "repo": "stablyai/orca",
