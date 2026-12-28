@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T08:04:11.715990+08:00",
-  "window": "2026-12-21..2026-12-27",
+  "generatedAt": "2026-12-28T08:01:00.696158+08:00",
+  "window": "2026-12-22..2026-12-28",
   "topProjects": [
     {
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -14,19 +14,6 @@
       "bestRank": 2,
       "latestDate": "2026-12-27",
       "judgement": "近 7 次记录中出现 4 次，最佳排名第 2，适合优先复盘详情。"
-    },
-    {
-      "repo": "Leonxlnx/cinetic",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "tagsCn": [
-        "AI Agent",
-        "Dev Tool",
-        "Motion Design"
-      ],
-      "appearances": 3,
-      "bestRank": 1,
-      "latestDate": "2026-12-23",
-      "judgement": "近 7 次记录中出现 3 次，最佳排名第 1，适合优先复盘详情。"
     },
     {
       "repo": "NVIDIA/NOCA",
@@ -56,17 +43,30 @@
       "judgement": "近 7 次记录中出现 3 次，最佳排名第 1，适合优先复盘详情。"
     },
     {
-      "repo": "google/GNM",
-      "url": "https://github.com/google/GNM",
+      "repo": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
       "tagsCn": [
-        "学术研究",
-        "Digital Human",
-        "Graphics"
+        "AI Agent",
+        "Dev Tool",
+        "Motion Design"
       ],
-      "appearances": 3,
-      "bestRank": 2,
+      "appearances": 2,
+      "bestRank": 1,
       "latestDate": "2026-12-23",
-      "judgement": "近 7 次记录中出现 3 次，最佳排名第 2，适合优先复盘详情。"
+      "judgement": "近 7 次记录中出现 2 次，最佳排名第 1，适合优先复盘详情。"
+    },
+    {
+      "repo": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "tagsCn": [
+        "AI Agent",
+        "学术研究",
+        "Dev Tool"
+      ],
+      "appearances": 2,
+      "bestRank": 2,
+      "latestDate": "2026-12-28",
+      "judgement": "近 7 次记录中出现 2 次，最佳排名第 2，适合优先复盘详情。"
     }
   ],
   "streaks": [
@@ -76,19 +76,24 @@
       "track": "12-24#2 -> 12-25#3 -> 12-26#2 -> 12-27#2"
     },
     {
-      "repo": "Leonxlnx/cinetic",
-      "days": 3,
-      "track": "12-21#1 -> 12-22#1 -> 12-23#3"
-    },
-    {
       "repo": "NVIDIA/NOCA",
       "days": 3,
       "track": "12-23#1 -> 12-24#1 -> 12-25#2"
     },
     {
+      "repo": "Leonxlnx/cinetic",
+      "days": 2,
+      "track": "12-22#1 -> 12-23#3"
+    },
+    {
+      "repo": "Thysrael/Horizon",
+      "days": 2,
+      "track": "12-27#3 -> 12-28#2"
+    },
+    {
       "repo": "google/GNM",
-      "days": 3,
-      "track": "12-21#2 -> 12-22#2 -> 12-23#2"
+      "days": 2,
+      "track": "12-22#2 -> 12-23#2"
     },
     {
       "repo": "kalil0321/reverse-api-engineer",
