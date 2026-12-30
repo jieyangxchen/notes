@@ -1,6 +1,44 @@
 {
-  "generatedAt": "2026-12-29T08:17:50.364976+08:00",
+  "generatedAt": "2026-12-30T08:00:37.382423+08:00",
   "projects": [
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "latestDate": "2026-12-30",
+      "latestRank": 1,
+      "tagsCn": [
+        "AI Agent",
+        "Security",
+        "渗透测试"
+      ],
+      "lastTagline": "LangGraph 驱动的红队代理，串联侦察与低风险验证留痕流程"
+    },
+    {
+      "repo": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "latestDate": "2026-12-30",
+      "latestRank": 2,
+      "tagsCn": [
+        "AI Agent",
+        "Agent Skills",
+        "美术生成",
+        "浏览器"
+      ],
+      "lastTagline": "一句需求生成 2D 角色、动作与可玩小游戏的 Agent 技能包"
+    },
+    {
+      "repo": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "latestDate": "2026-12-30",
+      "latestRank": 3,
+      "tagsCn": [
+        "AI Agent",
+        "IM 客户端",
+        "接口自动化",
+        "Security"
+      ],
+      "lastTagline": "不依赖官方微信的开源客户端，给 CLI、API 与 Agent 用"
+    },
     {
       "repo": "Panniantong/Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
@@ -24,18 +62,6 @@
         "Dev Tool"
       ],
       "lastTagline": "按信源抓取再由 LLM 归纳成双语日报，可推飞书或 webhook"
-    },
-    {
-      "repo": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "latestDate": "2026-12-29",
-      "latestRank": 3,
-      "tagsCn": [
-        "Security",
-        "AI Agent",
-        "Red Team"
-      ],
-      "lastTagline": "LangGraph 红队代理，把侦察、信息汇总与报告串成留痕流程"
     },
     {
       "repo": "HeyPuter/everything",

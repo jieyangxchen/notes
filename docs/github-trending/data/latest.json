@@ -1,150 +1,154 @@
 {
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T08:17:50.364976+08:00",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T08:00:37.382423+08:00",
   "source": "https://github.com/trending?since=daily",
   "tags": [
-    "Browser",
     "AI Agent",
-    "Dev Tool",
-    "Research",
     "Security",
-    "Red Team"
+    "渗透测试",
+    "Agent Skills",
+    "美术生成",
+    "Browser"
   ],
-  "observation": "今日 TOP3 共同点是把模型接到外部世界：Agent-Reach 补取数、Horizon 做信息降噪、Decepticon 做安全验证，三者均为个人或小组织维护、当天均有提交、README 成熟，而未关闭 issue 同步上升，说明热度先于维护能力。差异在增长结构与风险等级：Agent-Reach 日增占比 1.74%，属老项目回热；Horizon 8.19%、Decepticon 5.48% 均属破圈式升温，而 Decepticon 还叠加双用途合规与 release 滞后的双重约束。",
+  "observation": "三个上榜项目都在把模型能力落到具体工作流，但落点与成熟度差异明显。Decepticon 连续上榜、日增 2,508 星仍在加速，靠成熟 README 与高活跃 PR 维持热度，短板是发布版仍停 v2.2.2；agent-sprite-forge 以 Agent 技能做 2D 美术与可玩原型，日增占比 16.09% 属新爆发，但成图版权与素材来源需自查；agent-wechat 日增占比 36.77% 为三项最高，用 Rust 直连协议替代官方客户端，能力最激进、合规与封号风险也最重。共同点是三者都依赖第三方订阅或账号凭据，放权前必须限定权限范围、留痕并保留人工确认闸门。",
   "projects": [
     {
       "rank": 1,
-      "repo": "Panniantong/Agent-Reach",
-      "url": "https://github.com/Panniantong/Agent-Reach",
-      "tags": [
-        "Browser",
-        "AI Agent",
-        "Dev Tool"
-      ],
-      "tagsCn": [
-        "浏览器",
-        "AI Agent",
-        "Dev Tool"
-      ],
-      "tagline": "一条 CLI 加 MCP 接入六平台搜索与字幕读取，免逐家申请付费 API",
-      "starsToday": 2232,
-      "totalStars": 128603,
-      "starTodayRatio": 1.74,
-      "rankingStatus": "连续 2 次日报 TOP3",
-      "rankingTrack": "12-28#1 -> 12-29#1",
-      "activity": "1 天前有提交",
-      "license": "MIT",
-      "maintainer": "个人项目；有主页/组织资料，可进一步核实官方性",
-      "positioning": "面向预算敏感的个人开发者与小团队：把小红书、B站、YouTube、Reddit、X、GitHub 的搜索与正文/字幕读取收进一条 CLI 与 MCP，供 Claude Code、Cursor 等代理调用，省去逐平台申请付费接口。能力边界只到取数与初步结构化，需自备本地 Cookie 与代理，不做授权合规判断，不做事实核查，平台改版或限频时模块可能失效。",
-      "whyWatch": "今日新增 2,232 星、日增占比 1.74%，总星 128,603，仍属老项目回热而非新品脉冲；1 天前有提交，近 30 天 issue 更新 76、PR 更新 163，v1.6.3（2026-12-22）已发布，README 成熟且安装与文档入口齐全、有 Demo。反向信号是未关闭 issue 已到 301，规模不小，需观察维护者能否消化。",
-      "changedSinceLast": "较上次记录：日增由 1,913 升至 2,232，占比由 1.51% 升至 1.74%，总星由 126,639 增至 128,603；最近提交由 4 天前收窄到 1 天前，PR 更新由 155 增至 163，issue 更新 76 基本持平，release 仍为 v1.6.3；未关闭 issue 由 293 增至 301，积压继续小幅上升，需看后续是否被消化。",
-      "suitableFor": "适合预算敏感、要借代理读取社媒与视频字幕做调研、选品或舆情初筛的个人开发者与小团队；也适合愿意手工配置本地 Cookie、明确把抓取结果只当线索不当结论，并接受低频、小批量使用的隐私敏感用户。",
-      "notSuitableFor": "不适合对实时性与稳定性有要求的生产系统或大规模商业采集，平台一改版相应模块即可能失效；也不适合将未获授权的抓取内容对外发布或用于商业决策，以及不熟悉 Cookie、代理、限速排队与日志排查，期望零维护开箱即用的用户。",
-      "risk": "属浏览器抓取类双用途工具：须自行确认目标站点服务条款与 robots 边界，登录态内容必须确认账号授权；本地 Cookie、代理凭据属敏感信息，应离线保存、最小权限授予、限制请求频率并禁止提交仓库。项目由个人维护且未关闭 issue 已达 301 个，抓取结果在对外引用前必须人工核对来源与表述。",
-      "bestPractice": "做竞品或技术选型调研时只启用 1 至 2 个平台模块：先运行体检命令确认连通性，再用本地 Cookie 以低频分层抓取，把结果连同来源链接与抓取时间写入本地文件，交由代理归纳后人工抽样核对来源与措辞，确认无误再进入正式结论。",
-      "trialPlan": {
-        "install": "按 README 用 Python 环境安装并接入单一 Agent（Claude Code 或 Cursor），只配置一个平台的本地 Cookie，凭据放独立环境变量或本地文件，先跑体检命令确认连通性。",
-        "pilot": "选小红书或 B 站一个平台，用 3 至 5 个关键词低频抓取约 20 条内容与评论，全程限速并记录请求时间，结果只写入本地目录，不接生产数据，不开启其他平台模块。",
-        "evaluation": "看三项：连通成功率与失败原因分布、模块 7 天内是否因平台改版失效、抓取条目与人工核对的一致比例；同时统计单条请求耗时与触发限频次数。",
-        "exit": "若 7 天内失效超过 2 次、人工核对一致率低于 80%、出现账号风控或限频封禁，或维护者长期不响应且 issue 积压继续扩大，即停止接入并回退到人工检索或官方 API。"
-      },
-      "signals": {
-        "recentCommit": "2026-12-28",
-        "issuesUpdated30d": 76,
-        "prsUpdated30d": 163,
-        "latestRelease": "v1.6.3（2026-12-22）",
-        "readmeMaturity": "成熟",
-        "readmeSignals": "7,433 字符 / 18 个标题 / 有安装说明 / Demo 不明显 / 有文档入口"
-      }
-    },
-    {
-      "rank": 2,
-      "repo": "Thysrael/Horizon",
-      "url": "https://github.com/Thysrael/Horizon",
-      "tags": [
-        "AI Agent",
-        "Research",
-        "Dev Tool"
-      ],
-      "tagsCn": [
-        "AI Agent",
-        "学术研究",
-        "Dev Tool"
-      ],
-      "tagline": "按信源抓取再由 LLM 归纳成双语日报，可推飞书或 webhook",
-      "starsToday": 1853,
-      "totalStars": 22630,
-      "starTodayRatio": 8.19,
-      "rankingStatus": "连续 3 次日报 TOP3",
-      "rankingTrack": "12-27#3 -> 12-28#2 -> 12-29#2",
-      "activity": "0 天前有提交",
-      "license": "MIT",
-      "maintainer": "个人项目；有主页/组织资料，可进一步核实官方性",
-      "positioning": "面向想自建信息管线的个人开发者、研究者与小团队：按配置信源定时抓取，交 LLM 去噪归纳为中英文日报，经 MCP、飞书机器人或 webhook 推送，降低刷信息流的噪声。边界是个人项目，摘要质量取决于所选模型与提示配置，不做事实核查，不保证信源完整性与时效，模型密钥与运行环境需自备。",
-      "whyWatch": "今日新增 1,853 星、日增占比 8.19%，总星 22,630，是榜内占比最高者之一，属快速破圈而非单日脉冲；当天仍有提交，近 30 天 PR 更新 189、issue 更新 59，v2.1.0（2026-12-28）版本节奏跟得上热度，README 22,372 字符且安装、Demo、文档入口齐全。反向信号是未关闭 issue 由 18 升到 32，PR 流量或超出个人维护承接力。",
-      "changedSinceLast": "较上次记录：日增由 1,579 升至 1,853，占比由 7.52% 升至 8.19%，总星由 20,996 增至 22,630；release 由 v2.0.0（2026-12-24）推进到 v2.1.0（2026-12-28），PR 更新由 144 增至 189；但未关闭 issue 由 18 反弹至 32、issue 更新由 33 增至 59，反馈周转由收敛转为堆积，需要观察是否回落。",
-      "suitableFor": "适合希望自建信息管线的个人开发者、研究者与小团队：能自备模型 API 与部署环境，愿意按主题筛选信源、写提示约束，把日报当线索入口而非结论，并坚持每日或每周对推送内容做人工抽查与调优。",
-      "notSuitableFor": "不适合需要事实核查、可追溯原始出处与合规存档的新闻或投研生产场景；也不适合不愿运维定时任务、不愿承担模型调用成本、期望零配置开箱即用的用户，以及要求企业级信源授权与服务保障的团队。",
-      "risk": "AI 摘要可能漏报、误报或剥离原始语境，双语输出存在翻译偏差；抓取第三方站点须遵守 robots 与服务条款，付费墙与登录内容不应抓取；定时任务与 webhook 会消耗模型额度并把数据外发到飞书等第三方渠道，推送前须人工复核，且不应作为唯一决策信息来源。",
-      "bestPractice": "先选 5 至 10 个允许抓取的公开 RSS 信源，配置主题白名单与关键词过滤，让日报只做线索汇总并保留原文链接；连续一周人工抽查，把误报与漏报固化为提示约束后再逐步扩信源与推送渠道，并保留每日生成记录便于回溯。",
-      "trialPlan": {
-        "install": "按 README 用 uv 安装依赖并复制配置模板，填入模型 API 密钥与 3 至 5 个公开 RSS 信源，先本地单次手动运行，确认输出格式、中英文质量与文件落盘路径。",
-        "pilot": "开启一个推送渠道（本地文件或测试用飞书群），每天定时运行一次，连续 7 天；只用公开 RSS 信源，不加付费墙或登录源，模型选用低成本档位控制额度。",
-        "evaluation": "统计 7 天内条目数、去重率、人工判定的误报与漏报比例，以及单次运行耗时与模型费用；再看推送是否按时到达、原文链接是否可回溯。",
-        "exit": "若连续 3 天推送失败、误报率高于 30%、模型费用或密钥管理超出预期，或升级后配置需大量手工迁移，则停用定时任务，退回手动运行或改用成熟资讯客户端。"
-      },
-      "signals": {
-        "recentCommit": "2026-12-29",
-        "issuesUpdated30d": 59,
-        "prsUpdated30d": 189,
-        "latestRelease": "v2.1.0（2026-12-28）",
-        "readmeMaturity": "成熟",
-        "readmeSignals": "22,372 字符 / 24 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
-      }
-    },
-    {
-      "rank": 3,
       "repo": "BitterSecurity/Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
       "tags": [
-        "Security",
         "AI Agent",
-        "Red Team"
+        "Security",
+        "渗透测试"
       ],
       "tagsCn": [
-        "Security",
         "AI Agent",
-        "Red Team"
+        "Security",
+        "渗透测试"
       ],
-      "tagline": "LangGraph 红队代理，把侦察、信息汇总与报告串成留痕流程",
-      "starsToday": 1546,
-      "totalStars": 28204,
-      "starTodayRatio": 5.48,
-      "rankingStatus": "非连续；上次 12-18 第1",
-      "rankingTrack": "12-18#1 -> 12-29#3",
-      "activity": "0 天前有提交",
+      "tagline": "LangGraph 驱动的红队代理，串联侦察与低风险验证留痕流程",
+      "starsToday": 2508,
+      "totalStars": 30350,
+      "starTodayRatio": 8.26,
+      "rankingStatus": "连续 2 次日报 TOP3",
+      "rankingTrack": "12-29#3 -> 12-30#1",
+      "activity": "1 天前有提交",
       "license": "Apache-2.0",
       "maintainer": "组织/公司/社区项目（Bitter Security）；有主页/组织资料，可进一步核实官方性",
-      "positioning": "面向持有书面授权的红队与内部安全团队：用 LangGraph 把侦察、信息汇总、低风险验证与报告串成可留痕流程，减少重复手工劳动。边界是只产出候选线索，不替代人工复现与合规判定；README 显示 Rust 移植与 Quantum Agent 运行时仍在迁移（v3.0.0 平齐门槛），桌面端未发布，最新 OSS 安装包仍是 v2.2.2 的 Python CLI 与 Compose 栈。",
-      "whyWatch": "今日新增 1,546 星、日增占比 5.48%，总星 28,204，属稳定升温而非单日脉冲；当天仍有提交，近 30 天 PR 更新 753、issue 更新 138，README 扩到 15,524 字符，安装、Demo 与文档入口齐全。反向信号是 release 仍停在 v2.2.2（2026-10-28），主分支与发布版差距拉大，未关闭 issue 升至 113。",
-      "changedSinceLast": "较上次记录：日增由 1,419 升至 1,546，占比由 7.41% 回落到 5.48%，总星由 19,155 增至 28,204；PR 更新由 358 跳增到 753、issue 更新由 71 增至 138，README 由 13,634 增至 15,524 字符；但未关闭 issue 由 85 升至 113，且 release 仍停在 v2.2.2，主分支的 Quantum Agent 与 Rust 移植与发布版差距进一步扩大。",
-      "suitableFor": "适合持有明确书面授权、想把重复侦察与初步信息汇总自动化的红队与内部安全团队；也适合已在用 LangGraph/LLM 编排、需补攻防代理能力，并要求全程留痕、逐条人工复核的安全工程师与紫队评估者。",
-      "notSuitableFor": "不适合无授权扫描线上资产的个人；不适合把代理输出直接当漏洞结论的团队；也不适合需要商业 SLA、明确责任主体与长期维护承诺的生产采购，以及缺少隔离靶场与审计能力却要满足取证合规要求的组织。",
-      "risk": "双用途自主代理，越权即涉违法：必须在书面授权内限定目标清单与时间窗，全程录屏留痕并设人工确认闸门；自主性可能触发破坏性动作，需网络隔离与一次性凭据；release 停在 v2.2.2 而主分支活跃，镜像来源、Apache-2.0 许可与依赖供应链需自行核对，浏览器与工具调用须限定授权域名。",
-      "bestPractice": "在隔离靶场或被授权系统的副本中只跑侦察、信息汇总与低风险验证，关闭 exploit 与 C2 类技能，产出候选问题清单交人工复现后再决定是否进入正式流程，并归档命令、目标范围、时间窗与截图等证据。",
+      "positioning": "面向持有书面授权的红队与内部安全团队：把侦察、信息汇总、低风险验证与报告串成可留痕流程，减少重复手工劳动。边界是只产出候选线索，不替代人工复现与合规判定；发布版仍是 v2.2.2 的 Python CLI 与 Compose 栈，Rust 移植与 Quantum Agent 运行时未落地，桌面端未发布。",
+      "whyWatch": "今日新增 2,508 星、占总星 8.26%，总星 30,350，热度由昨日的稳定升温转为加速；近 30 天 PR 更新 800、issue 更新 138，未关闭 issue 由 113 降至 108，README 15,524 字符且安装、Demo、文档入口齐全。反向信号是 release 仍停在 v2.2.2（2026-10-28），主分支与发布版差距继续拉大。",
+      "changedSinceLast": "上次记录为 2026-12-18 第 1 名：日增由 1,546 升至 2,508，占比由 5.48% 回升到 8.26%，总星由 28,204 增至 30,350；PR 更新由 753 增至 800，issue 更新 138 持平，未关闭 issue 由 113 降到 108；最近提交由 0 天前变为 1 天前，release 仍停在 v2.2.2。",
+      "suitableFor": "适合持有明确书面授权、想把重复侦察与信息汇总自动化的红队与内部安全团队，也适合已在用 LangGraph/LLM 编排、需要全程留痕与逐条人工复核的安全工程师和紫队评估者。",
+      "notSuitableFor": "不适合无授权扫描线上资产的个人，不适合把代理输出直接当漏洞结论的团队，也不适合要求商业 SLA、明确责任主体与长期维护承诺的生产采购，以及缺少隔离靶场与审计留痕能力的组织。",
+      "risk": "双用途自主代理，越权即涉违法：必须在书面授权内限定目标清单与时间窗，全程留痕并设人工确认闸门；自主行为可能触发破坏性动作，需网络隔离与一次性凭据；release 停在 v2.2.2 而主分支活跃，镜像来源、Apache-2.0 许可与依赖供应链需自行核对。",
+      "bestPractice": "在隔离靶场或被授权系统的副本中只启用侦察、信息汇总与低风险验证技能，关闭 exploit 与 C2 类能力，产出候选问题清单交人工复现后再决定是否进入正式流程，并归档命令、目标范围、时间窗与截图证据。",
       "trialPlan": {
-        "install": "在隔离测试网的专用主机上按官方 Docker Compose 流程安装 v2.2.2，核对镜像来源与 Apache-2.0 许可，只授予测试网段凭据，不接入生产账号、真实外部目标或公司域名。",
-        "pilot": "选 5 至 10 个授权靶标跑两周，只用侦察与信息汇总类技能，关闭 exploit、C2 与自更新能力，高风险动作前设人工确认闸门并全程录屏，日志落地到本地只读目录。",
-        "evaluation": "看四类指标：侦察覆盖完整度、候选问题经人工复现的命中率、越界动作次数（应为 0）、以及是否全程留下可审计证据链。",
-        "exit": "若出现任何未授权出网或越界动作、依赖或镜像来源无法核验、人工复现命中率持续偏低，或维护者长期不更新 release 且主分支行为与文档不符，立即停止试点并清理凭据。"
+        "install": "在隔离测试网机器上按 v2.2.2 安装 Python CLI 与 Docker Compose 栈，锁定镜像版本并核对依赖清单与许可。",
+        "pilot": "选 1–2 个有书面授权的靶场资产，只跑侦察与信息汇总，逐条人工复核每条候选线索。",
+        "evaluation": "看有效候选线索占比、误报率、人工复核节省工时、越权或误触次数、日志与证据完整率。",
+        "exit": "出现任何超出授权目标的访问、不可解释的自动动作，或发布版与主分支差异无法评估时立即停用并回滚。"
       },
       "signals": {
         "recentCommit": "2026-12-29",
         "issuesUpdated30d": 138,
-        "prsUpdated30d": 753,
+        "prsUpdated30d": 800,
         "latestRelease": "v2.2.2（2026-10-28）",
         "readmeMaturity": "成熟",
         "readmeSignals": "15,524 字符 / 19 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
+      }
+    },
+    {
+      "rank": 2,
+      "repo": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "tags": [
+        "AI Agent",
+        "Agent Skills",
+        "美术生成",
+        "Browser"
+      ],
+      "tagsCn": [
+        "AI Agent",
+        "Agent Skills",
+        "美术生成",
+        "浏览器"
+      ],
+      "tagline": "一句需求生成 2D 角色、动作与可玩小游戏的 Agent 技能包",
+      "starsToday": 2086,
+      "totalStars": 12964,
+      "starTodayRatio": 16.09,
+      "rankingStatus": "新进 TOP3",
+      "rankingTrack": "新上榜",
+      "activity": "1 天前有提交",
+      "license": "MIT",
+      "maintainer": "个人项目；官方性未见强信号",
+      "positioning": "面向做 2D 像素或手绘风游戏的原型作者与独立开发者：在 Claude Code、Codex、Grok、Antigravity 中以技能方式把文字需求转成角色、动作帧、地图与浏览器可玩 Demo，无需自备 API key。边界是只产美术与原型，不含商业发行管线；README 中的 HUNDRED BONES 代码与美术不在本仓库及 MIT 许可内。",
+      "whyWatch": "今日新增 2,086 星、占总星 16.09%，总星 12,964，属典型新项目爆发；近 30 天 PR 更新 48、issue 更新 18，未关闭 issue 仅 10，1 天前仍有提交并发布 v1.2.1（2026-12-29）；README 9,492 字符、11 个标题，安装、Demo 与文档入口齐全并含 7 种语言版本。需注意其为个人账号项目，README 带商业定制入口。",
+      "changedSinceLast": "今日新进 TOP3，暂无昨日同榜对比。",
+      "suitableFor": "适合需要快速产出 2D 角色、动作帧与可玩 Demo 的独立开发者、游戏原型策划与教学团队，也适合已在用 Claude Code/Codex、想补美术生成链路的工程师，前提是愿意逐帧人工筛图。",
+      "notSuitableFor": "不适合需要明确版权链条与商用授权保底的发行项目，不适合要求风格强一致的量产美术管线，也不适合不愿逐帧筛图、指望 AI 一次出终稿的团队或缺少人工评审的单人流水线。",
+      "risk": "美术由第三方模型生成，素材来源、训练授权与成图版权归属需自行核对；仓库为 MIT，但 README 明示演示游戏 HUNDRED BONES 的代码与美术不在仓库许可内，不可混用；个人维护、无官方性承诺，README 含商业合作联系方式；依赖各家 AI 订阅配额，生成结果稳定性不可控。",
+      "bestPractice": "先用一套可复用的风格设定描述，在 Codex 或 Grok 跑通“待机 + 1 个攻击动作”的最小闭环，人工筛帧后导出精灵图集，再补地图与场景层，最后打包为浏览器可玩 Demo 用于原型评审而非直接商用。",
+      "trialPlan": {
+        "install": "按 README 在 Claude Code、Codex、Grok 或 Antigravity 之一中安装 ASF 技能，复用现有订阅跑单角色，不额外购买 API key。",
+        "pilot": "选 1 个角色加 2 个动作（idle/attack）做最小闭环，记录生成帧数、筛帧结论与返工次数。",
+        "evaluation": "看可用帧率、风格一致性、单个动作总耗时、人工修图时长，以及免费/订阅额度消耗是否低于自绘成本。",
+        "exit": "若风格漂移严重、可用帧率过低、授权来源无法确认，或额度消耗明显超过人工与授权素材库成本，则停止试点。"
+      },
+      "signals": {
+        "recentCommit": "2026-12-29",
+        "issuesUpdated30d": 18,
+        "prsUpdated30d": 48,
+        "latestRelease": "v1.2.1（2026-12-29）",
+        "readmeMaturity": "成熟",
+        "readmeSignals": "9,492 字符 / 11 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
+      }
+    },
+    {
+      "rank": 3,
+      "repo": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "tags": [
+        "AI Agent",
+        "IM 客户端",
+        "接口自动化",
+        "Security"
+      ],
+      "tagsCn": [
+        "AI Agent",
+        "IM 客户端",
+        "接口自动化",
+        "Security"
+      ],
+      "tagline": "不依赖官方微信的开源客户端，给 CLI、API 与 Agent 用",
+      "starsToday": 1877,
+      "totalStars": 5105,
+      "starTodayRatio": 36.77,
+      "rankingStatus": "新进 TOP3",
+      "rankingTrack": "新上榜",
+      "activity": "2 天前有提交",
+      "license": "MIT",
+      "maintainer": "个人项目；有主页/组织资料，可进一步核实官方性",
+      "positioning": "面向想把微信账号能力接入脚本与 Agent 的个人开发者与小团队：用 Rust 直接实现协议，不靠 GUI 点击、无障碍抓取或内存钩子，提供桌面端、wx CLI、HTTP/WebSocket API 与 OpenClaw 插件，并可离线读写官方 Linux 版 profile。边界是第三方非官方实现，功能覆盖与账号安全取决于微信侧变更。",
+      "whyWatch": "今日新增 1,877 星、日增占总星 36.77%，为三项最高，总星仅 5,105，属典型新项目爆发；近 30 天 PR 更新 639、issue 更新 156，未关闭 issue 79，反馈量大但收敛压力明显；2 天前有提交，最新 release v4.18.0（2026-12-26），README 8,100 字符、13 个标题，安装、Demo 与文档站齐全。",
+      "changedSinceLast": "今日新进 TOP3，暂无昨日同榜对比。",
+      "suitableFor": "适合需要把微信消息、群与媒体接入自有脚本或 Agent 的个人开发者与小团队，尤其是能自建 hub、愿意用 allowlist 与 scoped token 收窄权限、并接受账号风险自担的工程团队。",
+      "notSuitableFor": "不适合在生产环境承载客户沟通或交易类业务，不适合需要官方支持与 SLA 的企业采购，也不适合用个人主号做无人值守批量操作、无法承受封号与消息丢失风险的普通用户。",
+      "risk": "第三方非官方实现，可能违反微信用户协议并导致封号、消息丢失或随官方更新失效；API token、profile 读写与媒体调用等同账号全权，须最小权限、保持 DM/群允许名单默认关闭并限制出口；不得用于群发、爬取或未授权访问他人数据；MIT 许可不含微信商标或官方背书。",
+      "bestPractice": "用备用微信号在新 hub 上先跑只读场景（读取消息、拉取媒体），OpenClaw 插件保持允许名单默认关闭，按场景发放最小范围 token，所有发送与写入动作加人工确认与频率上限。",
+      "trialPlan": {
+        "install": "在独立虚拟机或测试机从 Releases 安装桌面端，或用 Docker 起 hub 并安装 FFmpeg，以非主号登录并备份 profile。",
+        "pilot": "只接 1 个测试群与 1 个测试号，先跑只读读取，再验证单条回复，全程记录延迟与失败。",
+        "evaluation": "看消息收发成功率、断线重连与协议兼容性、token 权限能否收敛到最小集、账号是否触发风控提示。",
+        "exit": "出现风控提示、异常登出、越权数据访问，或官方更新导致协议失效且无修复时，立即停用并回退到官方客户端流程。"
+      },
+      "signals": {
+        "recentCommit": "2026-12-28",
+        "issuesUpdated30d": 156,
+        "prsUpdated30d": 639,
+        "latestRelease": "v4.18.0（2026-12-26）",
+        "readmeMaturity": "成熟",
+        "readmeSignals": "8,100 字符 / 13 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
       }
     }
   ]
