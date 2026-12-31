@@ -8,6 +8,7 @@
   * [跟踪说明](github-trending/README.md)
   * [近 7 次周报](github-trending/weekly.md)
   * [2026-12](github-trending/2026-12.md)
+    * [2026-12-31](github-trending/2026-12-31.md)
     * [2026-12-30](github-trending/2026-12-30.md)
     * [2026-12-29](github-trending/2026-12-29.md)
     * [2026-12-28](github-trending/2026-12-28.md)

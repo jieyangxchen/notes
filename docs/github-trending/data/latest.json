@@ -1,60 +1,60 @@
 {
-  "date": "2026-12-30",
-  "generatedAt": "2026-12-30T08:00:37.382423+08:00",
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T08:00:55.954822+08:00",
   "source": "https://github.com/trending?since=daily",
   "tags": [
     "AI Agent",
-    "Security",
-    "渗透测试",
-    "Agent Skills",
-    "美术生成",
-    "Browser"
+    "Dev Tool",
+    "插件目录",
+    "Browser",
+    "游戏美术",
+    "Security"
   ],
-  "observation": "三个上榜项目都在把模型能力落到具体工作流，但落点与成熟度差异明显。Decepticon 连续上榜、日增 2,508 星仍在加速，靠成熟 README 与高活跃 PR 维持热度，短板是发布版仍停 v2.2.2；agent-sprite-forge 以 Agent 技能做 2D 美术与可玩原型，日增占比 16.09% 属新爆发，但成图版权与素材来源需自查；agent-wechat 日增占比 36.77% 为三项最高，用 Rust 直连协议替代官方客户端，能力最激进、合规与封号风险也最重。共同点是三者都依赖第三方订阅或账号凭据，放权前必须限定权限范围、留痕并保留人工确认闸门。",
+  "observation": "三者都把 agent 能力封装为可复用组件：cursor/plugins 是平台方插件规范与分发目录，agent-sprite-forge 是个人 MIT 的 2D 美术技能包，Decepticon 是授权红队用的自主渗透代理。共同问题是能力直接交给模型执行，权限边界与人工复核决定风险。差异在治理：前两者今日分别新增 2,574、2,326 星，占比 7.89%、15.78%，Decepticon 从昨日 2,508 星回落到 2,052、占比降到 6.4%；但 cursor/plugins 未声明许可且开放 issue 达 821，sprite-forge 未关闭 issue 已由 10 增至 28，Decepticon 发布版仍停在 v2.2.2，爆发后的审核与发布节奏是三者共同观察点。",
   "projects": [
     {
       "rank": 1,
-      "repo": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
+      "repo": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
       "tags": [
         "AI Agent",
-        "Security",
-        "渗透测试"
+        "Dev Tool",
+        "插件目录"
       ],
       "tagsCn": [
         "AI Agent",
-        "Security",
-        "渗透测试"
+        "Dev Tool",
+        "插件目录"
       ],
-      "tagline": "LangGraph 驱动的红队代理，串联侦察与低风险验证留痕流程",
-      "starsToday": 2508,
-      "totalStars": 30350,
-      "starTodayRatio": 8.26,
-      "rankingStatus": "连续 2 次日报 TOP3",
-      "rankingTrack": "12-29#3 -> 12-30#1",
+      "tagline": "Cursor 插件规范与官方插件目录，含团队工作流与 PR 审查插件",
+      "starsToday": 2574,
+      "totalStars": 32611,
+      "starTodayRatio": 7.89,
+      "rankingStatus": "非连续；上次 12-05 第3",
+      "rankingTrack": "12-05#3 -> 12-31#1",
       "activity": "1 天前有提交",
-      "license": "Apache-2.0",
-      "maintainer": "组织/公司/社区项目（Bitter Security）；有主页/组织资料，可进一步核实官方性",
-      "positioning": "面向持有书面授权的红队与内部安全团队：把侦察、信息汇总、低风险验证与报告串成可留痕流程，减少重复手工劳动。边界是只产出候选线索，不替代人工复现与合规判定；发布版仍是 v2.2.2 的 Python CLI 与 Compose 栈，Rust 移植与 Quantum Agent 运行时未落地，桌面端未发布。",
-      "whyWatch": "今日新增 2,508 星、占总星 8.26%，总星 30,350，热度由昨日的稳定升温转为加速；近 30 天 PR 更新 800、issue 更新 138，未关闭 issue 由 113 降至 108，README 15,524 字符且安装、Demo、文档入口齐全。反向信号是 release 仍停在 v2.2.2（2026-10-28），主分支与发布版差距继续拉大。",
-      "changedSinceLast": "上次记录为 2026-12-18 第 1 名：日增由 1,546 升至 2,508，占比由 5.48% 回升到 8.26%，总星由 28,204 增至 30,350；PR 更新由 753 增至 800，issue 更新 138 持平，未关闭 issue 由 113 降到 108；最近提交由 0 天前变为 1 天前，release 仍停在 v2.2.2。",
-      "suitableFor": "适合持有明确书面授权、想把重复侦察与信息汇总自动化的红队与内部安全团队，也适合已在用 LangGraph/LLM 编排、需要全程留痕与逐条人工复核的安全工程师和紫队评估者。",
-      "notSuitableFor": "不适合无授权扫描线上资产的个人，不适合把代理输出直接当漏洞结论的团队，也不适合要求商业 SLA、明确责任主体与长期维护承诺的生产采购，以及缺少隔离靶场与审计留痕能力的组织。",
-      "risk": "双用途自主代理，越权即涉违法：必须在书面授权内限定目标清单与时间窗，全程留痕并设人工确认闸门；自主行为可能触发破坏性动作，需网络隔离与一次性凭据；release 停在 v2.2.2 而主分支活跃，镜像来源、Apache-2.0 许可与依赖供应链需自行核对。",
-      "bestPractice": "在隔离靶场或被授权系统的副本中只启用侦察、信息汇总与低风险验证技能，关闭 exploit 与 C2 类能力，产出候选问题清单交人工复现后再决定是否进入正式流程，并归档命令、目标范围、时间窗与截图证据。",
+      "license": "未声明",
+      "maintainer": "组织/公司/社区项目（Cursor）；有主页/组织资料，可进一步核实官方性",
+      "positioning": "面向已用 Cursor 做 agent 化开发的团队与插件作者：以 .cursor-plugin/plugin.json 为每个插件定义清单，并收录教学、团队工作流、分支审查、自指循环等插件。相较上次记录目录明显扩充，出现了 thermos 这类并行子代理加可选合并 PR 流程的高权限插件；边界仍在于它是规范与分发目录而非运行时，插件可驱动 agent 执行命令，质量与权限由作者自定，官方与个人署名作品混放。",
+      "whyWatch": "今日新增 2,574 星、占总星 7.89%，总星 3.26 万，1 天前仍有提交；README 已达 171,812 字符、6 个标题，安装、示例与文档入口齐全。正向是目录快速扩张带动关注，反向信号是近 30 天 PR 更新由 714 降至 280、open issues 升至 821，且仍无 release、未声明 license，审核节奏与版本治理是主要观察点。",
+      "changedSinceLast": "上次记录日增 279、占比 1.29%、总星 2.16 万，今日升至 2,574、7.89%、3.26 万，为近期最大跳升；README 由 28,116 字符扩到 171,812 字符、标题由 4 增至 6，插件表显著扩充；但 30 天 PR 更新由 714 降到 280，open issues 由 752 增至 821，仍无公开 release 与 license 声明。",
+      "suitableFor": "适合已用 Cursor 且想把 CI、评审、发布校验固化为插件的工程组，也适合需要在集中目录横向比较同类 agent 插件差异的技术负责人；前提是团队能读懂插件实现并有自建版本锁定能力。",
+      "notSuitableFor": "不适合要求明确开源许可再引入代码的法务敏感团队，不适合需要 release 与版本锁定的生产依赖方，不适合不审实现就安装第三方插件的个人用户，也不适合非 Cursor 的开发环境。",
+      "risk": "仓库未声明 license，复制、修改与商用权利不清，引入前须法务确认；目录中 thermos、ralph-loop 等插件可驱动 agent 执行命令甚至走 PR 合并流程，须先审计其权限申请；无 release/tag 难以锁定版本；821 个 open issues 且 PR 更新数下降，说明响应可能跟不上投稿量。",
+      "bestPractice": "优先选一个只读类插件（如分支画布）复制进内部仓库并登记来源 commit 与作者，只让 agent 输出评审建议；合并、发布与凭据访问保留在人工批准环节，禁止插件自动提交代码或读取 CI 密钥，变更通过内部 PR 复审。",
       "trialPlan": {
-        "install": "在隔离测试网机器上按 v2.2.2 安装 Python CLI 与 Docker Compose 栈，锁定镜像版本并核对依赖清单与许可。",
-        "pilot": "选 1–2 个有书面授权的靶场资产，只跑侦察与信息汇总，逐条人工复核每条候选线索。",
-        "evaluation": "看有效候选线索占比、误报率、人工复核节省工时、越权或误触次数、日志与证据完整率。",
-        "exit": "出现任何超出授权目标的访问、不可解释的自动动作，或发布版与主分支差异无法评估时立即停用并回滚。"
+        "install": "不整仓引入；按 README 插件表挑 1 个只读插件，把其目录与 .cursor-plugin/plugin.json 复制进内部仓库，登记来源 commit、作者与声明的权限，确认许可后再落地。",
+        "pilot": "在一个内部仓库的 PR 上试用两到三周，插件输出仅作参考，所有合并与安全结论仍由人批准，同时记录插件实际调用的工具与文件范围。",
+        "evaluation": "看评审遗漏率、误报与噪音量、人工复核耗时，以及插件是否请求超出预期的权限；同时观察 issue 区同类问题的响应速度与维护者活跃度。",
+        "exit": "出现请求无关权限、输出不可解释、维护者长期不响应，或法务认定许可不明不可用，即停用并回退到原有评审流程。"
       },
       "signals": {
-        "recentCommit": "2026-12-29",
-        "issuesUpdated30d": 138,
-        "prsUpdated30d": 800,
-        "latestRelease": "v2.2.2（2026-10-28）",
+        "recentCommit": "2026-12-30",
+        "issuesUpdated30d": 45,
+        "prsUpdated30d": 280,
+        "latestRelease": "暂无公开 release",
         "readmeMaturity": "成熟",
-        "readmeSignals": "15,524 字符 / 19 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
+        "readmeSignals": "171,812 字符 / 6 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
       }
     },
     {
@@ -63,42 +63,40 @@
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "tags": [
         "AI Agent",
-        "Agent Skills",
-        "美术生成",
-        "Browser"
+        "Browser",
+        "游戏美术"
       ],
       "tagsCn": [
         "AI Agent",
-        "Agent Skills",
-        "美术生成",
-        "浏览器"
+        "浏览器",
+        "游戏美术"
       ],
-      "tagline": "一句需求生成 2D 角色、动作与可玩小游戏的 Agent 技能包",
-      "starsToday": 2086,
-      "totalStars": 12964,
-      "starTodayRatio": 16.09,
-      "rankingStatus": "新进 TOP3",
-      "rankingTrack": "新上榜",
-      "activity": "1 天前有提交",
+      "tagline": "用 Agent 技能把文字需求变成 2D 角色、动作帧与浏览器可玩 Demo",
+      "starsToday": 2326,
+      "totalStars": 14738,
+      "starTodayRatio": 15.78,
+      "rankingStatus": "连续 2 次日报 TOP3",
+      "rankingTrack": "12-30#2 -> 12-31#2",
+      "activity": "2 天前有提交",
       "license": "MIT",
       "maintainer": "个人项目；官方性未见强信号",
-      "positioning": "面向做 2D 像素或手绘风游戏的原型作者与独立开发者：在 Claude Code、Codex、Grok、Antigravity 中以技能方式把文字需求转成角色、动作帧、地图与浏览器可玩 Demo，无需自备 API key。边界是只产美术与原型，不含商业发行管线；README 中的 HUNDRED BONES 代码与美术不在本仓库及 MIT 许可内。",
-      "whyWatch": "今日新增 2,086 星、占总星 16.09%，总星 12,964，属典型新项目爆发；近 30 天 PR 更新 48、issue 更新 18，未关闭 issue 仅 10，1 天前仍有提交并发布 v1.2.1（2026-12-29）；README 9,492 字符、11 个标题，安装、Demo 与文档入口齐全并含 7 种语言版本。需注意其为个人账号项目，README 带商业定制入口。",
-      "changedSinceLast": "今日新进 TOP3，暂无昨日同榜对比。",
-      "suitableFor": "适合需要快速产出 2D 角色、动作帧与可玩 Demo 的独立开发者、游戏原型策划与教学团队，也适合已在用 Claude Code/Codex、想补美术生成链路的工程师，前提是愿意逐帧人工筛图。",
-      "notSuitableFor": "不适合需要明确版权链条与商用授权保底的发行项目，不适合要求风格强一致的量产美术管线，也不适合不愿逐帧筛图、指望 AI 一次出终稿的团队或缺少人工评审的单人流水线。",
-      "risk": "美术由第三方模型生成，素材来源、训练授权与成图版权归属需自行核对；仓库为 MIT，但 README 明示演示游戏 HUNDRED BONES 的代码与美术不在仓库许可内，不可混用；个人维护、无官方性承诺，README 含商业合作联系方式；依赖各家 AI 订阅配额，生成结果稳定性不可控。",
-      "bestPractice": "先用一套可复用的风格设定描述，在 Codex 或 Grok 跑通“待机 + 1 个攻击动作”的最小闭环，人工筛帧后导出精灵图集，再补地图与场景层，最后打包为浏览器可玩 Demo 用于原型评审而非直接商用。",
+      "positioning": "面向做 2D 像素或手绘风原型的美术与策划：在 Claude Code、Codex、Grok、Antigravity 中以技能方式把文字需求转成角色、动作帧、地图，并能打包成浏览器可玩片段，复用现有订阅无需自备 API key。边界是只产美术资产与原型，不含商业发行管线；README 中的 HUNDRED BONES 代码与美术不在本仓库及 MIT 许可内。",
+      "whyWatch": "今日新增 2,326 星、占总星 15.78%，总星 1.47 万，仍属爆发型；近 30 天 PR 更新 65、issue 更新 20，2 天前有提交，发布版停在 v1.2.1（2026-12-29）；README 9,492 字符、11 个标题、8 种语言，安装、Demo 与文档齐全。反向信号是未关闭 issue 由 10 升至 28，个人账号且 README 带商业合作入口。",
+      "changedSinceLast": "上次日增 2,086、占比 16.09%、总星 12,964；今日 2,326 与 15.78%、1.47 万，占比略有回落说明新增开始被总星基数追赶；未关闭 issue 由 10 升至 28，PR 更新由 48 增至 65，issue 更新由 18 增至 20；最近提交由 1 天前变为 2 天前，release 仍为 v1.2.1。",
+      "suitableFor": "适合做 2D 像素或手绘风原型的独立开发者、游戏策划与教学团队，也适合已在用 Claude Code/Codex、想补齐美术生成链路的工程师；前提是愿意逐帧人工筛图并接受原型级质量。",
+      "notSuitableFor": "不适合需要清晰版权链条与商用授权保底的发行项目，不适合要求风格强一致的量产美术管线，也不适合指望 AI 一次出终稿或缺少人工评审环节的单人流水线。",
+      "risk": "美术由第三方模型生成，素材来源、训练授权与成图版权需自行核对；仓库为 MIT，但 README 明示演示游戏 HUNDRED BONES 的代码与美术不在许可内，不可混用；个人账号维护、无官方性承诺且 README 含商业合作入口；未关闭 issue 已由 10 升至 28，输出稳定性依赖各家订阅配额。",
+      "bestPractice": "用一套可复用的风格描述，在 Codex 或 Grok 中跑通“待机 + 一个攻击动作”的最小闭环，人工筛帧后导出精灵图集，再补地图与场景层，最后打包为浏览器可玩 Demo 用于原型评审，不直接用于商用发行。",
       "trialPlan": {
-        "install": "按 README 在 Claude Code、Codex、Grok 或 Antigravity 之一中安装 ASF 技能，复用现有订阅跑单角色，不额外购买 API key。",
-        "pilot": "选 1 个角色加 2 个动作（idle/attack）做最小闭环，记录生成帧数、筛帧结论与返工次数。",
-        "evaluation": "看可用帧率、风格一致性、单个动作总耗时、人工修图时长，以及免费/订阅额度消耗是否低于自绘成本。",
-        "exit": "若风格漂移严重、可用帧率过低、授权来源无法确认，或额度消耗明显超过人工与授权素材库成本，则停止试点。"
+        "install": "按 README 在 Claude Code、Codex、Grok 或 Antigravity 中择一安装 ASF 技能，复用现有订阅，不额外申请 API key；并记录所选技能版本与来源 commit。",
+        "pilot": "选 1 个角色、2 个动作（idle/attack）做最小闭环，产出精灵图集并打包一个浏览器 Demo，记录生成帧数、筛选结论与返工次数。",
+        "evaluation": "看可用帧率、风格一致性、单动作总耗时、人工修图时长，以及订阅额度消耗是否低于人工绘制或授权素材成本；同时观察 issue 区质量类问题的处理速度。",
+        "exit": "若风格漂移严重、可用帧率过低、授权来源无法确认，或额度与人工成本明显高于自绘与授权素材库，则停止试点并改用授权素材。"
       },
       "signals": {
         "recentCommit": "2026-12-29",
-        "issuesUpdated30d": 18,
-        "prsUpdated30d": 48,
+        "issuesUpdated30d": 20,
+        "prsUpdated30d": 65,
         "latestRelease": "v1.2.1（2026-12-29）",
         "readmeMaturity": "成熟",
         "readmeSignals": "9,492 字符 / 11 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
@@ -106,49 +104,47 @@
     },
     {
       "rank": 3,
-      "repo": "thisnick/agent-wechat",
-      "url": "https://github.com/thisnick/agent-wechat",
+      "repo": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
       "tags": [
         "AI Agent",
-        "IM 客户端",
-        "接口自动化",
-        "Security"
+        "Security",
+        "红队"
       ],
       "tagsCn": [
         "AI Agent",
-        "IM 客户端",
-        "接口自动化",
-        "Security"
+        "Security",
+        "红队"
       ],
-      "tagline": "不依赖官方微信的开源客户端，给 CLI、API 与 Agent 用",
-      "starsToday": 1877,
-      "totalStars": 5105,
-      "starTodayRatio": 36.77,
-      "rankingStatus": "新进 TOP3",
-      "rankingTrack": "新上榜",
-      "activity": "2 天前有提交",
-      "license": "MIT",
-      "maintainer": "个人项目；有主页/组织资料，可进一步核实官方性",
-      "positioning": "面向想把微信账号能力接入脚本与 Agent 的个人开发者与小团队：用 Rust 直接实现协议，不靠 GUI 点击、无障碍抓取或内存钩子，提供桌面端、wx CLI、HTTP/WebSocket API 与 OpenClaw 插件，并可离线读写官方 Linux 版 profile。边界是第三方非官方实现，功能覆盖与账号安全取决于微信侧变更。",
-      "whyWatch": "今日新增 1,877 星、日增占总星 36.77%，为三项最高，总星仅 5,105，属典型新项目爆发；近 30 天 PR 更新 639、issue 更新 156，未关闭 issue 79，反馈量大但收敛压力明显；2 天前有提交，最新 release v4.18.0（2026-12-26），README 8,100 字符、13 个标题，安装、Demo 与文档站齐全。",
-      "changedSinceLast": "今日新进 TOP3，暂无昨日同榜对比。",
-      "suitableFor": "适合需要把微信消息、群与媒体接入自有脚本或 Agent 的个人开发者与小团队，尤其是能自建 hub、愿意用 allowlist 与 scoped token 收窄权限、并接受账号风险自担的工程团队。",
-      "notSuitableFor": "不适合在生产环境承载客户沟通或交易类业务，不适合需要官方支持与 SLA 的企业采购，也不适合用个人主号做无人值守批量操作、无法承受封号与消息丢失风险的普通用户。",
-      "risk": "第三方非官方实现，可能违反微信用户协议并导致封号、消息丢失或随官方更新失效；API token、profile 读写与媒体调用等同账号全权，须最小权限、保持 DM/群允许名单默认关闭并限制出口；不得用于群发、爬取或未授权访问他人数据；MIT 许可不含微信商标或官方背书。",
-      "bestPractice": "用备用微信号在新 hub 上先跑只读场景（读取消息、拉取媒体），OpenClaw 插件保持允许名单默认关闭，按场景发放最小范围 token，所有发送与写入动作加人工确认与频率上限。",
+      "tagline": "面向授权红队的自主渗透代理，串起侦察、汇总与报告流程",
+      "starsToday": 2052,
+      "totalStars": 32057,
+      "starTodayRatio": 6.4,
+      "rankingStatus": "连续 3 次日报 TOP3",
+      "rankingTrack": "12-29#3 -> 12-30#1 -> 12-31#3",
+      "activity": "1 天前有提交",
+      "license": "Apache-2.0",
+      "maintainer": "组织/公司/社区项目（Bitter Security）；有主页/组织资料，可进一步核实官方性",
+      "positioning": "面向持有书面授权的红队与内部安全团队：把侦察、信息汇总、低风险验证与报告串成可留痕流程，减少重复手工劳动。边界是只产出候选线索，不替代人工复现与合规判定；当前发布版仍是 v2.2.2 的 Python CLI 加 Compose 栈，源码主分支已改为启动 decepticon-quantum-agent，桌面端未发布，Rust 移植与桌面端不在交付范围内。",
+      "whyWatch": "今日新增 2,052 星、占总星 6.40%，总星 3.21 万，1 天前有提交；近 30 天 PR 更新 839、issue 更新 143，未关闭 issue 从 108 降到 102，Apache-2.0 与 README 16,059 字符、18 个标题的成熟度是正向信号。反向信号是 release 仍停在 v2.2.2（2026-10-28），主分支与发布版差距继续拉大。",
+      "changedSinceLast": "上次记录日增 2,508、占比 8.26%、总星 30,350，今日回落到 2,052 与 6.40%、总星 32,057，热度从加速转为稳定升温；PR 更新由 800 增至 839，issue 更新由 138 增至 143，未关闭 issue 由 108 降至 102；最近提交仍为 1 天前，release 依旧停在 v2.2.2，发布版与主分支的落差未收敛。",
+      "suitableFor": "适合持有明确书面授权、想把重复侦察与信息汇总自动化的红队与内部安全团队，也适合已在用 LangGraph/LLM 编排、需要全程留痕与逐条人工复核的安全工程师和紫队评估者。",
+      "notSuitableFor": "不适合无授权扫描线上资产或公网目标的个人，不适合把代理输出直接当漏洞结论的团队，也不适合要求商业 SLA、明确责任主体与长期维护承诺的生产采购，以及缺少隔离靶场与审计留痕能力的组织。",
+      "risk": "双用途自主代理，越权即涉违法：必须在书面授权内限定目标清单与时间窗，全程留痕并设人工确认闸门；自主行为可能触发破坏性动作，需网络隔离与一次性凭据；发布版仍停 v2.2.2 而主分支已切到 decepticon-quantum-agent，镜像来源、依赖供应链与许可需自行核对。",
+      "bestPractice": "在隔离靶场或被授权系统的副本中只启用侦察、信息汇总与低风险验证技能，关闭 exploit 与 C2 类能力，产出候选线索交人工复现后再决定是否进入正式流程，并归档命令、目标范围、时间窗与截图证据。",
       "trialPlan": {
-        "install": "在独立虚拟机或测试机从 Releases 安装桌面端，或用 Docker 起 hub 并安装 FFmpeg，以非主号登录并备份 profile。",
-        "pilot": "只接 1 个测试群与 1 个测试号，先跑只读读取，再验证单条回复，全程记录延迟与失败。",
-        "evaluation": "看消息收发成功率、断线重连与协议兼容性、token 权限能否收敛到最小集、账号是否触发风控提示。",
-        "exit": "出现风控提示、异常登出、越权数据访问，或官方更新导致协议失效且无修复时，立即停用并回退到官方客户端流程。"
+        "install": "在隔离测试网机器上按 v2.2.2 安装 Python CLI 与 Docker Compose 栈，锁定镜像 tag 并核对依赖清单与 Apache-2.0 许可，全程不使用生产网凭据。",
+        "pilot": "选 1 到 2 个有书面授权的靶场资产，只跑侦察与信息汇总技能，逐条人工复核候选线索，并记录实际下发的命令与目标范围。",
+        "evaluation": "看有效候选线索比例、误报率、人工复核耗时、是否出现超出目标清单的请求，以及日志留痕是否满足内部审计与合规要求。",
+        "exit": "出现越界目标、破坏性动作、凭据泄露风险、日志缺失，或主分支与发布版差异导致无法确认运行内容时，立即停止并回退。"
       },
       "signals": {
-        "recentCommit": "2026-12-28",
-        "issuesUpdated30d": 156,
-        "prsUpdated30d": 639,
-        "latestRelease": "v4.18.0（2026-12-26）",
+        "recentCommit": "2026-12-30",
+        "issuesUpdated30d": 143,
+        "prsUpdated30d": 839,
+        "latestRelease": "v2.2.2（2026-10-28）",
         "readmeMaturity": "成熟",
-        "readmeSignals": "8,100 字符 / 13 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
+        "readmeSignals": "16,059 字符 / 18 个标题 / 有安装说明 / 有 Demo/示例 / 有文档入口"
       }
     }
   ]
