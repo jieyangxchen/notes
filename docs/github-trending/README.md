@@ -16,6 +16,7 @@
 
 ## 月度索引
 
+- [2027-01](/github-trending/2027-01.md)
 - [2026-12](/github-trending/2026-12.md)
 - [2026-11](/github-trending/2026-11.md)
 - [2026-10](/github-trending/2026-10.md)
@@ -28,6 +29,7 @@
 
 ## 最近记录
 
+- [2027-01-01](/github-trending/2027-01-01.md)
 - [2026-12-31](/github-trending/2026-12-31.md)
 - [2026-12-30](/github-trending/2026-12-30.md)
 - [2026-12-29](/github-trending/2026-12-29.md)
@@ -47,7 +49,6 @@
 - [2026-12-15](/github-trending/2026-12-15.md)
 - [2026-12-14](/github-trending/2026-12-14.md)
 - [2026-12-13](/github-trending/2026-12-13.md)
-- [2026-12-12](/github-trending/2026-12-12.md)
 
 ## 阅读建议
 

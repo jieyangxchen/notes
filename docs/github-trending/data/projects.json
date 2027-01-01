@@ -1,6 +1,41 @@
 {
-  "generatedAt": "2026-12-31T08:00:55.954822+08:00",
+  "generatedAt": "2027-01-01T08:00:36.071901+08:00",
   "projects": [
+    {
+      "repo": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "latestDate": "2027-01-01",
+      "latestRank": 1,
+      "tagsCn": [
+        "Dev Tool",
+        "Security",
+        "GPU 硬件"
+      ],
+      "lastTagline": "UEFI 预驱动解锁 NVIDIA 显卡 SM/Tensor 算力，断电即复原"
+    },
+    {
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "latestDate": "2027-01-01",
+      "latestRank": 2,
+      "tagsCn": [
+        "AI Agent",
+        "Dev Tool"
+      ],
+      "lastTagline": "面向真实工程的精简 agent 技能集，替代重型流程框架"
+    },
+    {
+      "repo": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "latestDate": "2027-01-01",
+      "latestRank": 3,
+      "tagsCn": [
+        "AI Agent",
+        "浏览器",
+        "游戏美术"
+      ],
+      "lastTagline": "把文字需求变成 2D 像素角色、动作帧与浏览器可玩原型"
+    },
     {
       "repo": "cursor/plugins",
       "url": "https://github.com/cursor/plugins",
@@ -12,18 +47,6 @@
         "插件目录"
       ],
       "lastTagline": "Cursor 插件规范与官方插件目录，含团队工作流与 PR 审查插件"
-    },
-    {
-      "repo": "0x0funky/agent-sprite-forge",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "latestDate": "2026-12-31",
-      "latestRank": 2,
-      "tagsCn": [
-        "AI Agent",
-        "浏览器",
-        "游戏美术"
-      ],
-      "lastTagline": "用 Agent 技能把文字需求变成 2D 角色、动作帧与浏览器可玩 Demo"
     },
     {
       "repo": "BitterSecurity/Decepticon",
@@ -196,17 +219,6 @@
         "备份"
       ],
       "lastTagline": "自托管照片视频管理，提供移动端备份、相册与 AI 搜索"
-    },
-    {
-      "repo": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
-      "latestDate": "2026-12-20",
-      "latestRank": 2,
-      "tagsCn": [
-        "AI Agent",
-        "Dev Tool"
-      ],
-      "lastTagline": "把日常工程流程写成可改写的轻量技能文件，搭配任意代理与模型使用"
     },
     {
       "repo": "fastrepl/anarlog",

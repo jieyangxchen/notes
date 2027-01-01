@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T08:00:55.954822+08:00",
-  "window": "2026-12-25..2026-12-31",
+  "generatedAt": "2027-01-01T08:00:36.071901+08:00",
+  "window": "2026-12-26..2027-01-01",
   "topProjects": [
     {
       "repo": "BitterSecurity/Decepticon",
@@ -16,6 +16,19 @@
       "judgement": "近 7 次记录中出现 3 次，最佳排名第 1，适合优先复盘详情。"
     },
     {
+      "repo": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "tagsCn": [
+        "AI Agent",
+        "浏览器",
+        "游戏美术"
+      ],
+      "appearances": 3,
+      "bestRank": 2,
+      "latestDate": "2027-01-01",
+      "judgement": "近 7 次记录中出现 3 次，最佳排名第 2，适合优先复盘详情。"
+    },
+    {
       "repo": "Thysrael/Horizon",
       "url": "https://github.com/Thysrael/Horizon",
       "tagsCn": [
@@ -26,19 +39,6 @@
       "appearances": 3,
       "bestRank": 2,
       "latestDate": "2026-12-29",
-      "judgement": "近 7 次记录中出现 3 次，最佳排名第 2，适合优先复盘详情。"
-    },
-    {
-      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "tagsCn": [
-        "AI Agent",
-        "Frontend",
-        "Dev Tool"
-      ],
-      "appearances": 3,
-      "bestRank": 2,
-      "latestDate": "2026-12-27",
       "judgement": "近 7 次记录中出现 3 次，最佳排名第 2，适合优先复盘详情。"
     },
     {
@@ -70,6 +70,11 @@
   ],
   "streaks": [
     {
+      "repo": "0x0funky/agent-sprite-forge",
+      "days": 3,
+      "track": "12-30#2 -> 12-31#2 -> 01-01#3"
+    },
+    {
       "repo": "BitterSecurity/Decepticon",
       "days": 3,
       "track": "12-29#3 -> 12-30#1 -> 12-31#3"
@@ -80,16 +85,6 @@
       "track": "12-27#3 -> 12-28#2 -> 12-29#2"
     },
     {
-      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "days": 3,
-      "track": "12-25#3 -> 12-26#2 -> 12-27#2"
-    },
-    {
-      "repo": "0x0funky/agent-sprite-forge",
-      "days": 2,
-      "track": "12-30#2 -> 12-31#2"
-    },
-    {
       "repo": "Panniantong/Agent-Reach",
       "days": 2,
       "track": "12-28#1 -> 12-29#1"
@@ -98,6 +93,11 @@
       "repo": "kalil0321/reverse-api-engineer",
       "days": 2,
       "track": "12-26#3 -> 12-27#1"
+    },
+    {
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "days": 2,
+      "track": "12-26#2 -> 12-27#2"
     }
   ]
 }
