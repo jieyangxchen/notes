@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T08:00:36.071901+08:00",
-  "window": "2026-12-26..2027-01-01",
+  "generatedAt": "2027-01-02T08:04:10.656027+08:00",
+  "window": "2026-12-27..2027-01-02",
   "topProjects": [
     {
       "repo": "BitterSecurity/Decepticon",
@@ -55,16 +55,16 @@
       "judgement": "近 7 次记录中出现 2 次，最佳排名第 1，适合优先复盘详情。"
     },
     {
-      "repo": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "repo": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
       "tagsCn": [
-        "浏览器",
         "Dev Tool",
-        "AI Agent"
+        "GPU",
+        "UEFI"
       ],
       "appearances": 2,
       "bestRank": 1,
-      "latestDate": "2026-12-27",
+      "latestDate": "2027-01-02",
       "judgement": "近 7 次记录中出现 2 次，最佳排名第 1，适合优先复盘详情。"
     }
   ],
@@ -90,14 +90,14 @@
       "track": "12-28#1 -> 12-29#1"
     },
     {
-      "repo": "kalil0321/reverse-api-engineer",
+      "repo": "mattpocock/skills",
       "days": 2,
-      "track": "12-26#3 -> 12-27#1"
+      "track": "01-01#2 -> 01-02#2"
     },
     {
-      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "repo": "physicsdolphin/nv-uefi-unlocker",
       "days": 2,
-      "track": "12-26#2 -> 12-27#2"
+      "track": "01-01#1 -> 01-02#1"
     }
   ]
 }

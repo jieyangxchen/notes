@@ -1,28 +1,42 @@
 {
-  "generatedAt": "2027-01-01T08:00:36.071901+08:00",
+  "generatedAt": "2027-01-02T08:04:10.656027+08:00",
   "projects": [
     {
       "repo": "physicsdolphin/nv-uefi-unlocker",
       "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-      "latestDate": "2027-01-01",
+      "latestDate": "2027-01-02",
       "latestRank": 1,
       "tagsCn": [
         "Dev Tool",
-        "Security",
-        "GPU 硬件"
+        "GPU",
+        "UEFI"
       ],
-      "lastTagline": "UEFI 预驱动解锁 NVIDIA 显卡 SM/Tensor 算力，断电即复原"
+      "lastTagline": "UEFI 预驱动阶段回退 GeForce 算力阉割，断电即复原"
     },
     {
       "repo": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "latestDate": "2027-01-01",
+      "latestDate": "2027-01-02",
       "latestRank": 2,
       "tagsCn": [
         "AI Agent",
-        "Dev Tool"
+        "Dev Tool",
+        "Prompt"
       ],
-      "lastTagline": "面向真实工程的精简 agent 技能集，替代重型流程框架"
+      "lastTagline": "来自 .agents 目录的可改写工程技能文件，轻量可组合"
+    },
+    {
+      "repo": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "latestDate": "2027-01-02",
+      "latestRank": 3,
+      "tagsCn": [
+        "AI Agent",
+        "学术研究",
+        "浏览器",
+        "Data"
+      ],
+      "lastTagline": "给 Agent 接网页与权威数据源的抓取与 Markdown 基础设施"
     },
     {
       "repo": "0x0funky/agent-sprite-forge",
@@ -451,18 +465,6 @@
         "学术研究"
       ],
       "lastTagline": "把 85 个漏洞狩猎技能注入 Claude Code 的授权测试包"
-    },
-    {
-      "repo": "firecrawl/firecrawl",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "latestDate": "2026-12-04",
-      "latestRank": 2,
-      "tagsCn": [
-        "Dev Tool",
-        "AI Agent",
-        "学术研究"
-      ],
-      "lastTagline": "给 Agent 补网页知识的抓取与 Markdown 化基础设施"
     },
     {
       "repo": "obra/superpowers",
